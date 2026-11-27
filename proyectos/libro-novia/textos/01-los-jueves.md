@@ -14,7 +14,11 @@ Lo irónico es que estábamos aprendiendo justamente a convivir con los demás. 
 
 Lo que sí sabíamos hacer era mirarnos. Durante un buen tiempo nos volteamos a ver una y otra vez. Al principio podía pasar por casualidad. Después ya no.
 
-En esa misma época quise llevarte un café. Lo pensé bien y me pareció demasiado evidente, así que un jueves llegué con un galón de Starbucks para todo el grupo. Te lo mencioné, y tú te lo creíste por completo: para ti, aquel café fue una atención para todos. Nunca sospechaste que ese galón entero existía por un solo vaso, el tuyo. [CONFIRMAR: sentido del café]
+En esa misma época quise llevarte un café. Me dio algo de pena, pero tampoco me quería quedar con las ganas, así que un jueves llegué con un galón de Starbucks para todo el grupo. Y te lo dije tal cual:
+
+—Te quería traer café, pero para no verme tan obvio traje este para todos. ¿Te sirvo un vaso?
+
+Todo el esfuerzo por disimular se me cayó en una sola frase. Tú lo tomaste como lo que era: un café para ti, con un grupo entero de pretexto.
 
 Hasta que un día me animé. Te pedí de tu vape, el de sabor cherry. Era un pretexto pequeño, pero bastó: salimos del salón a platicar, y me quedé con ese sabor dulce y con la sensación de que por fin estaba pasando algo.
 
@@ -42,7 +46,7 @@ Antes mi semana tenía un solo día bueno. Empezaba el lunes y yo ya estaba cont
 
 Ya no cuento así. Ahora un martes cualquiera a tu lado vale como un jueves. Un domingo sin planes, contigo, vale como un jueves. Me bastan unos minutos de verte para que el día valga la pena, y todavía me parece un lujo no tener que esperar toda la semana para hablar contigo.
 
-Te debo una confesión. Aquel galón de café no era para todos. Era para ti; los demás fueron solo la coartada. [CONFIRMAR: sentido del café]
+Todavía a veces me da pena, igual que aquel jueves del galón de café. Pero desde entonces ya no me quedo con las ganas: ni de llevarte algo, ni de decirte lo que siento.
 
 Gracias por voltear a verme tantas veces en ese curso. Y gracias por pedirme que me quitara el clip, porque desde ese día no he querido tener nada de por medio contigo.
 
