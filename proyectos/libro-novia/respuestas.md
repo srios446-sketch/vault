@@ -40,3 +40,10 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - ¿Qué es "Vhill" (q22)?
 - ¿Quién escribió la carta del primer "te amo por siempre" (q24)?
 - ¿Cuál Carolina Herrera (Good Girl, 212, CH…)?
+
+## Correcciones y detalles nuevos (2026-11-27)
+- "Vhill" = su vape sabor cherry.
+- No "el miércoles se me hacía eterno": era "toda la semana pensaba en que se acercaba el jueves".
+- No intentó adivinar el perfil de ella. Sí: "al principio podía pasar por casualidad; después ya no" (las miradas).
+- Tono: más prosa, menos plática casual. Decisión final de tono pendiente.
+- Café: un día quiso llevarle café al curso; para no verse obvio llevó un galón de Starbucks para todos. Se lo mencionó y ella lo tomó como cierto (por confirmar el sentido exacto).
