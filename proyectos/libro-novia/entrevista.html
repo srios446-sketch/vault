@@ -113,6 +113,14 @@ const ROUNDS=[
   ["Qué le prometerías? Cosas concretas que puedas cumplir.","Aprender a hacer su pan de elote. Nunca dormirnos enojados. Volver a la banca cada mayo."],
   ["Cómo imaginas un día cualquiera con ella dentro de diez años?","Una casa con un limonero. Ella se levanta primero y pone música de los 80. Yo hago el café y se queja de que está aguado."],
   ["Qué fotos tienen? Tus favoritas, la que nunca has enseñado, dónde están.","Unas 400 en el celular. La favorita es una borrosa en Oaxaca donde se ríe con la boca llena."]
+ ]},
+ {name:"Huecos",qs:[
+  ["Cómo empezaron a hablar? ¿Te acercaste tú, te habló ella o fue por mensaje? Si te acuerdas, ¿qué decía el primer mensaje?","En el receso le pedí una pluma que ni necesitaba. Esa noche me escribió: ¿ya me vas a regresar mi pluma?"],
+  ["Cómo se hicieron novios el 14 de febrero? ¿Se lo pediste, se fue dando o lo propuso ella? ¿Dónde estaban y qué se dijeron?","Se lo pedí en el coche afuera de su casa, con las manos sudando. Me dijo: ya era hora."],
+  ["Cómo fue el primer te amo? ¿Quién lo dijo, en persona o por mensaje, dónde? ¿Recuerdas la primera vez que te dijo te amo por siempre?","Ella primero, por mensaje a las 2 de la mañana. Yo se lo dije al otro día en persona porque quería verle la cara."],
+  ["Parras: ¿cuál era el destino original, por qué se canceló y en qué mes fueron?","Íbamos a otro pueblo en octubre; se canceló la reservación dos días antes."],
+  ["La primera vez que la viste en el curso: ¿qué traía puesto, dónde estaba sentada, qué hizo? ¿De qué era el curso y en qué departamento resultó estar ella?","En la primera fila, blusa blanca y el pelo recogido. El curso era de seguridad; ella resultó ser de Recursos Humanos."],
+  ["Fotos y perfume: ¿cuáles tienes (Parras, plaza Colibrí, el mensaje de Slide Away, manos o coche, cotidianas)? ¿Cómo se llama su perfume?","Tengo el glamping, una de sus manos en el coche y la captura de la canción. Su perfume es de vainilla, no sé el nombre."]
  ]}
 ];
 const QS=[];ROUNDS.forEach((r,ri)=>r.qs.forEach(([q,ex])=>QS.push({id:"q"+(QS.length+1),r:ri,q:"¿"+q,ex})));
