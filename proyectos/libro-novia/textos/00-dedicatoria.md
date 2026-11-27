@@ -1,5 +1,5 @@
 Para Evasof.
 
-Te empecé a decir así porque me gustaba cómo sonaban tus dos nombres juntos.
+Te empecé a llamar así porque me gustaba cómo sonaban juntos tus dos nombres.
 
-Un año después, me gusta todavía más cómo suenan tu nombre y el mío.
+Un año después, me gusta todavía más cómo suenan juntos tu nombre y el mío.

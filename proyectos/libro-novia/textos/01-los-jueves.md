@@ -1,46 +1,36 @@
 # 1. Los jueves
 
-Todo empezó en un curso del trabajo. Lo daban los jueves y era de psicología: perfiles de personas, cómo interactuar con los compañeros, ese tipo de cosas.
+Todo empezó en un curso de psicología que daban en el trabajo los jueves. El temario prometía enseñarnos a reconocer perfiles de personas y a relacionarnos mejor con los compañeros. Hoy me cuesta no sonreír al recordarlo, porque de todo lo que se explicó en ese salón, lo único que de verdad me dediqué a estudiar fuiste tú.
 
-Nadie llega a un curso así esperando que le cambie la vida. Yo tampoco.
+Nadie llega a un curso así esperando que le cambie la vida. Yo tampoco lo esperaba.
 
-La primera vez que te vi estabas sentada frente a mí. Traías una blusa verde de botones, suecos, el pelo lacio y un pantalón de mezclilla holgado. Te lo cuento así de exacto porque así de exacto lo tengo guardado.
+La primera vez que te vi estabas sentada frente a mí. Llevabas una blusa verde de botones, suecos, el pelo lacio y un pantalón de mezclilla holgado. Te lo describo con este detalle porque así lo conservo: no como un recuerdo borroso, sino como una imagen completa a la que puedo volver cuando quiera.
 
-Me pareciste extremadamente bonita. De esas personas que destacan sin estar haciendo nada para destacar.
+Me pareciste extremadamente bonita, de esa belleza que destaca sin pedir atención. Casi al mismo tiempo llegó la intriga. Quería saber quién eras, a qué te dedicabas, en qué departamento estabas. Trabajábamos en el mismo lugar y, aun así, eras para mí una completa desconocida. Cuando por fin supe que eras de Medio Ambiente, me pareció interesante, y esa respuesta, lejos de cerrar la pregunta, me dejó con ganas de saber mucho más de ti.
 
-Y junto con eso me entró la intriga. ¿Quién era? ¿A qué se dedicaba? ¿En qué departamento estaba? Trabajábamos en el mismo lugar y yo no tenía idea de quién eras.
+Desde entonces la semana tuvo otra forma. Ya no la medía de lunes a viernes, sino por lo que faltaba para el jueves. Toda la semana pensaba en que se acercaba, y no por el curso, sino porque ese día ibas a estar ahí y, con un poco de suerte, iba a poder hablar contigo.
 
-Con todo lo que vimos de perfiles en ese curso, debí haber podido adivinar el tuyo. No le atiné ni de lejos.
+Lo irónico es que estábamos aprendiendo justamente a convivir con los demás. Yo escuchaba explicaciones sobre perfiles y sobre cómo tratar a los compañeros, y no tenía la menor idea de por dónde empezar con la compañera que tenía enfrente.
 
-Después supe que eras de Medio Ambiente. Me pareció interesante, y la verdad eso nada más me dio más ganas de saber de ti.
+Lo que sí sabíamos hacer era mirarnos. Durante un buen tiempo nos volteamos a ver una y otra vez. Al principio podía pasar por casualidad. Después ya no.
 
-A partir de ahí mi semana cambió de forma. El lunes ya estaba pensando en el jueves. El martes, igual. El miércoles se me hacía eterno. Toda la semana era esperar a que fuera jueves para verte y, si se podía, hablar contigo.
+En esa misma época quise llevarte un café. Lo pensé bien y me pareció demasiado evidente, así que un jueves llegué con un galón de Starbucks para todo el grupo. Te lo mencioné, y tú te lo creíste por completo: para ti, aquel café fue una atención para todos. Nunca sospechaste que ese galón entero existía por un solo vaso, el tuyo. [CONFIRMAR: sentido del café]
 
-No era que el curso me encantara. Era que ese día ibas a estar tú. Lo demás era lo de menos.
+Hasta que un día me animé. Te pedí de tu vape, el de sabor cherry. Era un pretexto pequeño, pero bastó: salimos del salón a platicar, y me quedé con ese sabor dulce y con la sensación de que por fin estaba pasando algo.
 
-Lo chistoso es que el curso era justo sobre cómo tratar con la gente. Ahí estaba yo, aprendiendo perfiles y maneras de interactuar con los compañeros, sin saber qué hacer con la compañera que tenía enfrente.
+Afuera te dije lo que llevaba tiempo pensando: que tenías unos ojos muy bonitos.
 
-Lo que sí hacíamos era voltearnos a ver. Mucho, y durante un buen tiempo. Yo te volteaba a ver, tú me volteabas a ver, y así se nos iban los jueves. Al principio podía pasar por casualidad. Después ya no.
-
-Hasta que un día me animé. Te pedí de tu Vhill [PENDIENTE: qué es el Vhill]. No era la gran estrategia, pero funcionó: salimos del salón a platicar.
-
-Ya afuera, te dije lo que llevaba tiempo pensando: que tenías unos ojos muy bonitos.
-
-Y tú, en lugar de contestarme luego luego, me pediste que me quitara el clip de sol de los lentes.
+No me respondiste de inmediato. Primero me pediste que me quitara el clip de sol de los lentes.
 
 Me lo quité.
 
-Me viste a los ojos y me dijiste que yo también.
+Me miraste a los ojos y me dijiste que yo también.
 
-Eso fue todo. Fue un momento muy sencillo, y a lo mejor por eso me pegó tanto. Si de toda nuestra historia tuviera que escoger un momento para empezar este libro, sería ese.
+No hubo nada más, y no hizo falta. Fue un momento sencillo, casi mínimo, y quizá por eso se me quedó tan adentro. Si de toda nuestra historia tuviera que escoger una escena para empezar este libro, sería esa.
 
-Yo había salido a decirte algo bonito, y tú, antes de contestarme, quisiste verme bien. Me pediste quitar lo que estaba de por medio para poder verme.
+Yo había salido a decirte algo bonito, y tú, antes de devolvérmelo, quisiste verme bien. Me pediste apartar lo único que había entre tus ojos y los míos. Ahora entiendo que eso es lo que has hecho conmigo durante todo este año: ver en mí cosas que yo no veía.
 
-Ahora que lo pienso, eso es algo que has hecho todo este año: ver en mí cosas que yo no veía.
-
-Desde ese día los jueves fueron otra cosa. Ya no eran el día del curso. Eran el día de verte a ti.
-
-Lo que vino después incluye una nieve horrible, pero eso ya es otro capítulo.
+Desde ese día los jueves dejaron de ser el día del curso y se convirtieron en el día de verte a ti. Lo que vino después incluye una nieve horrible, pero esa es otra historia, y merece su propio capítulo.
 
 ---
 
@@ -48,15 +38,15 @@ Lo que vino después incluye una nieve horrible, pero eso ya es otro capítulo.
 
 Evasof:
 
-Antes mi semana tenía un solo día bueno. Llegaba el lunes y ya estaba contando: faltan tres, faltan dos, mañana es jueves. Todo lo demás era esperar.
+Antes mi semana tenía un solo día bueno. Empezaba el lunes y yo ya estaba contando lo que faltaba para el jueves. Todo lo demás era esperar.
 
-Hoy ya no cuento así.
+Ya no cuento así. Ahora un martes cualquiera a tu lado vale como un jueves. Un domingo sin planes, contigo, vale como un jueves. Me bastan unos minutos de verte para que el día valga la pena, y todavía me parece un lujo no tener que esperar toda la semana para hablar contigo.
 
-Ahora un martes cualquiera contigo vale como un jueves. Un domingo sin hacer nada, contigo, vale como un jueves. Verte unos minutos, aunque sea de pasada, me hace el día. Ya no tengo que esperar toda la semana para hablar contigo, y eso todavía me sigue pareciendo un lujo.
+Te debo una confesión. Aquel galón de café no era para todos. Era para ti; los demás fueron solo la coartada. [CONFIRMAR: sentido del café]
 
 Gracias por voltear a verme tantas veces en ese curso. Y gracias por pedirme que me quitara el clip, porque desde ese día no he querido tener nada de por medio contigo.
 
-Tus ojos siguen siendo muy bonitos. Te lo dije afuera de un salón y te lo vuelvo a decir aquí, por escrito, para que no se te olvide.
+Tus ojos siguen siendo muy bonitos. Te lo dije afuera de un salón y hoy te lo vuelvo a decir por escrito, para que se quede guardado aquí y puedas volver a leerlo cuando quieras.
 
 Te amo, mi amor.
 
