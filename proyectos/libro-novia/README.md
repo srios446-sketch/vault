@@ -1,5 +1,5 @@
 # Libro para la novia
-Inicio: 2026-11-27 · Estado: definiendo tema
+Inicio: 2026-11-27 · Estado: entrevista de recuerdos
 
 ## Idea
 Sebastian quiere hacerle un libro a su novia. Aún no decide el tema.
@@ -16,6 +16,11 @@ Se hará con agentes, uno por tarea (redacción y diseño).
 | 6 | Ilustrador | Genera ilustraciones / trata fotos | Sonnet | low |
 | 7 | Maquetador | Arma el PDF imprimible (o Canva) | Sonnet | high |
 | 8 | Revisor final | Ortografía, nombres y fechas consistentes | Haiku | low |
+
+## Decisiones (2026-11-27)
+- Ocasión: aniversario. Formato: impreso.
+- Lo que busca: carga emocional fuerte, un tesoro para guardar.
+- Concepto recomendado: "Nuestra historia" (momentos clave contados con detalle sensorial) + cartas que cierran cada capítulo + carta final hacia el futuro.
 
 ## Pendiente de definir
 - Tema, ocasión y fecha de entrega, formato (impreso/digital), extensión.
