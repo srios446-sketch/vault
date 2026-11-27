@@ -1,0 +1,42 @@
+# Respuestas de la entrevista (2026-11-27)
+Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Sebastian, resumido fielmente.
+
+## Lo esencial
+1. **Nombre y apodos:** Eva Sofía. Él le dice "Evasof" (le gustaba cómo sonaba la mezcla de sus nombres), "bebé" (tierno) y "mi amor" ("aunque suene genérico, ella es MI AMOR").
+2. **Aniversario:** 14 de febrero; primer año (14-feb-2027).
+3. **Cómo se conocieron:** curso del trabajo los jueves. Esperaba toda la semana a que fuera jueves para verla y hablar con ella.
+4. **Primera impresión:** extremadamente bonita, destacaba su belleza; intriga por saber quién era, a qué se dedicaba, en qué departamento estaba.
+5. **Primera cita:** después del curso, nieve vegana que sabía muy feo, plaza Colibrí cerca del trabajo. Amó cuando ella le empezó a acariciar el brazo.
+6. **Cuándo supo que la amaba:** su presencia le daba paz, su olor lo tranquilizaba, vio en ella un reflejo de sí mismo; imaginar el mundo sin ella se volvió imposible; verla unos minutos hacía el día excelente.
+7. **Cómo le dice ella:** "mi amor", "bebé", "Sebash". "Te amo por siempre" con voz firme pero sincera y bonita.
+8. **Fecha:** primer aniversario.
+
+## Momentos
+9. **Momento difícil:** no sabe.
+10. **Mejor viaje:** Parras (ver q25). Pizza en restaurante argentino, carne asada que prepararon juntos, glamping con hotcakes y huevo con chorizo, restaurante bonito donde pidieron "irónicamente" enchiladas suizas, recorrer la ciudad manejando, tour de leyendas de noche, café de gatos y tortugas que estaba cerrado.
+11. **Chistes internos:** no hay.
+12. **Canción:** la primera que ella le dedicó: Oasis, "Slide Away", por mensaje. Frase: "let me be the one who shines with you".
+13. **Lugar especial:** no podría decir uno.
+14. **Olor:** su perfume y su olor le llegaban aunque ella no estuviera cerca y lo ponían muy feliz.
+15. **Frases de ella:** "Las cosas pasan por algo". "Tú ya me tienes". "Te amo por siempre". "Eso que tú eres un bebé muy titito".
+16. **Lo que lo desarma:** que le toque la cabeza mientras maneja sin pedírselo, que le busque la mano, que al acostarse busque que se toquen, que lo abrace espontáneamente.
+
+## Lo profundo
+17. **Qué cambió en él:** dejó de buscarle un sentido a cómo pasan las cosas; ella le mostró cosas de él que no veía; crecimiento emocional.
+18. **Lo que nunca le ha dicho:** aunque a veces se siente solo, no suficiente, y quiere sentir que lo aman como él ama, siente que ella está ahí, lo ama y lo acepta como es.
+19. **Promesas:** respetarla, amarla con todo el corazón, ver por su bienestar, estar presente, apoyarla, que no cargue todo sola, ser su hombre proveedor, cuidar a su futura familia, ser el mejor padre y esposo, serle fiel hasta su muerte.
+20. **En diez años:** amor, respeto, diversión y compromiso; despertar a su lado y verla con los mismos ojos de amor.
+21. **Fotos:** en el celular.
+
+## Huecos
+22. **Cómo empezaron a hablar:** llevaban tiempo volteándose a ver mucho en el curso. Él le pidió de su "Vhill" (por confirmar qué es), salieron a hablar fuera del salón, él le dijo que tenía unos ojos muy bonitos; ella le pidió que se quitara el clip de sol de los lentes y le dijo que él también.
+23. **Cómo se hicieron novios:** 14 de febrero, acampando en el Cañón de Fernández; salieron a caminar y ver las estrellas; él se lo pidió.
+24. **Primer te amo:** el primer "te amo por siempre" fue escrito en una carta el 14 de febrero (por confirmar quién la escribió; parece que ella). Ese día fueron al trabajo por ella antes de irse a acampar. Se decían "amo" a cosas del otro (él hacía algo y ella respondía por mensaje "amoo"), hasta que un día él le dijo "yo te amoo".
+25. **Parras:** el destino original era un glamping en el Cañón de Fernández (donde se hicieron novios). Se canceló por un problema con los paneles solares. Fue alrededor del 14 de agosto: cumplían 6 meses.
+26. **Primera vez que la vio:** sentada frente a él, blusa verde de botones, suecos, pelo lacio, pantalón de mezclilla holgado. Curso de psicología sobre perfiles de personas y cómo interactuar con compañeros. Ella resultó ser de Medio Ambiente, lo que le pareció interesante.
+27. **Fotos y perfume:** tiene fotos de muchas cosas. Perfume: Carolina Herrera.
+
+## Por confirmar
+- ¿Qué es "Vhill" (q22)?
+- ¿Quién escribió la carta del primer "te amo por siempre" (q24)?
+- ¿Cuál Carolina Herrera (Good Girl, 212, CH…)?
