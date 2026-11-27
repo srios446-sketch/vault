@@ -1,0 +1,217 @@
+<title>Nuestra historia, entrevista</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: una pregunta por pantalla, como una hoja de carta; arriba la ronda, abajo navegación */
+:root{
+  --bg:#F2F0F5; --paper:#FFFFFF; --ink:#2A2440; --muted:#6E6787; --line:#DDD8E6;
+  --accent:#A8435F; --accent-soft:#F3E3E8; --ok:#3E7D5A;
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131D; --paper:#211D2B; --ink:#ECE7F3; --muted:#A69FB8; --line:#3A3448;
+  --accent:#E48AA3; --accent-soft:#3A2532; --ok:#7CC39A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131D; --paper:#211D2B; --ink:#ECE7F3; --muted:#A69FB8; --line:#3A3448;
+  --accent:#E48AA3; --accent-soft:#3A2532; --ok:#7CC39A; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.wrap{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-direction:column;gap:10px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font:600 2rem/1.1 var(--display);margin:0;text-wrap:balance}
+.rounds{display:flex;gap:8px;flex-wrap:wrap}
+.round{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:6px 12px;font:500 13px var(--body);cursor:pointer}
+.round[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.round b{font-variant-numeric:tabular-nums;font-weight:600}
+.bar{height:3px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px 24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 0 var(--line)}
+.num{font:italic 500 1.1rem var(--display);color:var(--accent)}
+h2{font:600 1.6rem/1.2 var(--display);margin:0;text-wrap:balance}
+.ex{font-size:14px;color:var(--muted);border-left:2px solid var(--accent-soft);padding-left:12px;margin:0}
+.ex summary{cursor:pointer;color:var(--accent);font-weight:500;list-style:none}
+.ex summary::-webkit-details-marker{display:none}
+.ex p{margin:8px 0 0;font-style:italic}
+textarea{width:100%;min-height:200px;resize:vertical;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);
+  font:17px/1.6 var(--body);padding:14px}
+textarea:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.live{font-size:14px;color:var(--muted);font-style:italic;min-height:1.2em}
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.mic{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;padding:8px 14px;font:500 14px var(--body);cursor:pointer}
+.mic.on{background:var(--accent);color:var(--paper)}
+.mic svg{width:16px;height:16px}
+.status{font-size:13px;color:var(--muted);margin-left:auto}
+.status.ok{color:var(--ok)}
+nav{display:flex;justify-content:space-between;gap:10px}
+nav button{border:0;border-radius:4px;padding:12px 18px;font:600 15px var(--body);cursor:pointer}
+.prev{background:transparent;color:var(--muted);border:1px solid var(--line)!important}
+.next{background:var(--accent);color:var(--paper)}
+button:disabled{opacity:.4;cursor:default}
+.note{font-size:13px;color:var(--muted);text-align:center}
+.done h2{font-size:1.9rem}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Libro de aniversario · entrevista</span>
+    <h1>Nuestra historia</h1>
+    <div class="rounds" id="rounds"></div>
+    <div class="bar"><i id="bar"></i></div>
+  </header>
+
+  <section class="sheet" id="sheet" aria-live="polite">
+    <span class="num" id="num"></span>
+    <h2 id="q"></h2>
+    <details class="ex" id="exBox"><summary>Ver ejemplo del nivel de detalle</summary><p id="ex"></p></details>
+    <textarea id="answer" placeholder="Escribe como se lo contarías a un amigo. Desordenado está bien."></textarea>
+    <div class="live" id="live"></div>
+    <div class="tools">
+      <button class="mic" id="mic" type="button" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        <span id="micLabel">Dictar</span>
+      </button>
+      <span class="status" id="status">Cargando respuestas…</span>
+    </div>
+  </section>
+
+  <nav>
+    <button class="prev" id="prev" type="button">Anterior</button>
+    <button class="next" id="next" type="button">Siguiente</button>
+  </nav>
+  <p class="note">Se guarda solo mientras escribes. Puedes cerrar y volver cuando quieras.</p>
+</div>
+
+<script>
+const ROUNDS=[
+ {name:"Lo esencial",qs:[
+  ["Cómo se llama ella y cómo le dices tú? ¿De dónde salieron los apodos?","Se llama Mariana, le digo \"Mari\", y cuando está enojada \"Mariana Sofía\". \"Pelusa\" salió porque su suéter dejaba pelitos en mi camisa negra."],
+  ["Qué día es el aniversario, cuántos años cumplen y desde qué momento cuentan?","Cumplimos 3 años el 14 de febrero. Contamos desde que me dijo \"ya, somos novios\" en el estacionamiento del cine."],
+  ["Cómo se conocieron? Dónde estaban, qué hora era, qué hacías antes de verla.","En la boda de mi primo, como a las 9 de la noche. Yo estaba afuera con un refresco porque manejaba. Ella salió a contestar una llamada y me pidió fuego para un cigarro que ni fumaba."],
+  ["Cuál fue tu primera impresión? Qué llevaba puesto, a qué olía, qué te dijo primero y qué pensaste.","Vestido verde botella, los tacones en la mano, olía a vainilla. Me dijo \"¿tú no eres el que baila feo?\" y pensé: me voy a casar con esta mujer."],
+  ["Cómo fue la primera cita? A dónde fueron, qué pidieron, qué salió mal, cómo se despidieron.","Taquería de la esquina. Se le cayó la salsa en la blusa blanca y nos reímos tanto que nos corrieron. Me dio un abrazo corto en su portón y se metió corriendo."],
+  ["Cuándo supiste que la amabas? El momento exacto y qué sentiste en el cuerpo.","Un domingo en mi cocina, ella con mi camisa vieja, quemó los huevos y se rió de sí misma. Me dio miedo lo tranquilo que me sentía."],
+  ["Cómo te dice ella a ti? ¿Qué frases suyas repite, con qué voz, cuándo?","Me dice \"Sebas\", pero cuando quiere algo dice \"Sebastián\" completo con voz de niña. Cuando llego cansado dice \"ven, ven\" y abre los brazos."],
+  ["Para qué fecha necesitas el libro en tus manos?","El aniversario es el 14 de febrero; lo quiero en casa el 8."]
+ ]},
+ {name:"Momentos",qs:[
+  ["Cuál fue el momento más difícil que superaron juntos? Qué hizo ella que te sostuvo.","Cuando me quedé sin chamba. Se sentó en el piso junto a mí con una cobija y dijo \"no tienes que saberlo hoy\"."],
+  ["Cuál ha sido su mejor viaje? Qué comieron, a qué olía, qué salió mal.","Oaxaca. Se descompuso el carro y esperamos la grúa comiendo tlayudas con un mezcal que nos regaló un señor."],
+  ["Qué chistes internos tienen? Explícame de dónde salió cada uno.","\"El protocolo\" es cuando nos rendimos y pedimos pizza. Ella recitó un manual de emergencias con voz solemne mientras llegaba."],
+  ["Qué canciones son de ustedes? Dónde estaban la primera vez que sonaron.","Cuando suena \"Eres\", me aprieta la mano sin decir nada. La oímos en el carro rumbo a la playa y lloró un poquito."],
+  ["Qué lugares son de ustedes? Descríbeme uno como si yo nunca hubiera ido.","Una banca bajo una jacaranda. En mayo le caen flores moradas en el pelo y ella se quita los zapatos."],
+  ["A qué huele y a qué sabe su historia?","A vainilla y café con canela. Cuando hace pan de elote, no lavo la ropa hasta el día siguiente."],
+  ["Qué frases suyas se te quedaron grabadas? Tal cual, con sus palabras.","En un pleito me dijo \"no quiero ganar, quiero entenderte\" y se me bajó el coraje de golpe."],
+  ["Qué hace ella sin darse cuenta que te desarma?","Cuando lee se enrolla el pelo en un dedo y mueve los labios sin sonido. Al dormir me busca el pie con el suyo."]
+ ]},
+ {name:"Lo profundo",qs:[
+  ["Qué cambió en ti desde que la conoces? Algo concreto.","Antes comía de pie frente al refri. Ahora pongo mesa, porque ella dice que la comida merece plato."],
+  ["Qué nunca le has dicho? Dilo sin filtro, como si ella no estuviera.","Que el día que me presentó a su papá yo estaba aterrado, y entendí que me estaba eligiendo delante de su familia."],
+  ["Qué le prometerías? Cosas concretas que puedas cumplir.","Aprender a hacer su pan de elote. Nunca dormirnos enojados. Volver a la banca cada mayo."],
+  ["Cómo imaginas un día cualquiera con ella dentro de diez años?","Una casa con un limonero. Ella se levanta primero y pone música de los 80. Yo hago el café y se queja de que está aguado."],
+  ["Qué fotos tienen? Tus favoritas, la que nunca has enseñado, dónde están.","Unas 400 en el celular. La favorita es una borrosa en Oaxaca donde se ríe con la boca llena."]
+ ]}
+];
+const QS=[];ROUNDS.forEach((r,ri)=>r.qs.forEach(([q,ex])=>QS.push({id:"q"+(QS.length+1),r:ri,q:"¿"+q,ex})));
+
+const $=id=>document.getElementById(id);
+const answers={};let i=0,db=null,timer=null,dict=null,listening=false;
+try{const s=JSON.parse(localStorage.getItem("ent-borrador")||"{}");Object.assign(answers,s.a||{});i=Math.min(s.i||0,QS.length)}catch(e){}
+
+function saveLocal(){try{localStorage.setItem("ent-borrador",JSON.stringify({a:answers,i}))}catch(e){}}
+function setStatus(t,ok){const s=$("status");s.textContent=t;s.classList.toggle("ok",!!ok)}
+function filled(id){return (answers[id]||"").trim().length>0}
+
+function renderRounds(){
+  const el=$("rounds");el.textContent="";
+  ROUNDS.forEach((r,ri)=>{
+    const qs=QS.filter(x=>x.r===ri),n=qs.filter(x=>filled(x.id)).length;
+    const b=document.createElement("button");b.className="round";b.type="button";
+    b.setAttribute("aria-current",i<QS.length&&QS[i].r===ri?"true":"false");
+    b.append(r.name+" ");const s=document.createElement("b");s.textContent=n+"/"+qs.length;b.append(s);
+    b.onclick=()=>go(QS.indexOf(qs.find(x=>!filled(x.id))||qs[0]));
+    el.append(b);
+  });
+  $("bar").style.width=(QS.filter(x=>filled(x.id)).length/QS.length*100)+"%";
+}
+function render(){
+  const sheet=$("sheet");
+  if(i>=QS.length){
+    sheet.classList.add("done");
+    $("num").textContent="Listo";
+    const n=QS.filter(x=>filled(x.id)).length;
+    $("q").textContent=n===QS.length?"Terminaste. Avísame en el chat y empiezo a escribir.":"Llevas "+n+" de "+QS.length+". Puedes volver a las que faltan o avisarme así.";
+    $("exBox").hidden=true;$("answer").hidden=true;$("live").textContent="";$("mic").hidden=true;
+    $("next").disabled=true;$("prev").disabled=false;renderRounds();return;
+  }
+  sheet.classList.remove("done");
+  const x=QS[i];
+  $("num").textContent="Pregunta "+(i+1)+" de "+QS.length+" · "+ROUNDS[x.r].name;
+  $("q").textContent=x.q;$("ex").textContent=x.ex;$("exBox").hidden=false;$("exBox").open=false;
+  const a=$("answer");a.hidden=false;a.value=answers[x.id]||"";
+  $("mic").hidden=!dict;$("prev").disabled=i===0;$("next").disabled=false;
+  $("next").textContent=i===QS.length-1?"Terminar":"Siguiente";
+  renderRounds();
+}
+async function flush(id){
+  clearTimeout(timer);timer=null;
+  if(!db){setStatus("Guardado en este dispositivo");return}
+  try{await db.doc("respuestas/"+id).set({pregunta:QS.find(x=>x.id===id).q,texto:answers[id]||"",actualizado:new Date().toISOString()});setStatus("Guardado",true)}
+  catch(e){setStatus("No se pudo guardar en línea; quedó en este dispositivo")}
+}
+function changed(){
+  const id=QS[i].id;answers[id]=$("answer").value;saveLocal();renderRounds();
+  setStatus("Escribiendo…");clearTimeout(timer);timer=setTimeout(()=>flush(id),1200);
+}
+async function go(n){
+  if(listening&&dict){try{await dict.stop()}catch(e){}}
+  if(timer&&i<QS.length)await flush(QS[i].id);
+  i=Math.max(0,Math.min(n,QS.length));saveLocal();render();
+  if(i<QS.length)$("answer").focus({preventScroll:true});
+}
+$("answer").addEventListener("input",changed);
+$("next").onclick=()=>go(i+1);$("prev").onclick=()=>go(i-1);
+
+$("mic").onclick=()=>{
+  if(!dict)return;
+  if(listening){dict.stop().catch(()=>{});return}
+  dict.start({language:"es-MX"}).catch(e=>{if(e&&e.code==="not_granted")$("mic").hidden=true});
+};
+
+render();
+
+(async()=>{
+  if(!window.claude||!claude.use){setStatus("Guardado en este dispositivo");return}
+  const t=setTimeout(()=>setStatus("Sin conexión: se guarda en este dispositivo"),10000);
+  try{
+    db=await claude.use("db");
+    if(db){
+      const snap=await db.collection("respuestas").get();clearTimeout(t);
+      snap.docs.forEach(d=>{const v=d.data();if(v&&typeof v.texto==="string"&&!(answers[d.id]||"").trim())answers[d.id]=v.texto});
+      // sube lo que estaba solo en este dispositivo
+      for(const x of QS){const local=(answers[x.id]||"").trim();const remote=snap.docs.find(d=>d.id===x.id);if(local&&!remote)await flush(x.id)}
+      saveLocal();setStatus("Guardado",true);
+      if(i<QS.length&&document.activeElement!==$("answer"))$("answer").value=answers[QS[i].id]||"";
+      renderRounds();
+    }else{clearTimeout(t);setStatus("Guardado en este dispositivo")}
+  }catch(e){clearTimeout(t);db=null;setStatus("Sin conexión: se guarda en este dispositivo")}
+  try{
+    dict=await claude.use("dictation");
+    if(dict){
+      let base="";
+      dict.onState(({state})=>{
+        listening=state==="listening"||state==="starting";
+        $("mic").classList.toggle("on",listening);$("micLabel").textContent=listening?"Detener":"Dictar";
+        if(state==="starting")base=$("answer").value;
+        if(state==="idle")$("live").textContent="";
+      });
+      dict.onPartial(({text})=>{$("live").textContent=text});
+      dict.onFinal(({text})=>{const a=$("answer");a.value=(a.value.trim()?a.value.replace(/\s*$/," "):"")+text;$("live").textContent="";changed()});
+      if(i<QS.length)$("mic").hidden=false;
+    }
+  }catch(e){dict=null}
+})();
+</script>
