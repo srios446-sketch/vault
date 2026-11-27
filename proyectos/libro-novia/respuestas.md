@@ -47,3 +47,6 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - No intentó adivinar el perfil de ella. Sí: "al principio podía pasar por casualidad; después ya no" (las miradas).
 - Tono: más prosa, menos plática casual. Decisión final de tono pendiente.
 - Café: un día quiso llevarle café al curso; para no verse obvio llevó un galón de Starbucks para todos. Se lo mencionó y ella lo tomó como cierto (por confirmar el sentido exacto).
+- Vape: sí lo probó. Ella le había dicho que no le daba vape a nadie, pero a él se lo dio sin titubear; lo hizo sentir especial.
+- Café: le dijo "Te quería traer café, pero para no verme tan obvio traje este para todos. ¿Te sirvo un vaso?". Ella supo que era por ella.
+- Carta del 14 de febrero con el primer "te amo por siempre": la escribió ELLA. Él todavía la tiene (fotografiarla/escanearla para el cap. 4).
