@@ -20,7 +20,7 @@ En esa misma época quise llevarte un café. Me dio algo de pena, pero tampoco m
 
 Todo el esfuerzo por disimular se me cayó en una sola frase. Tú lo tomaste como lo que era: un café para ti, con un grupo entero de pretexto.
 
-Hasta que un día me animé. Te pedí de tu vape, el de sabor cherry. Era un pretexto pequeño, pero bastó: salimos del salón a platicar, y me quedé con ese sabor dulce y con la sensación de que por fin estaba pasando algo.
+Hasta que un día me animé. Te pedí de tu vape, el de sabor cherry. Tú misma me habías contado que no le dabas vape a nadie, así que iba preparado para un no. Me lo diste sin titubear. Todavía me da risa lo especial que me hizo sentir algo tan chico, pero así fue. Salimos del salón a platicar, y me quedé con ese sabor dulce y con la sensación de que por fin estaba pasando algo.
 
 Afuera te dije lo que llevaba tiempo pensando: que tenías unos ojos muy bonitos.
 
