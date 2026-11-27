@@ -1,0 +1,49 @@
+# 4. Bajo las estrellas
+
+Nos hicimos novios un 14 de febrero. Ya sé lo que parece: el día más obvio del calendario, el que todo el mundo celebra con globos y flores. No me importa. Gracias a eso, cada aniversario nuestro cae en una fecha que medio país festeja, y yo sé que la celebro por una razón que es solo nuestra. Por eso este libro llega a tus manos precisamente hoy.
+
+Ese día fuimos por ti al trabajo antes de irnos a acampar al Cañón de Fernández. Me gusta ese detalle más de lo que parece. El mismo lugar donde nos conocimos, entre cursos y pendientes, fue el punto de partida del día en que todo se volvió oficial. De los jueves en un salón a una noche en el cañón hubo un camino largo, y ese día lo recorrimos completo.
+
+Ese día también me diste una carta. La escribiste tú, de tu mano, y en ella me dijiste por primera vez una frase que después se volvería nuestra. Todavía la tengo. La he guardado todo este año, y por eso está aquí, en esta página, tal como me la diste.
+
+Recibir esa frase por escrito, de ti, el mismo día en que te pedí que fueras mi novia, es algo que todavía me cuesta creer. Hay palabras que uno se guarda para cuando lleva años con alguien, y esa es una de ellas. Tú no esperaste. Me la diste el primer día, en papel, para que pudiera volver a leerla cuando quisiera. Y desde entonces la he escuchado muchas veces de tu voz, y siempre suena igual: firme, sincera, bonita. Nunca la dices de pasada ni para llenar un silencio. La dices como quien sabe lo que está diciendo.
+
+*Te amo por siempre.*
+
+En la noche salimos a caminar para ver las estrellas.
+
+No voy a decirte que estaban ahí por nosotros. Estaban ahí, como están todas las noches, solo que en la ciudad casi nunca las vemos. No eran una señal ni una promesa. Eran el lugar donde estábamos, nada más, y eso ya era bastante. A veces lo más bonito de un momento no es lo que significa, sino simplemente que pasó y que tú estabas ahí.
+
+Caminamos. Vimos el cielo. Y en algún momento de esa caminata te pedí que fueras mi novia.
+
+No voy a reconstruir aquí las palabras exactas. Tú las escuchaste y sabes cómo sonaron, y prefiero que se queden así, entre nosotros dos y esa noche. Lo que sí puedo decirte es que te lo pedí en serio, sin ensayo de por medio, con la misma sinceridad con la que te había dicho afuera de un salón que tenías unos ojos muy bonitos.
+
+Dijiste que sí.
+
+Pienso en todo lo que tuvo que pasar para llegar a esa caminata: un curso de psicología al que ninguno de los dos llegó buscando nada, semanas de miradas, un galón de café que no engañó a nadie, un vape que no le dabas a cualquiera, una nieve horrible, una canción, muchos «amo» con dos o. Nada de eso se planeó para terminar ahí. Y aun así, todo nos fue llevando a esa noche, a ese cañón, a ese sí.
+
+Si alguien me hubiera contado, aquel primer jueves, que la compañera de la blusa verde iba a terminar caminando conmigo en un cañón un 14 de febrero, no le habría creído. Y aquí estamos.
+
+Seis meses después íbamos a intentar volver a ese mismo lugar, y no íbamos a poder. Pero eso lo cuento más adelante.
+
+Esa noche, lo único que importaba era que ya no tenía que esperar al jueves para verte. Ni a nada más.
+
+---
+
+## Carta
+
+Evasof:
+
+«Por siempre» es mucho tiempo. Lo sé. Es la clase de palabra que uno escucha en canciones y en promesas que no siempre se cumplen.
+
+Y aun así, cuando tú me lo dices, te creo.
+
+Tengo tu carta guardada desde hace un año, y no hay vez que la lea sin creerte. Te creo por cómo lo dices: sin adornos, con esa voz firme que no deja espacio para la duda. Te creo porque no lo dices para quedar bien ni para salir del paso. Te creo porque lo que haces todos los días va en la misma dirección que lo que dices, y cuando las palabras y los hechos caminan juntos, ya no hace falta pedir pruebas.
+
+Y te creo, sobre todo, porque yo también lo siento. No es una promesa que me hagas tú sola; es una que hacemos los dos, y que se va cumpliendo de a poco: un 14 de febrero, y luego otro, y luego otro.
+
+Hace un año caminamos bajo las estrellas y te pedí que fueras mi novia. Hoy no necesito el cielo ni el cañón para decirte lo mismo que esa noche, con la misma seriedad.
+
+Te amo, mi amor. Por siempre.
+
+Sebash

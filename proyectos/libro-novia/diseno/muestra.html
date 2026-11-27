@@ -1,0 +1,242 @@
+<title>Las cosas pasan por algo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..600&family=Caveat:wght@500;600&family=Literata:ital,opsz,wght@0,7..72,300..600;1,7..72,300..500&display=swap">
+<style>
+:root{
+  --noche:#1E2742;
+  --verde:#3E6B55;
+  --sol:#E2A431;
+  --vino:#8A3A4A;
+  --papel:#F1F0EC;
+  --mesa:#DEDCD5;
+  --tinta-suave:#5A6175;
+  --linea:#C9C7C0;
+  --sombra:rgba(30,39,66,.18);
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --texto:"Literata",Georgia,serif;
+  --mano:"Caveat",cursive;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{background:var(--mesa)}
+body{
+  margin:0;background:var(--mesa);color:var(--noche);
+  font-family:var(--texto);font-size:16px;line-height:1.55;
+  padding-top:40px;padding-bottom:64px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1160px;margin:0 auto}
+.kicker{font-family:var(--display);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);margin:0 0 6px}
+h1.hoja{font-family:var(--display);font-weight:500;font-size:clamp(28px,5vw,44px);line-height:1.05;letter-spacing:-.01em;margin:0 0 10px}
+.intro{max-width:62ch;color:var(--tinta-suave);margin:0 0 40px}
+h2.sec{font-family:var(--display);font-weight:500;font-size:20px;margin:56px 0 4px}
+.nota{color:var(--tinta-suave);font-size:14px;margin:0 0 18px;max-width:70ch}
+
+/* ---------- páginas cuadradas ---------- */
+.pliego{display:flex;flex-wrap:wrap;gap:0;box-shadow:0 18px 40px -18px var(--sombra)}
+.pliego.solo{max-width:560px}
+.pag{
+  position:relative;flex:1 1 320px;min-width:0;max-width:580px;
+  aspect-ratio:1/1;container-type:inline-size;overflow:hidden;
+  background:var(--papel);color:var(--noche);
+}
+/* 1pt de impresión = 100cqw/595.3; ampliado 1.3x para pantalla */
+.pag{--pt:calc(100cqw / 595.3 * 1.45)}
+.izq{padding:7.1% 10.5% 9.5% 7.1%;box-shadow:inset -14px 0 18px -14px var(--sombra)}
+.der{padding:7.1% 7.1% 9.5% 10.5%;box-shadow:inset 14px 0 18px -14px var(--sombra)}
+.folio{position:absolute;bottom:4.8%;font-family:var(--display);font-size:max(9px,calc(var(--pt)*7.5));letter-spacing:.08em;color:var(--verde)}
+.izq .folio{left:7.1%}.der .folio{right:7.1%}
+
+/* ---------- portada ---------- */
+.portada{background:var(--noche);color:var(--papel);padding:9%;display:flex;flex-direction:column;justify-content:flex-end}
+.portada svg.cielo{position:absolute;inset:0;width:100%;height:100%}
+.portada .titulo{position:relative;font-family:var(--display);font-weight:500;font-size:calc(100cqw / 595.3 * 40 * 1.25);line-height:1.08;letter-spacing:-.012em;margin:0;max-width:11ch}
+.portada .sub{position:relative;font-family:var(--texto);font-style:italic;font-size:max(13px,calc(100cqw / 595.3 * 13 * 1.25));color:var(--sol);margin:.7em 0 0}
+
+/* ---------- apertura ---------- */
+.apertura{display:flex;flex-direction:column}
+.etq{font-family:var(--display);font-size:max(9px,calc(var(--pt)*7.5));letter-spacing:.14em;text-transform:uppercase;color:var(--verde);margin:0}
+.num{font-family:var(--display);font-weight:300;font-size:calc(var(--pt)*86);line-height:.9;color:var(--verde);margin:.05em 0 0}
+.fila{display:flex;align-items:flex-end;justify-content:space-between;gap:4%;margin-top:3%}
+.semana{display:flex;gap:calc(var(--pt)*3);font-family:var(--display);font-size:max(8px,calc(var(--pt)*6.5));color:var(--tinta-suave)}
+.semana span{width:calc(var(--pt)*12);height:calc(var(--pt)*12);min-width:12px;min-height:12px;display:grid;place-items:center;border:1px solid var(--linea);border-radius:50%}
+.semana .j{background:var(--sol);border-color:var(--sol);color:var(--noche);font-weight:600}
+.motivo{width:30%;max-width:170px;height:auto;flex:none}
+.cap-titulo{font-family:var(--display);font-weight:400;font-size:calc(var(--pt)*28);line-height:1.05;letter-spacing:-.01em;margin:4% 0 0}
+.apertura .cuerpo{margin-top:auto;max-width:66%}
+.cuerpo p{font-family:var(--texto);font-size:max(11px,calc(var(--pt)*10.5));line-height:1.43;margin:0}
+.cuerpo p+p{text-indent:1.4em}
+
+/* ---------- carta ---------- */
+.carta{overflow:visible}
+.carta .filete{display:flex;align-items:center;gap:10px;margin-bottom:5%}
+.carta .filete i{display:block;width:12mm;max-width:12%;height:1px;background:var(--verde)}
+.carta .texto{max-width:88%}
+.carta p{font-family:var(--texto);font-size:max(11px,calc(var(--pt)*10));line-height:1.45;margin:0 0 .62em}
+.carta .saludo{font-style:italic}
+.firma{display:flex;align-items:center;gap:.5em;font-family:var(--display);font-weight:500;font-size:max(13px,calc(var(--pt)*12));margin-top:.4em}
+.firma b{display:inline-block;width:.55em;height:.55em;border-radius:50%;background:var(--sol)}
+
+/* ---------- paleta ---------- */
+.paleta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.color{background:var(--papel);border-radius:4px;overflow:hidden;border:1px solid var(--linea)}
+.color .m{height:88px}
+.color div.d{padding:10px 12px 12px;font-size:13px;line-height:1.4}
+.color strong{font-family:var(--display);font-weight:500;font-size:15px;display:block}
+.color code{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--tinta-suave)}
+
+/* ---------- tipos ---------- */
+.tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.tipo{background:var(--papel);border:1px solid var(--linea);border-radius:4px;padding:18px 18px 16px;min-width:0}
+.tipo .rol{font-family:var(--display);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--verde);margin:0 0 10px}
+.tipo .muestra{margin:0 0 12px;overflow-wrap:anywhere}
+.tipo .spec{font-size:13px;color:var(--tinta-suave);margin:0}
+.t-display{font-family:var(--display);font-weight:500;font-size:34px;line-height:1.05;letter-spacing:-.01em}
+.t-texto{font-family:var(--texto);font-size:17px;line-height:1.5}
+.t-mano{font-family:var(--mano);font-weight:500;font-size:36px;line-height:1.1;color:var(--vino)}
+
+/* ---------- retícula ---------- */
+.reticula{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.reticula svg{width:100%;max-width:320px;height:auto;background:var(--papel);border:1px solid var(--linea)}
+.reticula ul{margin:0;padding-left:18px;font-size:14px;color:var(--tinta-suave);flex:1 1 260px}
+.reticula li{margin-bottom:4px}
+footer{margin-top:56px;font-size:13px;color:var(--tinta-suave)}
+
+@media (max-width:700px){
+  .pliego{flex-direction:column;box-shadow:none;gap:14px}
+  .pag{max-width:none;flex:none;width:100%;box-shadow:0 10px 26px -14px var(--sombra)}
+  .apertura .cuerpo{max-width:100%}
+}
+</style>
+
+<div class="wrap">
+  <p class="kicker">Dirección de arte · muestra</p>
+  <h1 class="hoja">Las cosas pasan por algo</h1>
+  <p class="intro">Libro de 21 × 21 cm, tapa dura y papel mate. Una noche azul con un solo sol pequeño: el clip de sol que ella le pidió quitarse y la noche de estrellas del Cañón de Fernández. Aquí están la portada recomendada y un pliego del capítulo 1 con su texto real.</p>
+
+  <h2 class="sec">Portada recomendada: «Un sol entre estrellas»</h2>
+  <p class="nota">Fondo Noche del Cañón con laminado mate y el disco del clip de sol en hot-foil oro mate. El título y el subtítulo van en las fuentes del libro.</p>
+  <div class="pliego solo">
+    <div class="pag portada" role="img" aria-label="Portada: cielo nocturno azul con estrellas y un disco ámbar; título Las cosas pasan por algo">
+      <svg class="cielo" viewBox="0 0 100 100" aria-hidden="true">
+        <g fill="#F1F0EC" opacity=".72">
+          <circle cx="8" cy="10" r=".35"/><circle cx="17" cy="22" r=".25"/><circle cx="26" cy="7" r=".45"/>
+          <circle cx="34" cy="17" r=".3"/><circle cx="44" cy="9" r=".25"/><circle cx="52" cy="25" r=".4"/>
+          <circle cx="12" cy="36" r=".3"/><circle cx="23" cy="44" r=".25"/><circle cx="38" cy="33" r=".35"/>
+          <circle cx="60" cy="12" r=".3"/><circle cx="91" cy="8" r=".3"/><circle cx="94" cy="34" r=".4"/>
+          <circle cx="62" cy="40" r=".25"/><circle cx="84" cy="46" r=".3"/><circle cx="6" cy="52" r=".25"/>
+          <circle cx="47" cy="48" r=".3"/><circle cx="71" cy="53" r=".25"/><circle cx="31" cy="56" r=".2"/>
+          <circle cx="90" cy="58" r=".25"/><circle cx="58" cy="60" r=".2"/><circle cx="15" cy="62" r=".2"/>
+          <circle cx="80" cy="64" r=".2"/><circle cx="96" cy="70" r=".25"/><circle cx="66" cy="4" r=".2"/>
+        </g>
+        <!-- constelación: tres estrellas unidas -->
+        <g stroke="#F1F0EC" stroke-width=".12" opacity=".55" fill="none">
+          <polyline points="26,7 34,17 52,25"/>
+        </g>
+        <g fill="#F1F0EC"><circle cx="26" cy="7" r=".55"/><circle cx="34" cy="17" r=".45"/><circle cx="52" cy="25" r=".6"/></g>
+        <!-- el clip de sol -->
+        <circle cx="76" cy="24" r="7.6" fill="#E2A431"/>
+      </svg>
+      <p class="titulo">Las cosas pasan por algo</p>
+      <p class="sub">Nuestra historia, Evasof</p>
+    </div>
+  </div>
+
+  <h2 class="sec">Pliego del capítulo 1: apertura y carta</h2>
+  <p class="nota">A la izquierda, la apertura del capítulo; a la derecha, la carta de cierre. El texto está a escala ampliada para pantalla: en impreso, la narración va a 10,5 pt y la carta a 11 pt, con los márgenes reales (lomo 22 mm, exterior 15, superior 15 e inferior 20).</p>
+  <div class="pliego">
+    <div class="pag izq apertura">
+      <p class="etq">Capítulo</p>
+      <p class="num">1</p>
+      <div class="fila">
+        <div class="semana" aria-label="Semana con el jueves marcado">
+          <span>L</span><span>M</span><span>M</span><span class="j">J</span><span>V</span><span>S</span><span>D</span>
+        </div>
+        <!-- Motivo: lentes con el clip de sol levantado -->
+        <svg class="motivo" viewBox="0 0 120 64" aria-label="Lentes con clip de sol levantado" role="img">
+          <g fill="none" stroke="#1E2742" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="12" y="34" width="38" height="24" rx="9"/>
+            <rect x="70" y="34" width="38" height="24" rx="9"/>
+            <path d="M50 40 q10 -6 20 0"/>
+            <path d="M12 40 L3 37"/><path d="M108 40 L117 37"/>
+            <!-- bisagra del clip -->
+            <path d="M60 37 L60 31"/>
+          </g>
+          <!-- clip levantado -->
+          <g stroke="#1E2742" stroke-width="1.1" stroke-linejoin="round">
+            <path d="M14 28 q0 -18 18 -20 h8 q10 0 10 10 v2 q-1 8 -12 8 z" fill="#E2A431"/>
+            <path d="M106 28 q0 -18 -18 -20 h-8 q-10 0 -10 10 v2 q1 8 12 8 z" fill="#E2A431"/>
+            <path d="M50 20 q10 -5 20 0" fill="none"/>
+            <path d="M60 17.5 L60 31" fill="none"/>
+          </g>
+        </svg>
+      </div>
+      <h3 class="cap-titulo">Los jueves</h3>
+      <div class="cuerpo">
+        <p>Todo empezó en un curso de psicología que daban en el trabajo los jueves. El temario prometía enseñarnos a reconocer perfiles de personas y a relacionarnos mejor con los compañeros. Hoy me cuesta no sonreír al recordarlo, porque de todo lo que se explicó en ese salón, lo único que de verdad me dediqué a estudiar fuiste tú.</p>
+        <p>Nadie llega a un curso así esperando que le cambie la vida. Yo tampoco lo esperaba.</p>
+      </div>
+    </div>
+
+    <div class="pag der carta">
+      <div class="filete"><i></i><p class="etq">Carta</p></div>
+      <div class="texto">
+        <p class="saludo">Evasof:</p>
+        <p>Antes mi semana tenía un solo día bueno. Empezaba el lunes y yo ya estaba contando lo que faltaba para el jueves. Todo lo demás era esperar.</p>
+        <p>Ya no cuento así. Ahora un martes cualquiera a tu lado vale como un jueves. Un domingo sin planes, contigo, vale como un jueves. Me bastan unos minutos de verte para que el día valga la pena, y todavía me parece un lujo no tener que esperar toda la semana para hablar contigo.</p>
+        <p>Todavía a veces me da pena, igual que aquel jueves del galón de café. Pero desde entonces ya no me quedo con las ganas: ni de llevarte algo, ni de decirte lo que siento.</p>
+        <p>Gracias por voltear a verme tantas veces en ese curso. Y gracias por pedirme que me quitara el clip, porque desde ese día no he querido tener nada de por medio contigo.</p>
+        <p>Tus ojos siguen siendo muy bonitos. Te lo dije afuera de un salón y hoy te lo vuelvo a decir por escrito, para que se quede guardado aquí y puedas volver a leerlo cuando quieras.</p>
+        <p>Te amo, mi amor.</p>
+        <p class="firma">Sebash <b aria-hidden="true"></b></p>
+      </div>
+      <span class="folio">13</span>
+    </div>
+  </div>
+
+  <h2 class="sec">Paleta</h2>
+  <p class="nota">Son cinco tintas. El ámbar aparece como máximo una vez por pliego y el vino queda solo para las frases de ella.</p>
+  <div class="paleta">
+    <div class="color"><div class="m" style="background:var(--noche)"></div><div class="d"><strong>Noche del Cañón</strong><code>#1E2742 · C95 M80 Y40 K40</code><br>Portada, guardas y texto.</div></div>
+    <div class="color"><div class="m" style="background:var(--verde)"></div><div class="d"><strong>Verde blusa</strong><code>#3E6B55 · C75 M35 Y70 K25</code><br>Números, filetes, etiquetas y lomo.</div></div>
+    <div class="color"><div class="m" style="background:var(--sol)"></div><div class="d"><strong>Clip de sol</strong><code>#E2A431 · C8 M38 Y90 K0</code><br>Un solo acento por pliego; hot-foil en portada.</div></div>
+    <div class="color"><div class="m" style="background:var(--vino)"></div><div class="d"><strong>Vino de Parras</strong><code>#8A3A4A · C30 M85 Y50 K25</code><br>Solo las frases de ella.</div></div>
+    <div class="color"><div class="m" style="background:var(--papel);border-bottom:1px solid var(--linea)"></div><div class="d"><strong>Papel mate</strong><code>#F1F0EC · papel sin tinta</code><br>Fondo del interior (blanco natural).</div></div>
+  </div>
+
+  <h2 class="sec">Tipografías</h2>
+  <div class="tipos">
+    <div class="tipo"><p class="rol">Display</p><p class="muestra t-display">Los jueves</p><p class="spec">Bricolage Grotesque · portada 40 pt, capítulo 28 pt, número 110 pt (light), etiquetas 7,5 pt</p></div>
+    <div class="tipo"><p class="rol">Texto</p><p class="muestra t-texto">Me miraste a los ojos y me dijiste que yo también. <em>No hubo nada más, y no hizo falta.</em></p><p class="spec">Literata · narración 10,5/15 pt, carta 11/16 pt, pies de foto 8/11 pt (cursiva)</p></div>
+    <div class="tipo"><p class="rol">Frases de ella</p><p class="muestra t-mano">Las cosas pasan por algo.</p><p class="spec">Caveat · 18 a 22 pt en Vino de Parras, una vez por capítulo</p></div>
+  </div>
+
+  <h2 class="sec">Retícula</h2>
+  <div class="reticula">
+    <svg viewBox="-3 -3 216 216" role="img" aria-label="Retícula de página derecha: sangrado, seguridad, márgenes y 6 columnas">
+      <rect x="-3" y="-3" width="216" height="216" fill="none" stroke="#8A3A4A" stroke-width=".5" stroke-dasharray="2 2"/>
+      <rect x="0" y="0" width="210" height="210" fill="#F1F0EC" stroke="#1E2742" stroke-width=".6"/>
+      <rect x="5" y="5" width="200" height="200" fill="none" stroke="#E2A431" stroke-width=".5" stroke-dasharray="3 2"/>
+      <g fill="#3E6B55" opacity=".13">
+        <rect x="22" y="15" width="24.67" height="175"/><rect x="51.67" y="15" width="24.67" height="175"/>
+        <rect x="81.33" y="15" width="24.67" height="175"/><rect x="111" y="15" width="24.67" height="175"/>
+        <rect x="140.67" y="15" width="24.67" height="175"/><rect x="170.33" y="15" width="24.67" height="175"/>
+      </g>
+      <rect x="22" y="15" width="113.67" height="175" fill="none" stroke="#3E6B55" stroke-width=".6"/>
+      <line x1="0" y1="0" x2="0" y2="210" stroke="#1E2742" stroke-width="2"/>
+      <text x="25" y="200" font-family="Bricolage Grotesque, sans-serif" font-size="6" fill="#3E6B55">4 col. de texto · 113,7 mm</text>
+    </svg>
+    <ul>
+      <li>Corte de 210 × 210 mm; archivo de 216 × 216 mm con 3 mm de sangrado (línea roja punteada).</li>
+      <li>Margen de seguridad a 5 mm del corte (línea ámbar) y nada importante a menos de 10 mm del lomo.</li>
+      <li>Márgenes: lomo 22 mm, exterior 15, superior 15 e inferior 20. La caja mide 173 × 175 mm.</li>
+      <li>Seis columnas de 24,7 mm con medianiles de 5 mm. El texto ocupa 4 columnas y las 2 exteriores quedan para motivos y frases de ella.</li>
+      <li>Línea base de 15 pt. El folio va a 7,5 pt en Verde blusa, en la esquina inferior exterior.</li>
+    </ul>
+  </div>
+
+  <footer>Muestra interna del libro. Todo el contenido es privado. Especificaciones completas en <em>direccion-de-arte.md</em>.</footer>
+</div>
