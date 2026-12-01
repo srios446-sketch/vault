@@ -50,3 +50,9 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - Vape: sí lo probó. Ella le había dicho que no le daba vape a nadie, pero a él se lo dio sin titubear; lo hizo sentir especial.
 - Café: le dijo "Te quería traer café, pero para no verme tan obvio traje este para todos. ¿Te sirvo un vaso?". Ella supo que era por ella.
 - Carta del 14 de febrero con el primer "te amo por siempre": la escribió ELLA. Él todavía la tiene (fotografiarla/escanearla para el cap. 4).
+
+## Respuestas del 2026-12-01
+- Primer contacto: antes de la plaza Colibrí, en el mismo curso, en la dinámica del "nudo humano". Se buscaron para quedar opuestos y tomarse de la mano. No lo dijeron ni se pusieron de acuerdo; los dos querían ese contacto.
+- Nieve: él la eligió por cercanía y por ser "fit". Disfrutaron tanto la plática que la nieve fea solo fue la excusa. Ella le contó de sus tatuajes, hablaron del tráfico de la ciudad. Siempre tuvieron pláticas profundas, una "intimidad mental": ninguno tuvo problema en hablar de cosas personales, religión, metafísica, experiencias. En esa salida ella empezó a acariciarle el brazo haciéndole "cosquis" (caricias delicadas con uñas o yemas de los dedos).
+- "Yo te amoo": se lo dijo en persona.
+- 14 de febrero: él no fue a trabajar; compró lo que faltaba para el campamento y la vio en su casa. Fueron solos. Antes de agarrar carretera pasaron al trabajo porque a ella se le olvidó la carta en la oficina.
