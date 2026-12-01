@@ -6,7 +6,7 @@ El plan era regresar al Cañón de Fernández, al lugar donde nos hicimos novios
 
 Te lo adelanté hace unas páginas: no pudimos volver. El glamping tuvo un problema con los paneles solares y se canceló. Así, sin más. Un plan con seis meses de significado encima se vino abajo por algo tan poco romántico como unos paneles solares. Si alguien estuviera escribiendo nuestra historia a propósito, seguro habría escogido una excusa más elegante.
 
-En lugar del cañón nos dieron Parras. Y con un día extra.
+En lugar del cañón, los mismos de Glamping Laguna nos dieron Parras. Y con un día extra.
 
 Hoy, cuando pienso en el mejor viaje que hemos hecho juntos, pienso en Parras. Un viaje que no estaba en el plan. Me sigue haciendo gracia: lo mejor que nos ha tocado vivir de viaje empezó con una cancelación.
 
@@ -16,7 +16,11 @@ Me quedo con la pizza que comimos en un restaurante argentino.
 
 Me quedo con la carne asada que preparamos juntos. Hay algo en cocinar con alguien que no pasa cuando simplemente te sirven: los dos con las manos ocupadas, cada quien en lo suyo, y al final una comida que es de los dos.
 
-Me quedo con el glamping. Porque al final sí tuvimos glamping, solo que en otro lugar. Y con el desayuno: hotcakes y huevo con chorizo, que es exactamente lo que uno se merece cuando está de viaje y no tiene prisa por nada.
+Me quedo con el glamping: un contenedor marítimo adaptado, en una nogalera de más de cien años. Esos nogales llevaban un siglo ahí cuando llegamos nosotros, que apenas cumplíamos seis meses. No necesito que eso signifique algo. Me basta con haberlo visto: lo nuestro, tan nuevo, debajo de algo tan viejo.
+
+Me quedo con el desayuno: hotcakes y huevo con chorizo, que es exactamente lo que uno se merece cuando está de viaje y no tiene prisa por nada.
+
+Me quedo con «Con los ojos bien abiertos», que vimos en el proyector. No voy a hacerle reseña. Solo diré que, en un libro que empezó con tus ojos, el título me parece de lo más apropiado.
 
 Me quedo con aquel restaurante bonito, de esos que parecen invitarte a pedir algo sofisticado, donde nosotros pedimos enchiladas suizas. Irónicamente, claro. Hay chistes que solo funcionan entre dos personas, y ese era uno de ellos. Lo pedimos con toda la seriedad del mundo, y el chiste lo entendíamos nosotros, que era lo único que importaba.
 
@@ -38,7 +42,7 @@ Antes yo habría querido saber cuál es ese algo. Habría querido encontrarle ex
 
 Si el glamping del cañón hubiera funcionado, habríamos vuelto a un lugar que ya era nuestro. Habría sido bonito, no lo dudo. Pero como no funcionó, nos llevamos uno nuevo. Ahora tenemos dos lugares en lugar de uno: el cañón, donde empezamos, y Parras, donde cumplimos seis meses sin haberlo planeado.
 
-Y tuvimos un día más. Un día entero que no estaba en ningún calendario, que nadie nos debía y que nos tocó de pura casualidad. Lo pienso y me parece un intercambio injusto, a nuestro favor: nos quitaron unos paneles solares y nos dieron un día extra contigo.
+Y tuvimos un día más. Un día entero que no estaba en ningún calendario y que ni siquiera habíamos pedido. Lo pienso y me parece un intercambio injusto, a nuestro favor: nos quitaron unos paneles solares y nos dieron un día extra contigo.
 
 No conozco mejor negocio.
 
@@ -50,7 +54,7 @@ Evasof:
 
 Tenías razón.
 
-Tú dices que las cosas pasan por algo, y Parras es la mejor prueba que tengo. Íbamos a volver a donde empezamos y terminamos en otro lugar, con un día de más. No sé cuál era ese algo. Ya no necesito saberlo. Me basta con lo que nos tocó: la carne asada, los hotcakes, las enchiladas suizas más irónicas que se han pedido, la ciudad desde el coche y las leyendas de noche.
+Tú dices que las cosas pasan por algo, y Parras es la mejor prueba que tengo. Íbamos a volver a donde empezamos y terminamos en otro lugar, con un día de más. No sé cuál era ese algo. Ya no necesito saberlo. Me basta con lo que nos tocó: los nogales, la carne asada, los hotcakes, las enchiladas suizas más irónicas que se han pedido, la ciudad desde el coche y las leyendas de noche.
 
 Solo dejamos una cosa pendiente: el café de gatos y tortugas. Estaba cerrado, y yo prefiero tomarlo como una invitación.
 
