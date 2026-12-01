@@ -4,9 +4,11 @@ Nos hicimos novios un 14 de febrero. Ya sé lo que parece: el día más obvio de
 
 Ese día no fui a trabajar. Me lo dediqué a comprar lo que faltaba para el campamento, y después te vi en tu casa. Íbamos a ir solos al Cañón de Fernández. Antes de agarrar carretera tuvimos que pasar al trabajo, porque se te había olvidado algo en la oficina: una carta.
 
-Esa carta era para mí. La escribiste tú, de tu mano, y en ella me dijiste por primera vez una frase que después se volvería nuestra. Pienso a veces en lo cerca que estuvo de quedarse ahí, en la oficina, mientras nosotros nos íbamos al cañón sin ella. Que el primer «por siempre» de nuestra historia casi se quede olvidado en el trabajo me da risa, y también un poco de vértigo. Pero no se quedó. Todavía la tengo. La he guardado todo este año, y por eso está aquí, en esta página, tal como me la diste.
+Esa carta era para mí. La escribiste tú, de tu mano, para ese 14 de febrero. Pienso a veces en lo cerca que estuvo de quedarse ahí, en la oficina, mientras nosotros nos íbamos al cañón sin ella. Que esa carta casi se quede olvidada en el trabajo me da risa, y también un poco de vértigo. Pero no se quedó. Todavía la tengo. La he guardado todo este año, la he releído más de una vez, y por eso está aquí, en esta página, tal como me la diste.
 
-Recibir esa frase por escrito, de ti, el mismo día en que te pedí que fueras mi novia, es algo que todavía me cuesta creer. Hay palabras que uno se guarda para cuando lleva años con alguien, y esa es una de ellas. Tú no esperaste. Me la diste el primer día, en papel, para que pudiera volver a leerla cuando quisiera. Y desde entonces la he escuchado muchas veces de tu voz, y siempre suena igual: firme, sincera, bonita. Nunca la dices de pasada ni para llenar un silencio. La dices como quien sabe lo que está diciendo.
+No voy a repetirla; la tienes completa aquí mismo. Solo quiero quedarme con una línea. Escribiste que este amor que tenemos tú y yo, como lo habíamos dicho muchas veces, «nos lo merecemos». Me gusta que no lo escribiste como suerte, sino como algo que nos correspondía a los dos, y para lo que tú, según me escribiste, ya estabas preparada. Leer eso el mismo día en que te pedí que fueras mi novia es algo que todavía me cuesta creer.
+
+Hay otra frase tuya que no viene en esa carta y que aun así pertenece a este capítulo, porque es la que más te creo. La he escuchado muchas veces de tu voz, y siempre suena igual: firme, sincera, bonita. Nunca la dices de pasada ni para llenar un silencio. La dices como quien sabe lo que está diciendo.
 
 *Te amo por siempre.*
 
@@ -38,7 +40,7 @@ Evasof:
 
 Y aun así, cuando tú me lo dices, te creo.
 
-Tengo tu carta guardada desde hace un año, y no hay vez que la lea sin creerte. Te creo por cómo lo dices: sin adornos, con esa voz firme que no deja espacio para la duda. Te creo porque no lo dices para quedar bien ni para salir del paso. Te creo porque lo que haces todos los días va en la misma dirección que lo que dices, y cuando las palabras y los hechos caminan juntos, ya no hace falta pedir pruebas.
+Te creo por cómo lo dices: sin adornos, con esa voz firme que no deja espacio para la duda. Y te creo porque tengo tu carta. Esas palabras no vienen en ella, pero viene todo lo que las sostiene: me das las gracias por respetarte, por comprenderte, por hacerte reír, por dejarte ver tus errores. Quien escribe así no dice «por siempre» a la ligera. Lo que dices, lo que escribiste y lo que haces todos los días van en la misma dirección, y cuando las palabras y los hechos caminan juntos, ya no hace falta pedir pruebas.
 
 Y te creo, sobre todo, porque yo también lo siento. No es una promesa que me hagas tú sola; es una que hacemos los dos, y que se va cumpliendo de a poco: un 14 de febrero, y luego otro, y luego otro.
 
