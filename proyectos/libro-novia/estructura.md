@@ -12,7 +12,7 @@
 | 1 | Los jueves | El curso, la blusa verde, los ojos bonitos y el clip de sol | Ahora cualquier día con ella vale como un jueves |
 | 2 | La nieve más fea del mundo | Primera cita, plaza Colibrí, la caricia en el brazo | Lo peor que ha probado vive en uno de sus mejores recuerdos |
 | 3 | Slide Away / "amoo" | La canción y los mensajes de "amoo" hasta el "yo te amoo" | Le contesta la canción |
-| 4 | Bajo las estrellas | 14 de febrero: la carta del "te amo por siempre" y el Cañón de Fernández | Por qué le cree cuando dice "por siempre" |
+| 4 | Bajo las estrellas | 14 de febrero: la carta de ella (casi olvidada en la oficina) y el Cañón de Fernández | Por qué le cree cuando dice "por siempre" |
 | 5 | Paz | Cuándo supo que la amaba; su olor (Carolina Herrera) | Qué es esa paz, en concreto |
 | 6 | Un día extra | Parras, 6 meses, el glamping cancelado | "Las cosas pasan por algo"; volver al café cerrado |
 | 7 | Sin pedírmelo | Los gestos chicos; "bebé muy titito" | Lo que más ama es lo que ella no pide |

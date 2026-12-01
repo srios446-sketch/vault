@@ -60,3 +60,5 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - La carta de ella: sí la relee.
 - Perfume: Carolina Herrera Good Girl Blush.
 - Cap. 1: se queda "iba preparado para un no".
+- "Por dejarme ver mis errores": confirmado.
+- El primer "te amo por siempre" NO fue en la carta del 14 de febrero ni en ese momento. No vincularlos.
