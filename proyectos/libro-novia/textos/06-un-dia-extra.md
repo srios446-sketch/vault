@@ -16,7 +16,7 @@ Me quedo con la pizza que comimos en un restaurante argentino.
 
 Me quedo con la carne asada que preparamos juntos. Hay algo en cocinar con alguien que no pasa cuando simplemente te sirven: los dos con las manos ocupadas, cada quien en lo suyo, y al final una comida que es de los dos.
 
-Me quedo con el glamping: un contenedor marítimo adaptado, en una nogalera de más de cien años. Esos nogales llevaban un siglo ahí cuando llegamos nosotros, que apenas cumplíamos seis meses. No necesito que eso signifique algo. Me basta con haberlo visto: lo nuestro, tan nuevo, debajo de algo tan viejo.
+Me quedo con el glamping: un contenedor marítimo adaptado, en una nogalera de más de cien años. Esos nogales llevaban un siglo ahí cuando llegamos nosotros, que apenas cumplíamos seis meses. Me gustó pensar que lo nuestro, que apenas empezaba, también podía echar raíz así.
 
 Me quedo con el desayuno: hotcakes y huevo con chorizo, que es exactamente lo que uno se merece cuando está de viaje y no tiene prisa por nada.
 
