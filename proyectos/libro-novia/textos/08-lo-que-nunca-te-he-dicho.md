@@ -36,7 +36,7 @@ Tienes una frase que contesta todo esto mejor que cualquier cosa que yo pudiera 
 
 Me gusta mucho esa palabra: «ya». No dice «me vas a tener si…». No dice «cuando seas suficiente». No pone condiciones ni fechas. Dice que lo que mi miedo cree que tengo que ganarme, tú ya me lo diste.
 
-Lo curioso es que la respuesta la tenía guardada desde el primer día. En la carta que me diste aquel 14 de febrero me llamaste «un hombre muy valioso, lleno de virtudes y cualidades». Yo, que a veces dudo de ser suficiente, tengo por escrito, de tu mano, que así me viste desde el principio. Y en esa misma carta me diste las gracias por aceptarte como eres. Nunca lo había pensado así: lo que yo siento que tú me das, tú sentías que yo te lo daba a ti.
+Lo curioso es que la respuesta la tenía guardada desde el primer día. En la carta que me diste aquel 14 de febrero me llamaste «un hombre muy valioso, lleno de virtudes y sonrisas». Yo, que a veces dudo de ser suficiente, tengo por escrito, de tu mano, que así me viste desde el principio. Y en esa misma carta me diste las gracias por aceptarte como eres. Nunca lo había pensado así: lo que yo siento que tú me das, tú sentías que yo te lo daba a ti.
 
 Cuando me siento solo, me acuerdo de que me tienes. Cuando siento que no soy suficiente, me acuerdo de que no me pediste ser más para quedarte. Cuando quiero sentir que me aman como yo amo, me acuerdo de tu mano buscando la mía sin que yo se lo pida.
 
