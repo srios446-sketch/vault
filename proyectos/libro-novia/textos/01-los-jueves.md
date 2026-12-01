@@ -14,6 +14,8 @@ Lo irónico es que estábamos aprendiendo justamente a convivir con los demás. 
 
 Lo que sí sabíamos hacer era mirarnos. Durante un buen tiempo nos volteamos a ver una y otra vez. Al principio podía pasar por casualidad. Después ya no.
 
+Un jueves el curso nos puso a hacer el nudo humano. Sin decirnos nada y sin ponernos de acuerdo, nos buscamos para quedar uno frente al otro y tomarnos de la mano. Ninguno de los dos lo dijo, pero los dos queríamos ese contacto.
+
 En esa misma época quise llevarte un café. Me dio algo de pena, pero tampoco me quería quedar con las ganas, así que un jueves llegué con un galón de Starbucks para todo el grupo. Y te lo dije tal cual:
 
 —Te quería traer café, pero para no verme tan obvio traje este para todos. ¿Te sirvo un vaso?

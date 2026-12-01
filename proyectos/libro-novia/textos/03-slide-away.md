@@ -24,9 +24,9 @@ Me acuerdo de esa etapa con mucho cariño, porque tenía algo de juego y algo de
 
 Visto desde fuera, cualquiera habría pensado que era una tontería: dos adultos mandándose «amo» por cualquier cosa. Visto desde dentro, era la forma más segura que habíamos encontrado de acercarnos sin arriesgarlo todo de golpe.
 
-Hasta que un día lo di yo. Te dije «yo te amoo».
+Hasta que un día lo di yo. No fue por mensaje: te lo dije en persona, de frente. «Yo te amoo».
 
-Así, con tus dos o.
+Así, alargando la o, como tú la escribías.
 
 Pude haberlo dicho de otra forma, más seria, más correcta. No quise. Esa palabra ya era nuestra, y me pareció que lo justo era usarla completa, con todo lo que había cargado durante ese tiempo.
 
