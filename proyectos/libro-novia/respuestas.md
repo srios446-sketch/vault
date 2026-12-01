@@ -56,3 +56,7 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - Nieve: él la eligió por cercanía y por ser "fit". Disfrutaron tanto la plática que la nieve fea solo fue la excusa. Ella le contó de sus tatuajes, hablaron del tráfico de la ciudad. Siempre tuvieron pláticas profundas, una "intimidad mental": ninguno tuvo problema en hablar de cosas personales, religión, metafísica, experiencias. En esa salida ella empezó a acariciarle el brazo haciéndole "cosquis" (caricias delicadas con uñas o yemas de los dedos).
 - "Yo te amoo": se lo dijo en persona.
 - 14 de febrero: él no fue a trabajar; compró lo que faltaba para el campamento y la vio en su casa. Fueron solos. Antes de agarrar carretera pasaron al trabajo porque a ella se le olvidó la carta en la oficina.
+- "Yo te amoo": en persona; no recuerda bien dónde.
+- La carta de ella: sí la relee.
+- Perfume: Carolina Herrera Good Girl Blush.
+- Cap. 1: se queda "iba preparado para un no".
