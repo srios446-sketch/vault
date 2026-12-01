@@ -63,3 +63,4 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - "Por dejarme ver mis errores": confirmado.
 - El primer "te amo por siempre" NO fue en la carta del 14 de febrero ni en ese momento. No vincularlos.
 - Parras: el día extra se los dio la misma empresa, Glamping Laguna. En Parras también se quedaron en glamping: un contenedor marítimo adaptado, en una nogalera de más de 100 años. Vieron "Con los ojos bien abiertos" (Eyes Wide Shut) en el proyector. Sobran fotos del viaje.
+- Día extra en Parras: no lo pidieron; Glamping Laguna se los ofreció como compensación.
