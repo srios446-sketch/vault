@@ -30,3 +30,10 @@
 
 ## Formato
 21 × 21 cm, tapa dura, papel mate 150–170 g, ~56 páginas. Textos aprobados a inicios de enero; a imprenta a más tardar el 20 de enero de 2027.
+
+## Segunda parte: álbum (decidido 2026-12-01)
+- Un solo libro, dos partes. Tras la parte 1, portadilla de separación y luego el álbum.
+- ~24 fotos, una por página, a sangre (hasta el borde de la hoja).
+- Pie discreto con fecha y lugar (ej. "Parras · agosto 2026").
+- Orden por sensación (ritmo y color), no cronológico.
+- Extensión total estimada: ~56 págs. de historia + portadilla + 24 de álbum ≈ 84 págs.
