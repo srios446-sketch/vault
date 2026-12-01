@@ -1,6 +1,6 @@
 # Dirección de arte: *Las cosas pasan por algo*
 
-Subtítulo: *Nuestra historia, Evasof*. 21 × 21 cm, tapa dura, papel mate de 150 a 170 g, unas 56 páginas. Imprenta: a más tardar el 20-ene-2027.
+Subtítulo: *Nuestra historia, Evasof*. 21 × 21 cm, tapa dura cosida, un solo papel couché mate de 170 g, **84 páginas en dos partes** (historia + álbum de fotos; ver sección 8). Imprenta: a más tardar el 20-ene-2027.
 Muestra visual: `diseno/muestra.html`.
 
 ## 1. Concepto visual
@@ -19,7 +19,7 @@ Evitar: corazones, rosa, dorados brillantes, texturas de acuarela, "crema + seri
 | **Verde blusa** | `#3E6B55` | 75 / 35 / 70 / 25 | Números de capítulo, filetes, etiquetas ("Carta", folios) y lomo. Es el color de la primera vez que la vio. |
 | **Clip de sol** | `#E2A431` | 8 / 38 / 90 / 0 | Acento, como máximo una vez por pliego: el disco de portada, el jueves marcado, el sello de las cartas. En portada va en **hot-foil oro mate** o en tinta directa (Pantone 143 C aprox.). |
 | **Vino de Parras** | `#8A3A4A` | 30 / 85 / 50 / 25 | Solo para las frases literales de ella. Parras es tierra de vino, y es el color de lo que ella dice. |
-| **Papel mate** | `#F1F0EC` | 3 / 2 / 5 / 0 (o papel sin tinta) | Fondo del interior. Se pide papel **blanco natural mate**, no ahuesado, y no se imprime fondo. El hex solo sirve para pantalla. |
+| **Papel mate** | `#F1F0EC` | 3 / 2 / 5 / 0 (o papel sin tinta) | Fondo del interior. Se pide **couché (estucado) mate blanco**, no ahuesado, y no se imprime fondo (ver 8.5). El hex solo sirve para pantalla. |
 
 Reglas: el texto nunca va en ámbar. El vino nunca se usa como fondo grande. En imprenta, pedir prueba de color física (prueba contractual o pliego impreso) antes del tiraje, porque el azul y el verde son los primeros que se desvían en papel mate.
 
@@ -56,7 +56,7 @@ Epígrafe de Oasis: Literata cursiva 13 pt, sin traducir. Exportar el PDF con la
 3. **Página de foto**
    - Hay tres variantes: (a) una foto a sangre en la página completa; (b) una foto centrada en la caja con un aire de 15 mm de papel alrededor; (c) una rejilla de 2 × 2 fotos con 4 mm de medianil para fotos de celular de calidad desigual.
    - El pie de foto va abajo a la izquierda, en Literata cursiva 8 pt: lugar y fecha, y nada más.
-   - Nunca se pone texto encima de una foto.
+   - En la Parte 1 nunca se pone texto encima de una foto. La única excepción es el pie del álbum (Parte 2, ver 8.3).
 4. **Página de carta** (cierre de capítulo)
    - Siempre va en página propia y con más aire: el texto se reduce a 3 columnas centradas (unos 84 mm) y va a 11/16 pt.
    - Arriba, la etiqueta "CARTA" en Verde blusa con un filete de 12 mm. Luego "Evasof:" en Literata cursiva.
@@ -137,8 +137,147 @@ Extras opcionales en el mismo estilo:
 - **Capturas de pantalla** (mensajes "amoo", "Slide Away"):
   - Recomponerlas tipográficamente: el texto exacto del mensaje en Literata dentro de una burbuja dibujada en línea fina, con la fecha.
   - Si la captura original es importante, va pequeña (máximo 7 cm de alto), como documento.
-- **Archivo final:** CMYK con el perfil que indique la imprenta (típicamente FOGRA39 o el de papel no estucado si lo piden). TIFF o JPG al 100 %, a 300 ppp.
+- **Archivo final:** CMYK con el perfil que indique la imprenta (típicamente FOGRA39, para papel estucado). TIFF o JPG al 100 %, a 300 ppp.
+
+## 8. Parte 2: álbum
+
+Un solo volumen con dos partes. La **Parte 1** es la historia (secciones 1 a 7). La **Parte 2** es un álbum de unas 24 fotos, **una por página, a sangre**, con un pie mínimo de lugar y fecha y ordenadas por sensación, no por fecha.
+
+### 8.1 Portadilla de separación
+
+- **Pliego doble en Noche del Cañón a sangre**, el único momento del interior en que se repite la portada.
+  - **Página izquierda (par):** solo el cielo de la portada (las mismas estrellas y la misma constelación de tres) en papel al 70 %, sin texto.
+  - **Página derecha (impar):**
+    - El disco Clip de sol, ahora **abajo a la derecha, más pequeño (14 mm) y "bajando"**, recortado por el borde inferior de la caja. En la portada el sol está arriba; aquí la noche ya pasó por el libro.
+    - Arriba a la izquierda, en Bricolage 7,5 pt versalitas en Verde blusa aclarado (papel al 60 % si el verde no se lee sobre azul), "SEGUNDA PARTE". Debajo, el título de la parte en Bricolage 28 pt, en papel.
+- **Título de la parte:** a elegir por Sebastian (propuestas: "Lo que vimos", "Un año, en fotos", o solo "Álbum"). *[PENDIENTE]*
+- **Simetría:** la Parte 1 abre con una portadilla igual pero en una sola página derecha ("PRIMERA PARTE · Nuestra historia"), con el disco arriba como en la portada.
+- **Impresión:** CMYK normal; el foil queda solo en la tapa. El azul a sangre en dos páginas seguidas pide revisar con la imprenta el **repinte** (secado) en couché mate.
+
+### 8.2 Especificación técnica a sangre
+
+- **Archivo por foto:** 216 × 216 mm (210 + 3 mm de sangrado por lado), cuadrado, CMYK FOGRA39, TIFF o JPG al 100 %.
+- **Resolución:**
+  - **Ideal (300 ppp): 2551 × 2551 px** de recorte cuadrado útil. Pedir **≥ 2560 px en el lado corto**.
+  - **Mínimo aceptable (250 ppp): 2126 × 2126 px.**
+  - **Excepción (200 ppp, 1701 px):** solo fotos nocturnas o con movimiento, donde el detalle fino no importa. Por debajo de eso, la foto no entra al álbum (puede ir pequeña en la Parte 1).
+- **Referencia de celular:** cualquier foto original de 12 MP (4032 × 3024) sobra, porque el cuadrado da 3024 px (unos 355 ppp). Las de WhatsApp (1600 × 1200) **no sirven a sangre**. Las capturas y los cuadros de video (1080 × 1920) tampoco.
+- **Fotos 4:3 (horizontal o vertical):** el recorte a cuadrado pierde el 25 % del lado largo.
+  - En **horizontales**, recortar los costados. Ojo con el lado del lomo (ver 8.4).
+  - En **verticales**, recortar de arriba y abajo; casi siempre conviene quitar cielo o piso, no cabezas.
+- **Fotos 9:16 (verticales de cámara, por ejemplo 2268 × 4032):** pierden el 44 % del alto.
+  - Funcionan solo si el sujeto ocupa una franja horizontal (personas de cuerpo medio, una mesa, un paisaje con horizonte).
+  - Si son retratos de cuerpo entero, mejor dejarlas para la Parte 1 (variante con aire de papel).
+- **Cómo elegir el encuadre:**
+  1. Ojos o caras en el tercio superior, nunca cortados.
+  2. Horizonte recto y en un tercio, no al centro.
+  3. Dejar espacio hacia donde miran o se mueven las personas.
+  4. Si dos personas quedan muy separadas, elegir una y no partirlas.
+- **Zonas seguras dentro del cuadrado de 210 mm:**
+  - **Caras y elementos clave:** a **≥ 25 mm del lomo** y a **≥ 12 mm de los otros tres cortes** (los 3 mm de sangrado se cortan y la guillotina puede desviarse 1 o 2 mm).
+  - **Zona prohibida para caras:** los 25 mm junto al lomo, que en página izquierda es la franja derecha y en página derecha la izquierda. **Al recortar una horizontal, el sujeto se desplaza hacia el corte exterior.**
+
+### 8.3 El pie de foto
+
+- **Texto:** solo "Lugar · mes año" ("Parras · agosto 2026"), sin punto final y en minúsculas salvo nombres propios.
+- **Tipografía:** Bricolage Grotesque 400, **7 pt**, tracking +6 %, en una sola línea.
+- **Posición:** esquina **inferior exterior**, con la línea base a 12 mm del corte inferior y alineado a 12 mm del corte exterior. Nunca del lado del lomo.
+- **Color, sin caja:**
+  - Se mide el fondo local (la zona de unos 50 × 8 mm donde cae el pie).
+  - Si es oscuro (luminosidad L* < 50), el pie va en **papel #F1F0EC al 100 %**.
+  - Si es claro, va en **Noche del Cañón** (impreso como C70 M55 Y15 K80).
+  - Contraste mínimo de 4,5:1 contra el promedio de esa zona.
+- **Si la zona es ruidosa** (follaje, letreros, luces):
+  1. Mover el pie a la esquina **superior** exterior, con la misma distancia.
+  2. Si tampoco funciona, aplicar en la foto un ajuste local imperceptible: oscurecer o aclarar −8 a −12 % de exposición con degradado suave en esa esquina, sin que se note como mancha.
+  3. Nunca usar caja, sombra paralela ni contorno.
+- **Prueba:** el Maquetador marca en la plantilla (8.6) el color y la esquina de cada pie, y se revisan todos en la prueba física.
+
+### 8.4 El lomo
+
+- **Encuadernación cosida, tapa dura:** el pliego no abre del todo plano y se pierden de **6 a 10 mm por página** en la curva del lomo, más la sombra de la curvatura.
+- **Decisión: una foto por página, nunca a doble página.** Una foto que cruce el lomo pierde justo el centro, que casi siempre es lo importante. Además, una foto por página permite ordenar de a dos (ver 8.6).
+- **Márgenes de seguridad en la página de foto:**
+  - Lomo: 25 mm (nada importante).
+  - Cortes exterior, superior e inferior: 12 mm para caras y texto.
+  - Sangrado: 3 mm en los cuatro lados. **También del lado del lomo:** la foto se extiende hasta el lomo y la imprenta decide el corte.
+- **Layflat:** no hace falta, porque no hay fotos a doble página (ver 8.5).
+
+### 8.5 Papel (uno solo para texto y foto)
+
+- **Recomendación:** **couché mate (estucado mate) de 170 g**, blanco, no ahuesado.
+  - El estucado retiene la tinta en la superficie: las fotos a sangre conservan negros y color, y el azul de la portadilla no se "chupa".
+  - El acabado mate no refleja, así que el texto se lee cómodo con cualquier luz.
+  - 170 g da la opacidad necesaria para que una foto oscura no se transparente en la página de al lado. 150 g es el mínimo.
+- **Alternativas:**
+  - **Satinado (silk/semimate):** fotos un poco más vivas, pero reflejos en el texto. Aceptable si la imprenta no tiene couché mate en 170 g.
+  - **Brillante:** no, por los reflejos y porque se marca con los dedos.
+  - **Papel sin estucar tipo bond o Munken:** el texto es bonito, pero las fotos quedan apagadas y lavadas. No para un álbum a sangre.
+- **Qué pedir a la imprenta:**
+  - Couché mate 170 g en interiores, tapa dura con forro impreso, laminado mate y hot-foil en el disco.
+  - Encuadernación **cosida** en cuadernillos.
+  - Guardas en Noche del Cañón (o papel de color azul oscuro).
+  - **Prueba física impresa** de: la portadilla, 2 fotos del álbum (una clara y una oscura), el pliego de la carta original y una página de texto.
+- **Costo relativo** (orientativo, a confirmar con la cotización):
+
+| Opción | Costo |
+|---|---|
+| Couché mate 170 g, cosido | **1×** (base) |
+| Satinado 170 g | ~1× |
+| Sin estucar premium | ~1,1–1,2× |
+| Layflat (páginas gruesas montadas) | **~1,6–2,5×** |
+
+  Layflat **no** se recomienda: el proyecto no tiene fotos a doble página, y las páginas rígidas cambian la sensación de "libro" en la parte de texto.
+
+### 8.6 Ordenar "por sensación"
+
+- **Cómo se ve:** cada pliego del álbum muestra **dos fotos frente a frente**, así que se ordena **por parejas** (12 pliegos), no foto por foto.
+- **Las parejas deben dialogar:** misma temperatura de color o un contraste claro y deliberado (claro con oscuro, cerca con lejos), nunca dos fotos que "pelean" a medias.
+- **Arco de la secuencia (12 pliegos):**
+
+| Pliegos | Momento | Sensación |
+|---|---|---|
+| 1–2 | **Inicio** | Luminosas, cálidas y tranquilas, con primeros planos o detalles. Abre una foto clara en página derecha, frente a la portadilla. |
+| 3–5 | **Movimiento** | Viajes, carretera, comida, risa. Escalas que alternan (lejos/cerca) y colores más saturados. |
+| 6–7 | **Centro: la noche** | Las fotos oscuras y frías juntas (Cañón, estrellas, tour de leyendas). Es el eco de la portadilla. |
+| 8–10 | **Amanecer y calma** | Luz suave, interiores, gestos chicos (manos, abrazos, mirarse). |
+| 11–12 | **Cierre** | Las dos fotos más queridas de los dos juntos. La última, cálida y cercana, en página derecha, antes de la página final ("Café de gatos y tortugas, Parras. Pendiente."). |
+
+- **Reglas de ritmo:**
+  - No más de **2 pliegos oscuros seguidos** fuera del centro, ni más de 3 claros seguidos.
+  - Alternar escala: no dos paisajes lejanos seguidos, ni dos selfies seguidas.
+  - No repetir el mismo lugar en pliegos consecutivos, salvo que la pareja sea del mismo momento.
+  - Duotono Noche/papel en el álbum: **máximo 2 fotos, y juntas en el centro**.
+- **Plantilla de selección para el Maquetador:** un archivo `diseno/album-seleccion.md` (o una hoja de cálculo), una fila por foto, con estas columnas:
+
+| Pliego | Lado | Archivo | Px (lado corto) | Lugar · mes año (pie) | Luz (C/M/O) | Temperatura (cálida/neutra/fría) | Escala (cerca/medio/lejos) | Quién (ella/él/ambos/nadie) | Sensación (1 palabra) | Recorte (de 4:3 o 9:16, qué se quita) | Cara a ≥ 25 mm del lomo (sí/no) | Pie: esquina y color | Notas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+  - **Proceso:**
+    1. Sebastian elige de 35 a 40 candidatas y pone el pie de cada una.
+    2. Se descartan las que no lleguen a 2126 px.
+    3. Se llenan Luz, Temperatura, Escala y Sensación.
+    4. Se arman primero las 12 parejas y luego se ordenan con el arco de arriba.
+    5. Se imprime un "mapa" de miniaturas de los 12 pliegos para revisar el ritmo de un vistazo antes de maquetar.
+
+### 8.7 Total de páginas
+
+| Sección | Páginas |
+|---|---|
+| Parte 1: historia (preliminares, epígrafe, dedicatoria, 8 capítulos, carta final; incluye su portadilla) | 56 |
+| Portadilla de la Parte 2 (pliego doble) | 2 |
+| Álbum: 24 fotos, una por página | 24 |
+| Final: página "Café de gatos y tortugas, Parras. Pendiente." + colofón | 2 |
+| **Total** | **84** (múltiplo de 4) |
+
+- La página final del "café pendiente" pasa al final del libro, después del álbum, y queda como cierre de todo.
+- **Cuadernillos:** si la imprenta trabaja en cuadernillos de 16, 84 = 5 × 16 + 4 (normalmente se acepta con un cuadernillo de 4). Si piden múltiplo de 16 exacto, hay dos opciones:
+  - **80:** 22 fotos, o la historia en 54.
+  - **96:** hasta 34 fotos, o más aire en la historia.
+- Confirmar con la cotización.
 
 ## Pendientes de dirección de arte
-- Confirmar con la imprenta: hot-foil disponible, perfil de color, gramaje final y tipo de encuadernación (cosida, para que el pliego del cap. 4 abra plano).
+- Confirmar con la imprenta: hot-foil disponible, perfil de color, couché mate de 170 g, encuadernación cosida, tamaño de cuadernillo (para 80, 84 o 96 páginas) y costo de la prueba física.
+- Título de la Parte 2 (portadilla).
+- Selección de las ~24 fotos del álbum, en originales de ≥ 2560 px en el lado corto (mínimo 2126 px).
 - Confirmar el tamaño real de la carta original para fijar su escala.
