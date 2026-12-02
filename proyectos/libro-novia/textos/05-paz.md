@@ -18,7 +18,7 @@ Creo que esa fue una de las primeras pistas. Uno no se pone así de feliz por un
 
 Después vino algo que me tomó más tiempo entender: en ti vi un reflejo de mí mismo.
 
-No quiero decir que seamos iguales, porque no lo somos, y qué bueno. Quiero decir que, mirándote, me reconocí. Desde nuestra primera salida hablamos de cosas que no se platican con cualquiera: de lo personal, de religión, de metafísica, de lo que a cada uno le había tocado vivir. A ninguno de los dos le costó abrirse. Y en esas pláticas me pasaba algo extraño y bonito: te escuchaba a ti y sentía que también me estaba entendiendo a mí.
+No quiero decir que seamos iguales, porque no lo somos, y qué bueno. Quiero decir que, mirándote, me reconocí. No pasó de golpe ni en una sola plática. Pasó en los momentos difíciles, en las experiencias que nos ha tocado atravesar a lo largo de este camino, y en que a tu lado pude ver mis propias heridas. Ahí, en lo que no era fácil, me encontré contigo y me encontré a mí.
 
 Tal vez de ahí venía la paz. Es difícil estar a la defensiva frente a alguien en quien te reconoces.
 
