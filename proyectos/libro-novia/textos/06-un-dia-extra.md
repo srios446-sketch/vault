@@ -22,9 +22,11 @@ Me quedo con el desayuno: hotcakes y huevo con chorizo, que es exactamente lo qu
 
 Me quedo con «Con los ojos bien abiertos», que vimos en el proyector. No voy a hacerle reseña. Solo diré que, en un libro que empezó con tus ojos, el título me parece de lo más apropiado.
 
-Me quedo con aquel restaurante bonito, de esos que parecen invitarte a pedir algo sofisticado, donde nosotros pedimos enchiladas suizas. Irónicamente, claro. Hay chistes que solo funcionan entre dos personas, y ese era uno de ellos. Lo pedimos con toda la seriedad del mundo, y el chiste lo entendíamos nosotros, que era lo único que importaba.
+Me quedo con aquel restaurante bonito. Llegamos justo cuando estaban cambiando la carta, así que nuestro desayuno terminó siendo lo de la comida: nada de un desayuno tradicional, sino enchiladas suizas a una hora en la que nadie las pide. Todavía me da risa.
 
-Me quedo con la ciudad vista desde el coche. Recorrimos Parras manejando, y me gustaba ese ritmo: ver pasar las calles contigo al lado, sin tener que llegar a ningún lado en particular.
+Me quedo con la nieve de Parvada. De dulce de leche, que era el único sabor. Es la mejor nieve que he probado, y la probamos juntos. Gracias por insistir en que fuéramos por ella. Después de la nieve más fea del mundo, me tocó la mejor, y también contigo.
+
+Me quedo con la ciudad vista desde el carro. Recorrimos Parras manejando, y me gustaba ese ritmo: ver pasar las calles contigo al lado, sin tener que llegar a ningún lado en particular.
 
 Me quedo con el tour de leyendas, de noche. Las leyendas se quedaron allá, en sus calles. Lo que me traje fue la noche, y haberla pasado contigo.
 
@@ -54,11 +56,11 @@ Evasof:
 
 Tenías razón.
 
-Tú dices que las cosas pasan por algo, y Parras es la mejor prueba que tengo. Íbamos a volver a donde empezamos y terminamos en otro lugar, con un día de más. No sé cuál era ese algo. Ya no necesito saberlo. Me basta con lo que nos tocó: los nogales, la carne asada, los hotcakes, las enchiladas suizas más irónicas que se han pedido, la ciudad desde el coche y las leyendas de noche.
+Tú dices que las cosas pasan por algo, y Parras es la mejor prueba que tengo. Íbamos a volver a donde empezamos y terminamos en otro lugar, con un día de más. No sé cuál era ese algo. Ya no necesito saberlo. Me basta con lo que nos tocó: los nogales, la carne asada, los hotcakes, las enchiladas suizas de desayuno, la nieve de dulce de leche, la ciudad desde el carro y las leyendas de noche.
 
 Solo dejamos una cosa pendiente: el café de gatos y tortugas. Estaba cerrado, y yo prefiero tomarlo como una invitación.
 
-Te propongo que volvamos. Que manejemos otra vez hasta Parras y que esta vez lo encontremos abierto. Y si vuelve a estar cerrado, que nos riamos igual y busquemos otro lugar bonito donde pedir algo irónicamente.
+Te propongo que volvamos. Que manejemos otra vez hasta Parras y que esta vez lo encontremos abierto. Y si vuelve a estar cerrado, que nos riamos igual y busquemos otro lugar bonito donde desayunar enchiladas.
 
 Al final de este libro dejé un espacio para ese café. Todavía está vacío. Quiero llenarlo contigo.
 
