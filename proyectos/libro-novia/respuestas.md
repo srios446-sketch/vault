@@ -75,3 +75,9 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - El giro se cuenta sin explicar: "Al principio no te buscaba para nada más que platicar. No sé en qué jueves cambió eso."
 - Al inicio lo que sentía: curiosidad.
 - Confirmado (2-dic): se queda "toda la semana pensaba en que se acercaba el jueves"; la nieve "ninguno le habría puesto el nombre de cita" es fiel; sí recuerda una noche del carro en particular (por contar).
+
+## La noche del carro (2-dic)
+- En el carro hablaban de todo: de que las cosas pasan por algo; que la vida no siempre sucede como uno quiere o espera, pero hay un propósito para los momentos y las personas llegan en el momento adecuado.
+- En el curso hubo una actividad de quedarse viendo de frente con otra persona: para muchos fue incómodo, para otros pura risa.
+- Una noche en el carro, a ella se le ocurrió replicarla: quedarse viendo a los ojos. Unos 10 minutos, de cerca, sin incomodidad, con mucha intriga, viendo cada detalle. Ella le tocaba la cara de una manera muy tierna.
+- Se dieron cuenta de que la presencia del otro les daba tranquilidad: nada de pena ni risas nerviosas, una comodidad genuina y ganas de seguir viéndose a los ojos. Para él, momento importante.
