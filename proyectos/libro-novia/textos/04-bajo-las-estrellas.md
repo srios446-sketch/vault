@@ -22,7 +22,7 @@ No voy a reconstruir aquí las palabras exactas. Tú las escuchaste y sabes cóm
 
 Dijiste que sí.
 
-Pienso en todo lo que tuvo que pasar para llegar a esa caminata: un curso de psicología al que ninguno de los dos llegó buscando nada, semanas de miradas, un nudo humano, un galón de café que no engañó a nadie, un vape que no le dabas a cualquiera, una nieve horrible, una canción, muchos «amo» con dos o, una carta que casi se queda en la oficina. Nada de eso se planeó para terminar ahí. Y aun así, todo nos fue llevando a esa noche, a ese cañón, a ese sí.
+Pienso en todo lo que tuvo que pasar para llegar a esa caminata: un curso de psicología al que ninguno de los dos llegó buscando nada, semanas de miradas, un nudo humano, un galón de café que no engañó a nadie, un vape que no le dabas a cualquiera, una nieve horrible, una canción, muchos «amo», una carta que casi se queda en la oficina. Nada de eso se planeó para terminar ahí. Y aun así, todo nos fue llevando a esa noche, a ese cañón, a ese sí.
 
 Si alguien me hubiera contado, aquel primer jueves, que la compañera de la blusa verde iba a terminar caminando conmigo en un cañón un 14 de febrero, no le habría creído. Y aquí estamos.
 

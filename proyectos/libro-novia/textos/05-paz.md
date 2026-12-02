@@ -12,7 +12,7 @@ Luego está tu olor.
 
 Usas Good Girl Blush, de Carolina Herrera. Lo escribo con su nombre completo porque para mí ya no es un perfume cualquiera. Es el tuyo.
 
-Tu olor me tranquiliza. Sé que suena raro decirlo así, pero no encuentro una forma más exacta. Basta con sentirlo para que algo en mí se afloje. Y lo más curioso es que me llegaba aunque no estuvieras cerca. En medio de un día cualquiera, sin que tú estuvieras ahí, me llegaba tu olor, y me ponía feliz. Así, sin más explicación. Me ponía muy feliz.
+Tu olor me tranquiliza. Sé que suena raro decirlo así, pero no encuentro una forma más exacta. Basta con sentirlo para que algo en mí se afloje. Y lo más curioso es que me llega aunque no estés cerca. En medio de un día cualquiera, sin que tú estés ahí, me llega tu olor, y me pone feliz. Así, sin más explicación. Me pone muy feliz. Fue así desde el principio, y es algo que no ha cambiado.
 
 Creo que esa fue una de las primeras pistas. Uno no se pone así de feliz por un perfume. Se pone feliz por la persona a la que le pertenece.
 
