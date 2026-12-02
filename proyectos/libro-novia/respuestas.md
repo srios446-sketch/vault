@@ -69,3 +69,8 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - Las primeras interacciones NO fueron románticas: había interés, pero ninguno buscaba una relación (él tenía novia).
 - NO mencionar la novia en el libro. Sí reflejar que al principio no hubo "magia" ni intención romántica; cuando ese ciclo se cerró, empezó lo que parecía un enamoramiento mutuo.
 - Afecta sobre todo al cap. 1 (hoy está escrito como flechazo desde el primer día).
+- Todo lo del curso (nudo humano, café, vape, ojos bonitos) fue interés genuino, por curiosidad, sin intención romántica.
+- Lo romántico llegó (al menos para él) cuando se quedaban horas platicando después del trabajo: no se ponían de acuerdo, pero los dos esperaban al otro; se metían al carro y les daban hasta las 10 pm.
+- En la nieve probablemente ya existía algo, pero no lo sabían identificar.
+- El giro se cuenta sin explicar: "Al principio no te buscaba para nada más que platicar. No sé en qué jueves cambió eso."
+- Al inicio lo que sentía: curiosidad.
