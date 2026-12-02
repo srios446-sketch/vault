@@ -1,6 +1,6 @@
 # 2. La nieve más fea del mundo
 
-Nuestra primera cita fue después del curso. Tantos jueves de mirarnos dentro de un salón y, de pronto, teníamos un rato que no empezaba ni terminaba con una clase. Era nuestro, aunque todavía no supiéramos muy bien qué hacer con él.
+Lo que hoy cuento como nuestra primera cita fue una salida después del curso. Entonces ninguno de los dos le habría puesto ese nombre. Después de tantos jueves de vernos dentro de un salón, ese rato no empezaba ni terminaba con una clase. Era nuestro, aunque todavía no supiéramos muy bien qué hacer con él.
 
 El lugar lo escogí yo, con dos criterios muy firmes: que estuviera cerca y que fuera fit. Así llegamos a la plaza Colibrí, cerca del trabajo, por una nieve vegana.
 
@@ -10,13 +10,15 @@ Lo que no planeé fue que saliera tan fea, ni que diera tan igual. Porque la dis
 
 Me contaste de tus tatuajes. Hablamos del tráfico de la ciudad, que es de esos temas que normalmente no le interesan a nadie y que contigo, quién sabe cómo, se volvió conversación.
 
-Así hemos sido desde entonces. Nuestras pláticas siempre han tenido algo que no sé nombrar mejor que como una intimidad mental. A ninguno de los dos le ha costado hablar de cosas personales. Hemos hablado de religión, de metafísica, de experiencias que uno no le cuenta a cualquiera. Contigo puedo pensar en voz alta sin cuidar cada palabra, y sé que tú haces lo mismo conmigo. Esa confianza empezó ahí, con una nieve mala de por medio, y no se ha ido.
+Así hemos sido desde entonces. Nuestras pláticas siempre han tenido algo que no sé nombrar mejor que como una intimidad mental. A ninguno de los dos le ha costado hablar de cosas personales. Hemos hablado de religión, de metafísica, de experiencias que uno no le cuenta a cualquiera. Contigo puedo pensar en voz alta sin cuidar cada palabra, y sé que tú haces lo mismo conmigo. Esa confianza ya estaba ahí, con una nieve mala de por medio, y no se ha ido.
 
-Ya nos habíamos tomado de la mano antes, en el nudo humano del curso, buscándonos sin decirlo. Pero aquello fue dentro de una dinámica, con instrucciones puestas por alguien más. Lo de la plaza fue distinto.
+Ya nos habíamos tomado de la mano antes, en el nudo humano del curso, buscándonos sin decirlo, como un juego de complicidad. Pero aquello fue dentro de una dinámica, con instrucciones puestas por alguien más. Lo de la plaza fue distinto.
 
 En algún momento empezaste a hacerme cosquis en el brazo. Así les decimos a esas caricias delicadas, con las uñas o con las yemas de los dedos, que apenas rozan la piel.
 
 Me encantó. Lo escribo así, sin rodeos, porque no encuentro una palabra que lo diga mejor. Esta vez no había dinámica ni pretexto. Eras tú, por tu cuenta, porque querías. Fue un gesto pequeño, de esos que alguien más podría pasar por alto, pero a mí se me quedó grabado.
+
+Hoy pienso que en esa plaza probablemente ya existía algo entre nosotros, pero no lo sabíamos identificar.
 
 Me gusta pensar en lo rara que es la memoria. De ese día guardo tres cosas con la misma claridad: el peor sabor que recuerdo, una plática que no quería que se acabara y tus cosquis en mi brazo. Vienen juntas, en el mismo paquete, y ya no sé separarlas. Cada vez que me acuerdo de la nieve, me acuerdo de todo lo demás, como para recordarme que las cosas no tienen que salir perfectas para valer la pena.
 
@@ -36,7 +38,7 @@ Cuando pienso en la plaza Colibrí no pienso primero en el sabor. Pienso en la p
 
 Ese día aprendí algo que he confirmado muchas veces contigo: no hace falta que las cosas salgan perfectas para que sean buenas. Basta con que estés tú, y con que podamos hablar como hablamos: de lo que sea, sin miedo, sin tener que cuidarnos de nada.
 
-Gracias por esa primera cita, con todo y nieve. Gracias por las cosquis, que sigo sintiendo cada vez que me acuerdo de ese día. Y gracias por abrirme tu cabeza con la misma facilidad con la que yo te abrí la mía.
+Gracias por esa primera salida, con todo y nieve. Gracias por las cosquis, que sigo sintiendo cada vez que me acuerdo de ese día. Y gracias por abrirme tu cabeza con la misma facilidad con la que yo te abrí la mía.
 
 Te prometo una cosa: la próxima vez que me toque escoger el postre, lo voy a pensar mejor.
 
