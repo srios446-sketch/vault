@@ -24,7 +24,7 @@ Sueño con la familia que algún día vamos a formar, y desde hoy me comprometo 
 
 Y quiero serte fiel hasta el último día. No como una regla que cumplir, sino como una decisión que tomo contigo, todos los días, con gusto.
 
-Cuando pienso en nuestro futuro, pienso en cuatro cosas: amor, respeto, diversión y compromiso. Amor, porque es de donde empieza todo. Respeto, porque sin él lo demás no se sostiene. Diversión, porque quiero que sigamos riéndonos de nieves horribles, de enchiladas irónicas y de cafés cerrados. Y compromiso, porque quiero que todo lo anterior dure.
+Cuando pienso en nuestro futuro, pienso en cuatro cosas: amor, respeto, diversión y compromiso. Amor, porque es de donde empieza todo. Respeto, porque sin él lo demás no se sostiene. Diversión, porque quiero que sigamos riéndonos de nieves horribles, de enchiladas suizas de desayuno y de cafés cerrados. Y compromiso, porque quiero que todo lo anterior dure.
 
 Me imagino despertar a tu lado. Una mañana, y otra, y otra, durante muchos años. Y verte con los mismos ojos de amor con los que te veo hoy. No con menos. Si algo cambia, que sea para verte con más.
 
