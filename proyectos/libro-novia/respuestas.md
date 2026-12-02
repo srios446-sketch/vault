@@ -64,3 +64,8 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - El primer "te amo por siempre" NO fue en la carta del 14 de febrero ni en ese momento. No vincularlos.
 - Parras: el día extra se los dio la misma empresa, Glamping Laguna. En Parras también se quedaron en glamping: un contenedor marítimo adaptado, en una nogalera de más de 100 años. Vieron "Con los ojos bien abiertos" (Eyes Wide Shut) en el proyector. Sobran fotos del viaje.
 - Día extra en Parras: no lo pidieron; Glamping Laguna se los ofreció como compensación.
+
+## Corrección de narrativa (2026-12-02)
+- Las primeras interacciones NO fueron románticas: había interés, pero ninguno buscaba una relación (él tenía novia).
+- NO mencionar la novia en el libro. Sí reflejar que al principio no hubo "magia" ni intención romántica; cuando ese ciclo se cerró, empezó lo que parecía un enamoramiento mutuo.
+- Afecta sobre todo al cap. 1 (hoy está escrito como flechazo desde el primer día).
