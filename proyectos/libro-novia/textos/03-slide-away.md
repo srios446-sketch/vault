@@ -14,9 +14,11 @@ Me gusta que no diga «déjame brillar» ni «brilla tú». Dice *contigo*. No p
 
 Y luego estaban los «amo».
 
-Durante un tiempo nos decíamos «amo» a cosas del otro. Yo hacía algo, lo que fuera, y tú me contestabas por mensaje: *amoo*. Así, con dos o.
+Durante un tiempo nos decíamos «amo» a cosas del otro. Yo hacía algo, lo que fuera, y tú me contestabas por mensaje: *amoo*. Así, con más de una o: a veces dos, a veces muchas más.
 
-Esa segunda o me encantaba. Con una sola habría sido un comentario; con dos ya era otra cosa, un tono, una sonrisa que alcanzaba a notarse aunque solo hubiera letras en la pantalla.
+Esas o de más me encantaban. Con una sola habría sido un comentario; alargada ya era otra cosa, un tono, una sonrisa que alcanzaba a notarse aunque solo hubiera letras en la pantalla. Yo te imaginaba diciéndolo.
+
+Tiempo después me enteré de que es una expresión drag, que no la inventaste tú. Da igual. Para mí nunca dejó de ser tuya. Siempre fue, y va a seguir siendo, algo de ti.
 
 Era una palabra que se quedaba a un paso de lo que de verdad queríamos decir. Amábamos cosas: lo que el otro hacía, lo que decía, lo que mandaba. Nadie se animaba todavía a cambiarle el objeto. La palabra estaba ahí, cada vez más cerca, y yo tenía la sensación de que los dos sabíamos hacia dónde iba.
 
