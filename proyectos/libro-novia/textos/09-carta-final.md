@@ -4,13 +4,13 @@ Evasof:
 
 Todo este libro ha sido sobre lo que ya pasó. Esta última carta es sobre lo que sigue. No es una lista de cosas que tengas que esperar de mí. Es lo que sueño y lo que decido cuidar, porque quiero.
 
-Te prometo respeto, también los días en que no estemos de acuerdo. Y te prometo amarte con todo el corazón, no con lo que me sobre al final del día.
+Te prometo respeto, también los días en que no estemos de acuerdo, y amarte con todo el corazón, no con lo que me sobre al final del día.
 
-Quiero seguir siendo de los que se quedan. Como en esas noches en el carro, cuando ninguno de los dos decía "te espero" y aun así nos esperábamos. Estar presente así: sin que me lo pidas, atento a ti y a lo que no dices.
+Voy a seguir siendo de los que se quedan. Como en esas noches en el carro, cuando ninguno de los dos decía "te espero" y aun así nos esperábamos. Estar presente así: sin que me lo pidas, atento a ti y a lo que no dices.
 
-Si algo pesa, que pese entre los dos. No quiero que cargues nada sola. Quiero ser tu hombre proveedor, no porque tú no puedas, sino para que siempre tengas en mí dónde apoyarte.
+Si algo pesa, que pese entre los dos. No quiero que cargues nada sola. Voy a ser tu hombre proveedor, no porque tú no puedas, sino para que siempre tengas en mí dónde apoyarte.
 
-Sueño con la familia que algún día vamos a formar. Quiero ser el mejor esposo que pueda ser para ti y el mejor padre para nuestros hijos. Y serte fiel hasta el último día, no como una regla, sino como algo que decido contigo.
+Sueño con la familia que algún día vamos a formar. Ahí voy a dar todo para ser el mejor esposo para ti y el mejor padre para nuestros hijos. Y serte fiel hasta el último día, no como una regla, sino como algo que decido contigo.
 
 Cuando pienso en nosotros dentro de diez años, pienso en amor, respeto, diversión y compromiso. La diversión la tengo muy clara: que sigamos riéndonos de la nieve más fea del mundo, y que algún día volvamos a Parras y encontremos abierto el café de gatos y tortugas.
 
