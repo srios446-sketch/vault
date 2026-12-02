@@ -12,6 +12,8 @@ Lo que sí se nos daba era mirarnos. Durante un buen tiempo nos volteamos a ver 
 
 Un jueves el curso nos puso a hacer el nudo humano. Sin decirnos nada y sin ponernos de acuerdo, nos buscamos para quedar uno frente al otro y tomarnos de la mano. Lo recuerdo como un juego entre los dos, la complicidad de dos personas que ya se caían bien.
 
+Hubo otra dinámica que nos ponía a quedarnos viendo de frente con otra persona. A muchos les resultó incómoda; a otros les ganaba la risa.
+
 En esa misma época quise llevarte un café. Me caías bien y quería tener un detalle contigo, pero me dio algo de pena que se viera raro, así que un jueves llegué con un galón de Starbucks para todo el grupo. Y luego lo eché a perder yo solo, porque te lo dije tal cual:
 
 —Te quería traer café, pero para no verme tan obvio traje este para todos. ¿Te sirvo un vaso?
@@ -36,9 +38,13 @@ Lo que sí sé es dónde empezó para mí.
 
 Empezamos a quedarnos a platicar después del trabajo. Nunca nos poníamos de acuerdo; ninguno de los dos decía "te espero". Pero a la hora de salir, los dos esperábamos al otro. Nos metíamos al carro y se nos iban las horas. Nos daban las diez de la noche ahí adentro, platicando.
 
-[PENDIENTE: algún tema o alguna noche del carro que recuerdes en particular, si quieres anclar la escena.]
+Hablábamos de todo. También de que la vida no siempre sucede como uno quiere o espera, de que los momentos tienen un propósito y de que las personas llegan cuando tienen que llegar.
 
-Ahí ya no había curso, ni dinámica, ni galón de café para disimular. No había un salón que nos juntara ni una clase que se terminara a cierta hora. Éramos tú y yo, sin pretexto, escogiendo quedarnos. Afuera ya era de noche, y adentro del carro la plática no se acababa.
+Ahí ya no había curso ni galón de café para disimular. No había un salón que nos juntara ni una clase que se terminara a cierta hora. Éramos tú y yo, sin pretexto, escogiendo quedarnos. Afuera ya era de noche, y adentro del carro la plática no se acababa.
+
+Una de esas noches se te ocurrió repetir aquella dinámica del curso: quedarnos viendo a los ojos. Lo hicimos de cerca, unos diez minutos. Yo veía cada detalle de tu cara con una intriga que no se me quitaba, y tú me tocabas la cara de una manera muy tierna. Esta vez no tuviste que pedirme que me quitara nada.
+
+Nada de la pena ni de las risas nerviosas del salón. Estábamos cómodos, de verdad, y nos dimos cuenta de que tenernos enfrente nos daba tranquilidad. Ninguno quería dejar de ver al otro.
 
 Para mí, ahí empezó. Ya no era curiosidad. Era que no quería que llegaran las diez.
 
