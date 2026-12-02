@@ -29,7 +29,7 @@
 5. No inventar diálogos ni detalles; si falta algo, `[PENDIENTE: …]`. Cap. 8 no es reproche; promesas sin presión.
 
 ## Formato
-21 × 21 cm, tapa dura, papel mate 150–170 g, ~56 páginas. Textos aprobados a inicios de enero; a imprenta a más tardar el 20 de enero de 2027.
+A5 (14,8 × 21 cm) vertical, tapa dura, couché mate 150–170 g, cosido, 80 págs. (96 si el álbum llega a 24 fotos). Ver diseno/especificaciones-imprenta.md. Cambiado de 21×21 el 2026-12-02. Textos aprobados a inicios de enero; a imprenta a más tardar el 20 de enero de 2027.
 
 ## Segunda parte: álbum (decidido 2026-12-01)
 - Un solo libro, dos partes. Tras la parte 1, portadilla de separación y luego el álbum.
