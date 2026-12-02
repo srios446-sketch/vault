@@ -74,3 +74,4 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - En la nieve probablemente ya existía algo, pero no lo sabían identificar.
 - El giro se cuenta sin explicar: "Al principio no te buscaba para nada más que platicar. No sé en qué jueves cambió eso."
 - Al inicio lo que sentía: curiosidad.
+- Confirmado (2-dic): se queda "toda la semana pensaba en que se acercaba el jueves"; la nieve "ninguno le habría puesto el nombre de cita" es fiel; sí recuerda una noche del carro en particular (por contar).
