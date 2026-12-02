@@ -34,6 +34,12 @@
 ## Segunda parte: álbum (decidido 2026-12-01)
 - Un solo libro, dos partes. Tras la parte 1, portadilla de separación y luego el álbum.
 - ~24 fotos, una por página, a sangre (hasta el borde de la hoja).
-- Pie discreto con fecha y lugar (ej. "Parras · agosto 2026").
+- SIN pie de foto: solo la imagen (decidido 2026-12-02; sustituye lo de fecha y lugar).
 - Orden por sensación (ritmo y color), no cronológico.
 - Extensión total estimada: ~56 págs. de historia + portadilla + 24 de álbum ≈ 84 págs.
+
+## Fotos del álbum (Drive: carpeta "Fotos “Todo pasa por algo”", revisada 2026-12-02)
+16 archivos, 1 duplicado (6eaeda42…JPG ×2). Clasificación por peso (no se pudo leer la resolución exacta):
+- Probablemente originales: IMG_4251.jpg (5.4 MB), IMG_0879.JPG (3.6 MB), IMG_7227.JPG (3.3 MB), IMG_5632.JPG (2.9 MB), IMG_5389.HEIC (0.7 MB, HEIC: convertir), fogata_studio.jpg (1.2 MB, ¿editada?).
+- PNG (posibles capturas de pantalla): A5B31C6D….PNG, 85B7106D….PNG.
+- Probablemente comprimidas (WhatsApp o reenviadas): 06fcee09… (537 KB), 1e5520d4… (434 KB), "25-04-2026 / Puccinos" (259 KB), 1db62f99… (207 KB), eefa02e7… (161 KB), 6eaeda42… (154 KB), IMG_6758.JPG (131 KB).
