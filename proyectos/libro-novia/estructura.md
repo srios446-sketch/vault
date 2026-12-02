@@ -43,3 +43,12 @@
 - Probablemente originales: IMG_4251.jpg (5.4 MB), IMG_0879.JPG (3.6 MB), IMG_7227.JPG (3.3 MB), IMG_5632.JPG (2.9 MB), IMG_5389.HEIC (0.7 MB, HEIC: convertir), fogata_studio.jpg (1.2 MB, ¿editada?).
 - PNG (posibles capturas de pantalla): A5B31C6D….PNG, 85B7106D….PNG.
 - Probablemente comprimidas (WhatsApp o reenviadas): 06fcee09… (537 KB), 1e5520d4… (434 KB), "25-04-2026 / Puccinos" (259 KB), 1db62f99… (207 KB), eefa02e7… (161 KB), 6eaeda42… (154 KB), IMG_6758.JPG (131 KB).
+
+## Portadillas (decidido 2026-12-02)
+- Una portadilla por parte, independientes de la portada.
+- Inspiradas en dos cuadros que Sebastian y Eva pintaron juntos: un sol y una luna.
+- Propuesta: sol → Primera parte, "Nuestra historia" (eco del clip de sol del cap. 1); luna → Segunda parte, "Álbum" (fondo azul noche, eco de "Bajo las estrellas"). Pendiente: fotos de los cuadros.
+
+## Orden del álbum por sensación (propuesta 2026-12-02)
+De luz de día a noche: flores (IMG_4251) → espejo glamping → pared blanca (IMG_0879) → feria (IMG_5632) → Selección → photobooth ×3 → vinos → foquitos (IMG_7227) → foquitos beso (IMG_5389) → Puccinos → coche → Puccinos 25-abr → IMG_6758 → noche → fogata (cierre).
+Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro; se encuadra para no cortar caras.
