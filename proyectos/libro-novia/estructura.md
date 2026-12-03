@@ -52,3 +52,8 @@ A5 (14,8 × 21 cm) vertical, tapa dura, couché mate 150–170 g, cosido, 80 pá
 ## Orden del álbum por sensación (propuesta 2026-12-02)
 De luz de día a noche: flores (IMG_4251) → espejo glamping → pared blanca (IMG_0879) → feria (IMG_5632) → Selección → photobooth ×3 → vinos → foquitos (IMG_7227) → foquitos beso (IMG_5389) → Puccinos → coche → Puccinos 25-abr → IMG_6758 → noche → fogata (cierre).
 Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro; se encuadra para no cortar caras.
+
+## Idea en revisión (2026-12-03)
+- Agregar más eventos / capítulos (llenaría las 10 págs. en blanco del cuadernillo final).
+- Separar voces: capítulos más narrativos (escena, diálogo, detalle); cartas más personales y directas (tú a tú, cortas, sin volver a contar la escena).
+- Pendiente: que Sebastian elija los eventos nuevos.
