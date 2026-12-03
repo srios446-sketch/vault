@@ -101,3 +101,11 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - Sebastian: "hay muchas cosas que afinar pero me gusta cómo va caminando" (segundo borrador).
 
 - Versión "copia" del sol (2026-12-03): colores planos (amarillo, azul, rosa, vino, rojo, negro) y trazos limpios; fotos/cuadros/sol-plano.jpg. Script: diseno/scripts/cuadro-a-copia.py (la nariz se completó a mano).
+
+## Nota del lector, cap. 4 "Bajo las estrellas" (2026-12-03)
+- Camino: él tomó la ruta más lenta, de terracería. La siguiente vez que fueron a acampar (a los 9 meses de novios) ya fue por la ruta con menos piedras y más tranquila.
+- Al llegar: él puso la casa de campaña, las sillas y la sombra; la sombra se voló con el aire y se derritió una pieza. La siguiente vez ya no pasó.
+- Se les olvidó la carne para asar. No hizo falta: hicieron quesadillas con frijoles, unas Maruchan y, claro, los Cheetos.
+- En la mañana desayunaron acompañados de un perro pastor alemán que andaba en la zona de acampar.
+- Ese 14, aparte de hacerse novios, no cambió nada realmente: el "nosotros" ya se sentía, pero es importante cerrar un ciclo para que comience otro.
+- Compromiso (para la carta): el siguiente viaje a acampar será a un lugar nuevo, con un pequeño truco: que ella ponga la fecha.
