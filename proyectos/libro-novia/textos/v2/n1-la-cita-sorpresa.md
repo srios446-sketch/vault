@@ -10,7 +10,7 @@ Una de las que me tocaron a mí fue en Puccinos. [PENDIENTE: confirmar la fecha;
 
 [PENDIENTE: ¿sabía ella a dónde iban? ¿Qué dijo o cómo reaccionó al llegar y ver que iban a pintar?]
 
-Ese día pintamos dos cuadros. Uno es un sol. El otro es una luna. [PENDIENTE: ¿quién pintó el sol y quién la luna? ¿Con cuál se quedó cada uno y dónde lo tiene ahorita?]
+Ese día pintamos dos cuadros. Tú pintaste el sol: amarillo, con rayos azules, nubes rosas y la cara tranquila, con los ojos cerrados. Yo pinté la luna. [PENDIENTE: ¿con cuál se quedó cada uno y dónde lo tiene ahorita?]
 
 Lo que yo había preparado era la cita; los cuadros fueron lo que nos llevamos de ella. Dos cuadros que, puestos uno al lado del otro, se entienden mejor que cada uno por separado. Un sol y una luna. Uno para el día y otro para la noche.
 

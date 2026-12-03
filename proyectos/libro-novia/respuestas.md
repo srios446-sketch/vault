@@ -94,3 +94,8 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - **Puccinos y los cuadros:** en una de esas citas sorpresa, organizada por él, fueron a Puccinos y pintaron los cuadros del sol y la luna (cada uno tiene uno). Cuando vivan juntos no saben dónde los pondrán, pero saben que irán juntos. (Hay foto "25-04-2026 / Puccinos": posible fecha.)
 - Extensión: puede llegar a ~100 páginas; más fotos o más capítulos.
 - Ilustraciones: pequeñas, de línea negra, relacionadas con el tema de cada página.
+
+## Cuadros (2026-12-03)
+- El **sol** lo pintó **Eva**: fondo amarillo, rayos azules, nubes rosas y vino, cara con ojos cerrados, chapitas y labios rojos. Foto en fotos/cuadros/sol-original.jpg (enderezada: sol-recto.jpg).
+- La **luna** la pintó **Sebastian**; foto pendiente.
+- Sebastian: "hay muchas cosas que afinar pero me gusta cómo va caminando" (segundo borrador).
