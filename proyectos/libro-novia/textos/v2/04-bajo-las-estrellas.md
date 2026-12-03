@@ -14,7 +14,13 @@ No se quedó. Todavía la tengo. La he releído más de una vez en este año, y 
 
 Después sí, carretera. Tú y yo, el carro cargado y el día entero por delante.
 
-[PENDIENTE: algún detalle del camino o de la llegada al cañón (a qué hora llegaron, cómo armaron el campamento, qué cenaron), si Sebastian lo recuerda.]
+Escogí la ruta más lenta: la de terracería. Piedra tras piedra, el carro brincando, avanzando despacio hacia el cañón. Para la siguiente vez que fuimos a acampar, a los nueve meses, ya habíamos aprendido: tomamos la ruta con menos piedras, la tranquila. Esa primera vez no. Esa primera vez nos tocó la difícil.
+
+Al llegar me puse a armar el campamento. La casa de campaña, las sillas, la sombra. Quedó todo puesto. Y entonces llegó el aire y se llevó la sombra volando. Una de las piezas terminó derretida. A la siguiente ya no nos pasó, pero esa vez sí.
+
+Luego, a la hora de cenar, descubrimos lo otro: se nos había olvidado la carne para asar. Yo, que había pasado el día comprando lo que faltaba para que no se nos olvidara nada.
+
+No hizo falta. Hicimos quesadillas con frijoles, unas Maruchan y, claro, los Cheetos. Esa fue la cena del día en que nos hicimos novios.
 
 En la noche salimos a caminar para ver las estrellas.
 
@@ -26,7 +32,9 @@ No voy a reconstruir aquí las palabras exactas. Tú las escuchaste y sabes cóm
 
 Dijiste que sí.
 
-La noche siguió. El mismo cañón, las mismas estrellas, el mismo campamento esperándonos. Pero ya no éramos los mismos dos que habían salido a caminar.
+Y, si te soy honesto, aparte de eso no cambió nada.
+
+En la mañana desayunamos acompañados de un pastor alemán que andaba por la zona de acampar. Tú, yo y un perro que nadie invitó. Todo seguía igual que la noche anterior. El «nosotros» ya se sentía desde antes; no empezó en esa caminata. Pero hacía falta cerrar un ciclo para que empezara otro, y esa noche lo cerramos.
 
 Ya sé lo que parece: nos hicimos novios el día más obvio del calendario, el de los globos y las flores. No me importa. Gracias a eso, cada aniversario nuestro cae en una fecha que medio país festeja, y yo sé que la celebro por una razón que es solo nuestra. Por eso este libro llega a tus manos precisamente hoy.
 
@@ -48,12 +56,12 @@ Esa noche, lo único que importaba era que ya no tenía que esperar al jueves pa
 
 Mi amor:
 
-Te voy a pedir algo que suena raro en un libro de aniversario: que el próximo 14 de febrero, y el siguiente, me dejes olvidar algo. Lo que sea. Las servilletas, el cargador, la reservación.
+Tengo un compromiso, y tiene truco.
 
-Porque la última vez que a uno de los dos se le olvidó algo ese día, tuvimos que dar la vuelta por la oficina, y de esa vuelta salió una carta que todavía releo.
+El próximo viaje a acampar va a ser a un lugar nuevo. Uno que no conozcamos ninguno de los dos, para que nos toque descubrirlo juntos.
 
-Ya sé que no funciona así. Pero si un día se nos olvida algo y hay que regresar, prometo no enojarme. Prometo acordarme de esta carta y reírme.
+El truco: la fecha la pones tú. Yo me encargo de todo lo demás. Bueno, de casi todo: si algo se nos olvida, ya sabemos que se puede vivir de quesadillas y Cheetos.
 
-Y prometo que cada 14 de febrero, aunque el mundo esté lleno de globos, para mí va a ser el día del cañón.
+Y prometo que, aunque el mundo esté lleno de globos, cada 14 de febrero para mí va a ser el día del cañón.
 
 Sebash
