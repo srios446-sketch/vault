@@ -2,25 +2,41 @@
 
 Evasof:
 
-Todo este libro ha sido sobre lo que ya pasó. Esta última carta es sobre lo que sigue. No es una lista de cosas que tengas que esperar de mí. Es lo que sueño y lo que decido cuidar, porque quiero.
+Todo este libro ha sido sobre lo que ya pasó. Los jueves, la nieve, la canción, el cañón, Parras, tus manos. Esta última carta es sobre lo que viene.
 
-Te prometo respeto, también los días en que no estemos de acuerdo, y amarte con todo el corazón, no con lo que me sobre al final del día.
+No te voy a escribir una lista de obligaciones. No quiero que leas esto como algo que tienes que esperar de mí ni como algo que te estoy exigiendo a cambio. Lo que sigue es lo que sueño y lo que me comprometo a cuidar, porque quiero y porque te amo.
 
-Voy a seguir siendo de los que se quedan. Como en esas noches en el carro, cuando ninguno de los dos decía "te espero" y aun así nos esperábamos. Estar presente así: sin que me lo pidas, atento a ti y a lo que no dices.
+Quiero respetarte. Siempre: en lo que piensas, en lo que decides, en lo que eres, también cuando no estemos de acuerdo.
 
-Si algo pesa, que pese entre los dos. No quiero que cargues nada sola. Voy a ser tu hombre proveedor, no porque tú no puedas, sino para que siempre tengas en mí dónde apoyarte.
+Quiero amarte con todo el corazón. No con una parte, no con lo que me sobre al final del día. Con todo.
 
-Sueño con la familia que algún día vamos a formar. Ahí voy a dar todo para ser el mejor esposo para ti y el mejor padre para nuestros hijos. Y serte fiel hasta el último día, no como una regla, sino como algo que decido contigo.
+Quiero ver por tu bienestar. Que estés bien, que estés tranquila, que tengas lo que necesitas, y que tu felicidad sea una de las cosas que más me importen.
 
-Cuando pienso en nosotros dentro de diez años, pienso en amor, respeto, diversión y compromiso. La diversión la tengo muy clara: que sigamos riéndonos de la nieve más fea del mundo, y que algún día volvamos a Parras y encontremos abierto el café de gatos y tortugas.
+Quiero estar presente. No solo cerca, sino de verdad: atento a ti, a lo que te pasa, a lo que no dices.
 
-Lo demás lo imagino más sencillo. Despertar a tu lado y verte con los mismos ojos de amor con los que te veo hoy. Los mismos que una noche se quedaron diez minutos frente a los tuyos, sin pena y sin ganas de voltear a otro lado.
+Quiero apoyarte en lo que te propongas, en lo grande y en lo de todos los días.
 
-Te digo "mi amor" muchas veces. Sé que suena genérico, pero no lo digo por costumbre. Eres MI AMOR, así, con mayúsculas.
+Y quiero que nunca cargues todo sola. Si algo pesa, que pese entre los dos.
 
-El día que nos hicimos novios me escribiste una carta que todavía guardo y que he vuelto a leer. Ahí escribiste que lo nuestro tenía "un propósito más grande de lo que podemos imaginar". No sé cuál es, y no necesito saberlo hoy. Quiero descubrirlo contigo.
+Quiero ser tu hombre proveedor. No porque tú no puedas, sino porque quiero que tengas en mí un lugar seguro donde apoyarte.
 
-Tú tienes una frase que dices con voz firme, sincera y bonita. Hoy, en nuestro primer aniversario, te la devuelvo igual.
+Sueño con la familia que algún día vamos a formar, y desde hoy me comprometo a cuidarla. Quiero ser el mejor esposo que pueda ser para ti, y el mejor padre para nuestros hijos.
+
+Y quiero serte fiel hasta el último día. No como una regla que cumplir, sino como una decisión que tomo contigo, todos los días, con gusto.
+
+Cuando pienso en nuestro futuro, pienso en cuatro cosas: amor, respeto, diversión y compromiso. Amor, porque es de donde empieza todo. Respeto, porque sin él lo demás no se sostiene. Diversión, porque quiero que sigamos riéndonos de nieves horribles, de enchiladas suizas de desayuno y de cafés cerrados. Y compromiso, porque quiero que todo lo anterior dure.
+
+Me imagino despertar a tu lado. Una mañana, y otra, y otra, durante muchos años. Y verte con los mismos ojos de amor con los que te veo hoy. No con menos. Si algo cambia, que sea para verte con más.
+
+Hay algo más que quiero que sepas.
+
+Te digo «mi amor» muchas veces. Sé que suena genérico; lo dice medio mundo, en todas partes, a cualquier hora. Pero cuando yo te lo digo, no lo digo por costumbre. Lo digo porque es exactamente lo que eres.
+
+Eres MI AMOR. No uno más, no un apodo cualquiera. El mío.
+
+Hace un año, el día que nos hicimos novios, me escribiste una carta. La he guardado todo este tiempo y la he leído más de una vez. En ella dijiste que estabas segura de que lo nuestro tenía «un propósito más grande de lo que podemos imaginar». No sé cuál es. No necesito saberlo hoy. Lo que sí sé es que quiero descubrirlo contigo, un día a la vez.
+
+Tú tienes una frase que nunca has dicho de pasada. Hoy, un año después, en la última página de este libro, te la devuelvo igual que tú me la dices.
 
 Te amo por siempre.
 
