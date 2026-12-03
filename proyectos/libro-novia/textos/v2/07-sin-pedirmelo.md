@@ -1,4 +1,4 @@
-# 7. Sin pedírmelo
+# 7. Lo espontáneo
 
 Voy manejando. Ojos en el camino, manos en el volante, la cabeza en el tráfico o en lo que sea que vaya pensando. Tú vas a mi lado.
 
@@ -54,7 +54,7 @@ Sé que podría pedirte cualquier cosa y que me la darías si estuviera en tus m
 
 ## Carta
 
-Este capítulo se llama «Sin pedírmelo», así que te voy a pedir algo, nomás para llevarle la contraria.
+Este capítulo es sobre todo lo que me das sin que yo te lo pida, así que te voy a pedir algo, nomás para llevarle la contraria.
 
 La próxima vez que me toques la cabeza mientras manejo, déjala ahí un rato más. Yo me encargo del camino.
 

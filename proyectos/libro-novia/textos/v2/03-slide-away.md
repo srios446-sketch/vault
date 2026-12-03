@@ -22,7 +22,7 @@ Era un juego que nadie propuso. Yo hacía algo, lo que fuera, y me llegaba tu re
 
 Así, con más de una o. A veces dos. A veces muchas más.
 
-[PENDIENTE: un ejemplo real de algo que hizo Sebastian y al que ella contestó «amoo» (una foto, un comentario, un detalle), para abrir la escena con algo concreto.]
+Te contaba que estaba arreglando algo del carro, o haciéndole algo: *amoo*. Te mandaba algo de la camioneta de mi amigo Rober: *amoo*. Te mandaba la foto de mi meal prep: *amoo*.
 
 Esas o de más me encantaban. Con una sola habría sido un comentario. Alargada ya era otra cosa: un tono, una sonrisa que se alcanzaba a notar aunque solo fueran letras. Yo te imaginaba diciéndola.
 

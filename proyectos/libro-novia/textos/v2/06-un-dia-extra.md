@@ -58,16 +58,18 @@ No conozco mejor negocio.
 
 Para Evasof, con fecha abierta:
 
-**Vale por** un viaje a Parras, tú y yo, en el carro.
+**Vale por** un viaje a Cuatro Ciénegas.
 
-**Vale por** una nieve de dulce de leche en Parvada. Pagas tú si me equivoco de camino.
+**Vale por** una visita al Puente de Ojuela.
 
-**Vale por** unas enchiladas suizas a la hora que se nos antoje, sin pedirle permiso a ninguna carta.
+**Vale por** conocer la Feria de San Marcos.
 
-**Vale por** un café de gatos y tortugas. Abierto, esta vez.
+**Vale por** una noche de películas, bien empiernados.
 
-**Condiciones:** si vuelve a estar cerrado, nos reímos, nos tomamos una foto en la puerta y buscamos otro lugar bonito. No caduca.
+**Vale por** lo que tú quieras. Este lo llenas tú.
 
-Al final de este libro hay un espacio vacío para ese café. Es nuestro pendiente favorito.
+**Vale por** un café de gatos y tortugas, en Parras. Abierto, esta vez.
+
+**Condiciones:** no caducan. Si algo sale mal, nos reímos y buscamos otro lugar bonito; ya sabemos que a veces así salen los mejores viajes.
 
 Sebash

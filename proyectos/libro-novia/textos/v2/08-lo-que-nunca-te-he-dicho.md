@@ -1,6 +1,10 @@
 # 8. Lo que nunca te he dicho
 
-[PENDIENTE: la escena en que Eva le dijo «Tú ya me tienes»: dónde estaban, qué había dicho o preguntado él justo antes, qué hizo ella al decirlo. Si Sebastian no recuerda una ocasión concreta, el capítulo puede abrir directamente en el párrafo siguiente.]
+Fue por mensaje. Te escribí que te quería en mi vida.
+
+Y me contestaste que ya me tenías.
+
+Se me hizo muy bonito, y todavía no termino de entender todo lo que cabía en esa respuesta tan corta. Este capítulo es, en parte, mi intento de entenderlo.
 
 Antes de ti, le buscaba sentido a cómo pasaban las cosas.
 
@@ -34,7 +38,7 @@ Lo que sí quiero que sepas es lo que pasa cuando aparecen.
 
 Aparecen, y aun así siento que estás ahí. Siento que me amas. Siento que me aceptas como soy, con todo y esto. El miedo dice una cosa y tú, sin necesidad de discutirle, dices otra. Y la tuya pesa más.
 
-Porque tú ya me contestaste. Con cuatro palabras:
+Porque tú ya me contestaste, aquella vez, por mensaje:
 
 *Tú ya me tienes.*
 
