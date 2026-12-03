@@ -57,3 +57,8 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - Agregar más eventos / capítulos (llenaría las 10 págs. en blanco del cuadernillo final).
 - Separar voces: capítulos más narrativos (escena, diálogo, detalle); cartas más personales y directas (tú a tú, cortas, sin volver a contar la escena).
 - Pendiente: que Sebastian elija los eventos nuevos.
+
+## Decisión (2026-12-03): citas sorpresa
+- No va como capítulo. Solo se mencionan en la carta final (retomarlas) y ahí se dice que en una de ellas pintaron el sol (Eva) y la luna (Sebastian) que abren las dos partes.
+- textos/v2/n1-la-cita-sorpresa.md queda como borrador descartado (no se usa).
+- Orden v2: 1 Los jueves · 2 La nieve · 3 Slide Away · 4 Bajo las estrellas · 5 Paz · 6 Un día extra · 7 Sin pedírmelo · 8 Al pendiente · 9 Lo que nunca te he dicho · 10 Maru y Maribel · Carta final.

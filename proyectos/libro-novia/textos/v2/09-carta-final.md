@@ -14,7 +14,7 @@ Quiero ver por tu bienestar. Que estés bien, que estés tranquila, que tengas l
 
 Quiero estar presente. No solo cerca, sino de verdad: atento a ti, a lo que te pasa, a lo que no dices.
 
-Quiero que volvamos a nuestras citas sorpresa: un mes tú, un mes yo. Me gustan mucho y las extraño. No son solo «la cita del mes»; es ese día especial en que sabes que viene algo para los dos, algo que el otro sabe que te va a gustar. Esa espera también es parte del regalo, y no quiero que se nos acabe.
+Quiero que volvamos a nuestras citas sorpresa: un mes tú, un mes yo. Me gustan mucho y las extraño. No son solo «la cita del mes»; es ese día especial en que sabes que viene algo para los dos, algo que el otro sabe que te va a gustar. Esa espera también es parte del regalo, y no quiero que se nos acabe. En una de ellas pintamos el sol y la luna que abren las dos partes de este libro: tú el sol, yo la luna.
 
 Quiero apoyarte en lo que te propongas, en lo grande y en lo de todos los días.
 
