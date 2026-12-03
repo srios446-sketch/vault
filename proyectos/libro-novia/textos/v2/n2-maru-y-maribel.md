@@ -1,40 +1,46 @@
 # Maru y Maribel
 
-Este libro tiene un lugar y un día de nacimiento, y no fue en mi casa ni frente a una computadora. Fue en la presentación del libro de Jaime.
+Este libro tiene un lugar de nacimiento: el café Cocou, junto a la Alianza Francesa.
 
-[PENDIENTE: ¿dónde fue la presentación y en qué fecha? ¿De qué trata el libro de Jaime?]
+Ese día Jaime presentaba su libro, *Prohibido soñar de pie*, una compilación de cuentos escritos por él. Fuimos a acompañarlo, y ahí estaban también nuestras mamás.
 
-Ahí estaban nuestras mamás. La tuya, Maribel, acompañando a Jaime, su esposo. Y la mía, Maru. Ese día nos presentamos a nuestras mamás: tú conociste a la mía y yo a la tuya.
+Tú y yo ya conocíamos a la mamá del otro. Lo nuevo era lo demás: Maru y Maribel no se conocían. Ahí, entre las mesas de un café y un libro que no era nuestro, se vieron por primera vez. También ahí se conocieron Jaime y mi mamá.
 
-[PENDIENTE: ¿cómo fue ese momento? ¿Quién presentó a quién primero, qué se dijeron? ¿Maru y Maribel se conocieron entre ellas ese mismo día?]
+Me gusta que haya pasado así, sin un escenario armado para nosotros. La atención estaba puesta en Jaime y en sus cuentos. Nosotros solo estábamos ahí, y en el camino se encontraron nuestras familias.
 
-Fue en medio de un evento que no era nuestro, con la atención puesta en otra persona. No había un escenario armado para nosotros. Estábamos ahí por Jaime, y en el camino se encontraron nuestras familias.
+Luego vino lo otro, lo que yo no esperaba llevarme de ese día.
 
-Vi a Jaime hablar de su libro. [PENDIENTE: una imagen concreta de Jaime presentando: ¿qué dijo, leyó algo, qué fue lo que a Sebastian le hizo clic?] Y en algún momento, sentado ahí, se me ocurrió una idea: yo quería escribirte un libro a ti.
+En algún momento me acerqué a Jaime y le pregunté cómo había sido crear un libro. Es una pregunta que no me había hecho nunca. Yo nunca he escrito nada literario. Hay una historia de la primaria, sí, pero esa te la debo y te la voy a contar en persona, no aquí.
 
-No un libro para venderlo ni para presentarlo frente a un salón lleno. Un libro con nuestra historia: los jueves, la nieve fea, la canción, el cañón, Parras. Algo que pudieras tener en las manos y releer cuando quisieras.
+Lo mío siempre ha sido crear otras cosas. Cosas digitales y cosas físicas. Escuchando a Jaime pensé que escribir tal vez no era tan distinto. Que así como me animo a construir lo demás, me podía animar a esto.
 
-Pues aquí está. Lo que estás leyendo empezó ese día, con tu familia y la mía en el mismo lugar. Me gusta que haya nacido ahí y no en otro lado. Si este libro tiene un origen, que sea ese: el día en que conocimos a nuestras mamás.
+Y en cuanto lo pensé, supe para quién sería. No había otra opción. No cabía la idea de que fuera alguien más. Si yo iba a escribir un libro, iba a ser para ti y sobre nosotros.
 
-Pero lo bonito de esa semana no se quedó en la presentación.
+Así que, si alguna vez te preguntas de dónde salió esto que tienes en las manos, salió de ahí: de un café junto a la Alianza Francesa, de una pregunta que le hice a Jaime y de ti, que fuiste la respuesta antes de que terminara de hacérmela.
 
-Dos días después, Maru y Maribel aceptaron una comida. Solo nosotros cuatro: tu mamá, la mía, tú y yo. Sin más invitados, sin evento de por medio, sin nadie más a quien ponerle atención.
+Jaime presentó un libro ese día. Yo salí de ahí con uno pendiente. Este.
 
-[PENDIENTE: ¿de quién fue la idea de la comida y dónde fue?]
+Pero lo bonito de esa semana no se quedó en el café.
 
-Pedimos pizzas, bebidas y café. Nada elegante. Una mesa, cuatro personas y una plática que se fue dando.
+La idea de la comida fue tuya. Ese día Maribel iba a estar contigo, y propusiste que comiéramos los cuatro. No sé exactamente cómo se te ocurrió, y la verdad no me importa tanto. Me hizo feliz que se diera.
 
-Y se cayeron muy bien.
+Dos días después de la presentación, Maru y Maribel aceptaron. Solo nosotros cuatro: tu mamá, la mía, tú y yo. Sin más invitados, sin libro de por medio, sin nadie más a quien ponerle atención que a nosotros mismos.
 
-[PENDIENTE: un momento concreto de la comida: ¿de qué platicaron, de qué se rieron, algo que dijo una de las mamás que Sebastian recuerde?]
+Pedimos pizzas, bebidas y café.
 
-No sé si tú lo sentiste igual, pero para mí esa comida fue un paso muy bonito. Hasta entonces, lo nuestro vivía sobre todo entre tú y yo: en el carro, en los jueves, en los viajes, en los mensajes. Nuestras familias sabían de nosotros, pero cada una por su lado. Ese día, por primera vez, estuvieron en la misma mesa.
+Al principio la plática hay que empujarla un poco, como pasa siempre que en una mesa hay gente que apenas se está conociendo. Salieron historias de cuando eran niños, de las concretas, de las que uno cuenta con nombres y lugares. Luego pláticas de todo y de nada.
 
-Ver a nuestras mamás platicando, a gusto, como si se conocieran de antes, me dio una tranquilidad difícil de explicar. Es una cosa saber que tú y yo estamos bien. Es otra ver que lo que estamos construyendo también tiene lugar alrededor de nosotros, en las personas que más queremos.
+Y llegó un punto en que ya no hizo falta empujar nada. Ellas agarraron su ritmo y no pararon. Una contaba algo, la otra le contestaba con otra cosa, y la plática se iba sola. Tú y yo nos quedamos casi de espectadores, viéndolas desde nuestro lado de la mesa.
 
-Yo no pedí que se cayeran bien. Uno no puede pedir eso. Pero pasó, y lo guardo como una de las cosas buenas de este año que no planeamos. Como tantas otras.
+Hay que decirlo con todo el cariño: también se enteró todo el restaurante. De todo. Nuestras mamás tienen muchas virtudes, y una de ellas, por lo visto, es que nacieron con megáfono integrado. Si alguien en las mesas de al lado quería comer tranquilo, ese no fue su día. Para mí fue uno de los mejores.
 
-Esa semana me dejó dos cosas. La idea de este libro, que ya cumplí. Y una mesa con cuatro sillas que me gustaría que se repitiera muchas veces.
+Porque mientras ellas hablaban, yo pensaba en lo que estaba viendo. Hasta entonces, lo nuestro vivía sobre todo entre tú y yo: en los jueves, en el carro, en los viajes, en los mensajes. Nuestras familias sabían de nosotros, pero cada una desde su lado. Ese día, por primera vez, estaban en la misma mesa. Y no solo estaban: se caían muy bien.
+
+Para mí fue un paso muy bonito. Es una cosa saber que tú y yo estamos bien. Es otra ver que lo que estamos construyendo también tiene lugar alrededor de nosotros, en las personas que más queremos.
+
+Yo no pedí que se cayeran bien. Uno no puede pedir eso. Pero pasó, y lo guardo como una de las cosas buenas de este año que no planeamos. Una más.
+
+Esa semana me dejó dos cosas. La idea de este libro, que ya cumplí. Y una mesa con cuatro sillas que me gustaría que se repitiera muchas veces, aunque el restaurante entero se vuelva a enterar.
 
 ---
 
@@ -42,12 +48,12 @@ Esa semana me dejó dos cosas. La idea de este libro, que ya cumplí. Y una mesa
 
 Mi amor:
 
-Gracias por esa comida. Por sentarte con mi mamá, por compartirme a la tuya y por hacer que todo se sintiera tan fácil.
+Gracias por la idea de esa comida. Fue tuya, y fue de las mejores que has tenido.
 
-Para mí fue más que unas pizzas. Fue ver que lo nuestro ya no vive solo entre tú y yo, que empieza a tener raíces en nuestras familias. Y que esas raíces se llevan bien.
+Me hizo muy feliz ver a nuestras mamás juntas, a gusto, como si se conocieran de antes. Para mí eso no es poca cosa: es ver que lo nuestro empieza a tener raíces en nuestras familias, y que esas raíces se llevan bien.
 
-Me hizo muy feliz ver a Maru y a Maribel juntas. Quiero muchas mesas así: con ellas, con los tuyos, con los míos, y algún día con los nuestros.
+Quiero muchas mesas así. Con ellas, con los tuyos, con los míos, y algún día con los nuestros.
 
-Este libro empezó esa semana. Ojalá también hayan empezado muchas otras cosas.
+Y gracias por ser la respuesta antes de que terminara la pregunta. Este libro no podía ser para nadie más.
 
 Sebash
