@@ -10,7 +10,7 @@ Así que antes del cañón, el trabajo. Dimos la vuelta, pasamos por la oficina 
 
 Pienso a veces en lo cerca que estuvo de quedarse ahí, en un escritorio, mientras nosotros nos íbamos a acampar sin ella. Me da risa. Y también un poco de vértigo.
 
-No se quedó. Todavía la tengo. La he releído más de una vez en este año, y por eso está aquí, en este libro, tal como me la diste. No la voy a contar; ahí está completa, con tu letra.
+No se quedó. Todavía la tengo. La he releído más de una vez en este año, y por eso está aquí, en este libro, tal como me la diste. No la voy a contar; ahí está completa, con tu letra. De todo lo que pasó ese día, es lo único que todavía puedo tener en las manos. Leerla el mismo día en que te pedí que fueras mi novia es algo que todavía me cuesta creer.
 
 Después sí, carretera. Tú y yo, el carro cargado y el día entero por delante.
 
@@ -18,7 +18,7 @@ Después sí, carretera. Tú y yo, el carro cargado y el día entero por delante
 
 En la noche salimos a caminar para ver las estrellas.
 
-No voy a decirte que estaban ahí por nosotros. Estaban ahí, como están todas las noches, solo que en la ciudad casi nunca las vemos. No eran una señal ni una promesa. Eran el cielo de donde estábamos, nada más, y con eso alcanzaba. Caminamos. Vimos para arriba. Te vi a ti.
+No voy a decirte que estaban ahí por nosotros. Estaban ahí, como están todas las noches, solo que en la ciudad casi nunca las vemos. No eran una señal ni una promesa. Eran el cielo de donde estábamos, nada más, y con eso alcanzaba. A veces lo más bonito de un momento no es lo que significa, sino simplemente que pasó y que tú estabas ahí. Caminamos. Vimos para arriba. Te vi a ti.
 
 Y en algún momento de esa caminata te pedí que fueras mi novia.
 
@@ -26,13 +26,15 @@ No voy a reconstruir aquí las palabras exactas. Tú las escuchaste y sabes cóm
 
 Dijiste que sí.
 
+La noche siguió. El mismo cañón, las mismas estrellas, el mismo campamento esperándonos. Pero ya no éramos los mismos dos que habían salido a caminar.
+
 Ya sé lo que parece: nos hicimos novios el día más obvio del calendario, el de los globos y las flores. No me importa. Gracias a eso, cada aniversario nuestro cae en una fecha que medio país festeja, y yo sé que la celebro por una razón que es solo nuestra. Por eso este libro llega a tus manos precisamente hoy.
 
 Pienso en todo lo que tuvo que pasar para llegar a esa caminata. Un curso al que ninguno de los dos llegó buscando nada. Semanas de miradas. Un nudo humano. Un galón de café que no engañó a nadie. Un vape que no le dabas a cualquiera. Unas noches en el carro hasta las diez. Una nieve horrible. Una canción. Muchos «amoo». Una carta que casi se queda en la oficina. Nada de eso se planeó para terminar ahí, y aun así todo nos fue llevando a esa noche, a ese cañón, a ese sí.
 
 Si alguien me hubiera contado, aquel primer jueves, que la compañera de la blusa verde iba a terminar caminando conmigo en un cañón un 14 de febrero, no le habría creído.
 
-Hay una frase tuya que no viene en esa carta y que aun así pertenece a este capítulo, porque es la que más te creo. Me la has dicho muchas veces, y nunca de pasada ni para llenar un silencio:
+Hay una frase tuya que no viene en esa carta y que aun así pertenece a este capítulo, porque es la que más te creo. Me la has dicho muchas veces, y nunca de pasada ni para llenar un silencio. La dices como quien sabe lo que está diciendo, y por eso no le busco prueba:
 
 *Te amo por siempre.*
 

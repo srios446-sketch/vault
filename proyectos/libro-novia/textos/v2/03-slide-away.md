@@ -4,13 +4,15 @@ Me llegó un mensaje tuyo. Era una canción: «Slide Away», de Oasis.
 
 La primera que me dedicaste.
 
+Hay muchas formas de decirle algo a alguien sin decírselo directamente, y dedicarle una canción es una de las más bonitas. Uno no escribe las palabras: las escoge. Las encuentra ya hechas en la voz de alguien más y las manda con un mensaje escondido debajo, algo así como «esto, pero de mí para ti».
+
 Una canción dedicada no se escucha como las demás. La pones sabiendo que alguien la escogió pensando en ti, y entonces cada verso trae una pregunta escondida: ¿esto es lo que me quiere decir? ¿Y esto? Así la escuché yo. Con atención, buscándote entre la letra.
 
 Y te encontré en una línea:
 
 *Let me be the one who shines with you.*
 
-No dice «déjame brillar». Tampoco dice «brilla tú». Dice *contigo*. No pide el centro y no lo cede; pide estar al lado. Me la mandaste con palabras de una banda inglesa, y aun así sonaba a ti. Desde ese mensaje, «Slide Away» dejó de ser solamente una canción de Oasis.
+No dice «déjame brillar». Tampoco dice «brilla tú». Dice *contigo*. No pide el centro y no lo cede; pide estar al lado. Me la mandaste con palabras de una banda inglesa, y aun así sonaba a ti. Desde ese mensaje, «Slide Away» dejó de ser solamente una canción de Oasis. No sé si tú sabías, cuando me la mandaste, todo lo que esa línea iba a cargar. Yo tampoco lo sabía al escucharla. Por eso es la que abre este libro, antes que cualquier palabra mía.
 
 Por esos días empezaron los «amo».
 
@@ -30,6 +32,8 @@ Los dos amábamos cosas. Lo que el otro hacía, lo que decía, lo que mandaba. N
 
 Visto desde fuera, cualquiera habría pensado que era una tontería, dos adultos mandándose «amo» por cualquier cosa. Visto desde dentro, era la forma más segura que habíamos encontrado de acercarnos sin arriesgarlo todo de golpe. Mensaje por mensaje.
 
+Me acuerdo de esa etapa con mucho cariño. Cada «amoo» era un poco de verdad dicha en voz baja, y así fuimos avanzando, sin que ninguno de los dos tuviera que dar el salto completo. Hasta que alguien tenía que darlo.
+
 Hasta que un día lo dije yo.
 
 No fue por mensaje. Fue en persona, de frente. No me acuerdo bien de dónde estábamos, pero sí de cómo lo dije:
@@ -40,7 +44,7 @@ Con la o alargada, como tú la escribías.
 
 Pude haberlo dicho de otra forma, más seria, más correcta. No quise. Esa palabra ya era nuestra, la habías ido llenando mensaje tras mensaje, y me pareció que lo justo era usarla así, completa, con todo lo que había cargado.
 
-No te dije que amaba algo tuyo. Te lo dije a ti.
+No te dije que amaba algo tuyo. Te lo dije a ti. Usé tu palabra, tal como tú la usabas, y le quité la distancia que siempre había tenido. Fue mi manera de decirte que había entendido el juego y que ya no quería jugarlo a medias.
 
 A veces pienso que esa fue mi primera respuesta a «Slide Away». Tú me habías pedido, con palabras de otro, ser quien brillara conmigo. Yo te contesté con una palabra tuya. Ninguno de los dos inventó nada: los dos tomamos lo que ya estaba ahí y lo usamos para decir lo que todavía nos costaba decir con palabras propias.
 
