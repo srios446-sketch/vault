@@ -81,3 +81,16 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - En el curso hubo una actividad de quedarse viendo de frente con otra persona: para muchos fue incómodo, para otros pura risa.
 - Una noche en el carro, a ella se le ocurrió replicarla: quedarse viendo a los ojos. Unos 10 minutos, de cerca, sin incomodidad, con mucha intriga, viendo cada detalle. Ella le tocaba la cara de una manera muy tierna.
 - Se dieron cuenta de que la presencia del otro les daba tranquilidad: nada de pena ni risas nerviosas, una comodidad genuina y ganas de seguir viéndose a los ojos. Para él, momento importante.
+
+## Nuevos eventos y detalles (2026-12-03)
+- **Las mamás:** hace poco se presentaron a sus mamás en la presentación del libro de **Jaime**, esposo de **Maribel** (mamá de Eva). No usar "padrastro" (no suena bonito). La mamá de Sebastian es **Maru**.
+- **Origen de este libro:** en la presentación del libro de Jaime le nació a Sebastian la idea de escribirle este libro.
+- **Comida de los cuatro:** dos días después, Maru y Maribel aceptaron una comida solo los 4: pizzas, bebidas y café. Se cayeron muy bien. Para él fue un paso muy bonito: la conexión entre las familias.
+- Conocer a las familias en general: buena idea, pero no como capítulo propio.
+- **Gatos:** a Eva le encantan los gatos; cuando va a casa de Sebastian le encanta estar con los suyos.
+- **Lo que admira:** Eva es muy espiritual, de mente muy centrada, muy madura. Él le ha aprendido mucho de la vida y lo seguirá haciendo.
+- **En la enfermedad:** se han demostrado que están también en la enfermedad; por cuestiones de ambos han estado al pendiente uno del otro (detalles por confirmar).
+- **Citas sorpresa:** acordaron que cada mes uno organiza una cita sorpresa (un mes uno, otro mes el otro). Se ha dejado de lado porque hay planes de ambas partes. A él le gusta mucho y quiere retomarlo: no es solo "la cita del mes", es ese día especial en que sabes que viene algo en pareja, algo que el otro sabe que te gustaría; mantiene viva la expectativa. Debe quedar dicho en el libro para que ella lo sepa.
+- **Puccinos y los cuadros:** en una de esas citas sorpresa, organizada por él, fueron a Puccinos y pintaron los cuadros del sol y la luna (cada uno tiene uno). Cuando vivan juntos no saben dónde los pondrán, pero saben que irán juntos. (Hay foto "25-04-2026 / Puccinos": posible fecha.)
+- Extensión: puede llegar a ~100 páginas; más fotos o más capítulos.
+- Ilustraciones: pequeñas, de línea negra, relacionadas con el tema de cada página.
