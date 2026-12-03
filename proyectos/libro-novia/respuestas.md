@@ -120,3 +120,14 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 
 ## Gatos (2026-12-03)
 - Se llaman Fiorlo y Ash. El favorito de Eva es Fiorlo. Cuando los agarra, los acaricia y les da besos.
+
+## Notas del lector (2026-12-03, tarde)
+- **Título cap. 7:** Sebastian propone "Lo espontáneo" en lugar de "Sin pedírmelo".
+- **"amoo" (cap. 3):** ejemplos de cosas a las que ella respondía "amoo": cuando él arreglaba o hacía algo del carro, en la camioneta de su amigo Rober, o al mandarle foto de su meal prep.
+- **Vales (carta cap. 6):** no todos de Parras. Vales: viaje a Cuatro Ciénegas; visita al Puente de Ojuela; conocer la Feria de San Marcos; vale abierto por lo que ella quiera; vale por una noche de películas bien empiernados.
+- **"Tú ya me tienes" (cap. 9):** fue por mensaje. Él le dijo que la quería en su vida; ella respondió que ya la tenía. A él se le hizo muy bonito.
+- **Al pendiente (cap. 8):**
+  - Gracias a ella consiguió el contacto de la reumatóloga (recomendación de la mamá de Eva); fue a consulta y por fin tuvo diagnóstico de su artritis. A ella le tocó verlo con dolor en articulaciones y cuerpo, y estuvo ahí viendo qué necesitaba para sentirse mejor.
+  - Otra vez lo llevó a urgencias con mucha fiebre, se sentía muy mal; ella lo vio abrir la puerta de su carro para vomitar. Su compañía le ayudó mucho.
+  - Cuando le tocó a él: la alergia de Eva, muy extraña, aún no saben por qué pasa. La acompañó a urgencias las veces necesarias; a veces la llevó él y otras llegó cuando ella ya se había movido para allá. Estuvo para lo que se necesitara.
+  - Al escribir el libro aún no pasa su cita y estudios con el especialista en el seguro; él estará cuando suceda. Para cuando le entregue el libro, si todo sale bien, ya habrá ido.
