@@ -99,3 +99,5 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - El **sol** lo pintó **Eva**: fondo amarillo, rayos azules, nubes rosas y vino, cara con ojos cerrados, chapitas y labios rojos. Foto en fotos/cuadros/sol-original.jpg (enderezada: sol-recto.jpg).
 - La **luna** la pintó **Sebastian**; foto pendiente.
 - Sebastian: "hay muchas cosas que afinar pero me gusta cómo va caminando" (segundo borrador).
+
+- Versión "copia" del sol (2026-12-03): colores planos (amarillo, azul, rosa, vino, rojo, negro) y trazos limpios; fotos/cuadros/sol-plano.jpg. Script: diseno/scripts/cuadro-a-copia.py (la nariz se completó a mano).
