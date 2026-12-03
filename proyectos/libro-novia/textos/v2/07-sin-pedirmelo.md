@@ -24,7 +24,7 @@ Vas a mi casa, y ahí están mis gatos.
 
 A ti te encantan los gatos. Y te encanta estar con los míos.
 
-[PENDIENTE: nombres de los gatos de Sebastian y algo concreto que haga Eva con ellos (cómo los saluda, si se le suben, cuál es su favorito).]
+Se llaman Fiorlo y Ash. Tu favorito es Fiorlo, aunque no lo admitas en voz alta delante de Ash. Cuando los agarras, los acaricias y les das besos, uno por uno, como si tuvieran todo el día para eso. Y tú también.
 
 Yo me quedo viéndote un momento. Nadie te pidió que quisieras a mis gatos. Nadie te pidió que te sintieras en casa en mi casa. Lo haces solita. Y verte así, tan contenta con ellos, es otra de esas cosas que no te pedí y que me desarman igual.
 
@@ -65,4 +65,4 @@ Y te lo concedo por escrito, para que conste y me lo puedas enseñar cuando quie
 Tu bebé,
 Sebash
 
-P.D. Ya sé que cuando vas a mi casa vas un poquito más por los gatos que por mí. Te lo perdono.
+P.D. Ya sé que cuando vas a mi casa vas un poquito más por Fiorlo que por mí. Te lo perdono.

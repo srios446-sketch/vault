@@ -117,3 +117,6 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - Comida de los cuatro: la idea fue de Eva; ese día Maribel iba a estar con ella. Él no sabe por qué nació, pero le hizo feliz que se diera.
 - En la comida hablaron de cuando eran niños, de historias concretas, pláticas de todo y de nada. Llegó un punto en que no hizo falta empujar la plática: ellas agarraron su ritmo y no paraban; Eva y él casi de espectadores.
 - Detalle chistoso: todo el restaurante se enteró de todo; parece que las mamás nacieron con megáfono integrado.
+
+## Gatos (2026-12-03)
+- Se llaman Fiorlo y Ash. El favorito de Eva es Fiorlo. Cuando los agarra, los acaricia y les da besos.
