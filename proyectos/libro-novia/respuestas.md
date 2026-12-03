@@ -109,3 +109,11 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
 - En la mañana desayunaron acompañados de un perro pastor alemán que andaba en la zona de acampar.
 - Ese 14, aparte de hacerse novios, no cambió nada realmente: el "nosotros" ya se sentía, pero es importante cerrar un ciclo para que comience otro.
 - Compromiso (para la carta): el siguiente viaje a acampar será a un lugar nuevo, con un pequeño truco: que ella ponga la fecha.
+
+## Maru y Maribel: detalles (2026-12-03)
+- Presentación en el café Cocou, junto a la Alianza Francesa. Jaime presentó su libro *Prohibido soñar de pie*, una compilación de cuentos escritos por él.
+- Las mamás NO se conocían entre sí (Sebastian y Eva sí conocían a la mamá del otro). Ahí se conocieron Maru y Maribel, y también Jaime y Maru.
+- El clic: Sebastian le preguntó a Jaime cómo fue crear un libro. Sebastian nunca ha escrito nada literario (bueno, una historia de primaria que prefiere contarle a Eva en persona; NO contarla en el libro). Vio que así como se le da crear cosas digitales y físicas, podía animarse a escribir algo literario. Y su musa, claramente, Evasof: no cabía la idea de que fuera alguien más.
+- Comida de los cuatro: la idea fue de Eva; ese día Maribel iba a estar con ella. Él no sabe por qué nació, pero le hizo feliz que se diera.
+- En la comida hablaron de cuando eran niños, de historias concretas, pláticas de todo y de nada. Llegó un punto en que no hizo falta empujar la plática: ellas agarraron su ritmo y no paraban; Eva y él casi de espectadores.
+- Detalle chistoso: todo el restaurante se enteró de todo; parece que las mamás nacieron con megáfono integrado.
