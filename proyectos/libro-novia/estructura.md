@@ -62,3 +62,8 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - No va como capítulo. Solo se mencionan en la carta final (retomarlas) y ahí se dice que en una de ellas pintaron el sol (Eva) y la luna (Sebastian) que abren las dos partes.
 - textos/v2/n1-la-cita-sorpresa.md queda como borrador descartado (no se usa).
 - Orden v2: 1 Los jueves · 2 La nieve · 3 Slide Away · 4 Bajo las estrellas · 5 Paz · 6 Un día extra · 7 Sin pedírmelo · 8 Al pendiente · 9 Lo que nunca te he dicho · 10 Maru y Maribel · Carta final.
+
+## Decisiones (2026-12-03)
+- **10 capítulos** (número cerrado, le gusta así) + carta final.
+- **Dedicatoria a mano:** Sebastian la escribe con pluma sobre el libro impreso. La página lleva un solecito de línea y 10 renglones finos (gris cálido, 9.5 mm de interlineado). El texto de textos/00-dedicatoria.md ya no se imprime (se conserva como idea).
+- Para escribir a mano conviene papel sin estucar (ahuesado/bond); en couché mate la tinta puede correrse: probar la pluma en la prueba física.
