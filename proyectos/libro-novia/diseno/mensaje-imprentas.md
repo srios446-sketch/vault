@@ -2,16 +2,16 @@
 
 Hola, buen día. Quisiera cotizar la impresión de un libro de tapa dura, tiraje de 1 ejemplar (y el precio de 2, por favor).
 
-**Formato:** A5 vertical (14.8 × 21 cm), 80 páginas interiores.
+**Formato:** media carta vertical (13.97 × 21.59 cm), ~96 páginas interiores.
 
 **Interior, opción A (papel mixto):**
-- Páginas 1 a 56: papel ahuesado (cultural/bond ahuesado) de 90 g, impresión digital, texto en negro con algunos detalles a color.
-- Páginas 57 a 80 (un cuadernillo de 24 págs.): couché mate de 150 g, impresión digital a color, fotografías a sangre.
+- Páginas de texto: papel ahuesado (cultural/bond ahuesado) de 90 g, impresión digital, texto en negro con algunos detalles a color.
+- Últimas 24 páginas (álbum): couché mate de 150 g, impresión digital a color, fotografías a sangre.
 
 **Interior, opción B (un solo papel):**
-- 80 páginas en papel ahuesado de 100 o 120 g, impresión digital a color (aprox. 45 páginas con color y el resto solo negro).
+- Todo el interior en papel ahuesado de 100 o 120 g, impresión digital a color (aprox. 45 páginas con color y el resto solo negro).
 
-**Encuadernación:** cosida al hilo, tapa dura (cartoné) con cartón de 2.5 mm, forro impreso a color con laminado mate, guardas de color liso (azul oscuro).
+**Encuadernación:** tapa dura (cartoné) con cartón de 2.5 mm e interior pegado con hotmelt; forro impreso a color con laminado mate, pegado sobre el cartón; guardas de color liso (azul oscuro).
 
 **Opcional:** hot-stamping dorado en portada y lomo (precio aparte).
 

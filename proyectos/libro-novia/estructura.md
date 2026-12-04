@@ -67,3 +67,8 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - **10 capítulos** (número cerrado, le gusta así) + carta final.
 - **Dedicatoria a mano:** Sebastian la escribe con pluma sobre el libro impreso. La página lleva un solecito de línea y 10 renglones finos (gris cálido, 9.5 mm de interlineado). El texto de textos/00-dedicatoria.md ya no se imprime (se conserva como idea).
 - Para escribir a mano conviene papel sin estucar (ahuesado/bond); en couché mate la tinta puede correrse: probar la pluma en la prueba física.
+
+## Cambio de formato (2026-12-04)
+- **Tamaño final: media carta** (13,97 × 21,59 cm), ya no A5. Hay que rediagramar el interior.
+- **Encuadernación:** tapa dura; el interior se pega con **hotmelt** y el forro impreso se pega sobre el cartón.
+- **Forro:** portada con el título (sol y luna de línea), **lomo con el nombre del libro** y **contraportada con un mensaje por definir**. Borrador en diseno/forro/ (medidas provisionales hasta tener la plantilla de la imprenta).

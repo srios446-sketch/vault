@@ -1,24 +1,24 @@
-# Especificaciones para cotizar (A5) — 2026-12-02
+# Especificaciones para cotizar (media carta) — actualizado 2026-12-04
 
 | Concepto | Especificación |
 |---|---|
 | Producto | Libro de tapa dura, 1 ejemplar (cotizar también 2) |
-| Tamaño final | A5 vertical, 14,8 × 21 cm |
-| Páginas interiores | 80 (cotizar también 96) |
+| Tamaño final | Media carta vertical, 13,97 × 21,59 cm (5,5 × 8,5 in) |
+| Páginas interiores | ~96 (cotizar 96 y 112) |
 | Papel interior | Couché mate 150 g (alternativa: 170 g) |
 | Impresión interior | Digital a color, 4/4. Aprox. 48 págs. con color y 32 solo negro (si cobran todo a color, cotizar así) |
-| Encuadernación | Cosida al hilo (cuadernillos de 16 págs.), tapa dura (cartoné), lomo recto o redondo |
+| Encuadernación | Tapa dura (cartoné), interior pegado con hotmelt; forro impreso y pegado sobre cartón, lomo recto |
 | Cartón de tapas | 2,5 mm |
 | Forro de tapas | Couché 150 g impreso a color 4/0, laminado mate |
 | Guardas | Papel liso de color (azul noche) o impresas; cotizar ambas |
 | Acabado especial (opcional) | Hot-stamping dorado en portada y lomo (título y un sol pequeño) |
-| Lomo estimado | ≈ 10–11 mm con 80 págs. (que la imprenta confirme) |
+| Lomo estimado | ≈ 13 mm con ~96 págs. (que la imprenta confirme) |
 | Prueba | Una prueba física o prueba de color antes del tiraje final |
 
 ## Archivos que se entregan
 - PDF/X-1a o PDF/X-4, páginas individuales.
-- Interior: 15,4 × 21,6 cm (3 mm de rebase por lado), marcas de corte.
-- Forro: archivo extendido (portada + lomo + contraportada + vuelta de 15 mm), medidas según la plantilla que mande la imprenta.
+- Interior: 14,57 × 22,19 cm (3 mm de rebase por lado), marcas de corte.
+- Forro: archivo extendido (vuelta + contraportada + bisagra + lomo + bisagra + portada + vuelta). Borrador provisional: 348,4 × 255,9 mm = vuelta 17 + tapa 142,7 + bisagra 8 + lomo 13 + bisagra 8 + tapa 142,7 + vuelta 17; alto 17 + 221,9 + 17. Ajustar a la plantilla de la imprenta (diseno/forro/).
 - CMYK FOGRA39, imágenes a 300 ppp, fuentes incrustadas.
 - Margen de seguridad: 12 mm del corte; 20 mm del lomo.
 
