@@ -218,3 +218,7 @@ También hablando de casas, en las dos veces que se mudó de casa, con todo el a
 - Sticker: la marca es **Civil Regime**.
 - Buenas noches: van en **cap 7 Lo espontáneo**, como contraste: hay cosas que ella hace conscientemente, como el buenos días y el buenas noches, que para él son importantes.
 - Cumpleaños de Sebastian (10-dic-2025): las pizzas fueron en **Bklyn Pizza** (no "Brookln").
+
+## Nieves y plaza Colibrí (2026-12-04)
+- La nevería de la primera cita (cap 2) se llama **Frozen Vegan**.
+- "Plaza Colibrí" se repite demasiado (3 veces en cap 2 y 1 en cap 7). Dejarla solo en la primera mención del cap 2, junto con Frozen Vegan. Cambiar las demás: cap 2 "qué pedir ahí", P.D. "Si algún día volvemos a Frozen Vegan, yo pido agua", y en cap 7 "en nuestra primera cita, con una nieve horrible en la mano".
