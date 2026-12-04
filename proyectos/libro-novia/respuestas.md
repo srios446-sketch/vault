@@ -212,3 +212,9 @@ Así le dice
 También hablando de casas, en las dos veces que se mudó de casa, con todo el amor del mundo la ayude a empacar y mover todo de un lugar a otro
 
 (Notas de Claude: d7 lo escribió como desahogo, "no necesariamente irá en el libro". La idea de las heridas y la fidelidad: "no es una idea que quiera expresar tan textual".)
+
+## Aclaraciones al banco (2026-12-04)
+- Operación de Eva: decir solo "una operación", sin especificar.
+- Sticker: la marca es **Civil Regime**.
+- Buenas noches: van en **cap 7 Lo espontáneo**, como contraste: hay cosas que ella hace conscientemente, como el buenos días y el buenas noches, que para él son importantes.
+- Cumpleaños de Sebastian (10-dic-2025): las pizzas fueron en **Bklyn Pizza** (no "Brookln").
