@@ -93,3 +93,8 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - En su lugar, usar **el sol de rayos de la variante A que cruza el lomo**: un sol grande de línea cuyo centro queda en el pliegue, mitad en cada página.
 - No generar todavía. Hacerlo junto con la portadilla de la 2.ª parte (cuando llegue la foto de la luna), para que ambas sean gemelas. La luna también va en doble página con la izquierda solo de fondo, y conserva sus estrellitas (confirmado 2026-12-04).
 - Archivos de referencia: diseno/portadillas/ (comparativa.png, variante-A/B/C.png, fragmento-*.html, snippet-B.py, gen.py).
+
+## Banco de recuerdos (2026-12-04)
+- Página para capturar historias e ideas hasta el cierre de historias (4-ene-2027): https://claude.ai/artifact/3VF6KFX1aytixtVDhVQL5V (fuente: diseno/banco/banco.html).
+- 31 preguntas en 6 temas (Día a día, Primeras veces, Ella, Nosotros, Momentos, Lo que viene) + "Idea suelta"; cada respuesta lleva capítulo sugerido. Se puede dictar por voz.
+- Se guarda en la base del artefacto (colección `recuerdos`); Claude la lee cada domingo y marca lo procesado ("ya lo leyó Claude").
