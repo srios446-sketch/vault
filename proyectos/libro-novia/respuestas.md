@@ -131,3 +131,84 @@ Fuente: página de entrevista, colección `respuestas` (q1–q27). Texto de Seba
   - Otra vez lo llevó a urgencias con mucha fiebre, se sentía muy mal; ella lo vio abrir la puerta de su carro para vomitar. Su compañía le ayudó mucho.
   - Cuando le tocó a él: la alergia de Eva, muy extraña, aún no saben por qué pasa. La acompañó a urgencias las veces necesarias; a veces la llevó él y otras llegó cuando ella ya se había movido para allá. Estuvo para lo que se necesitara.
   - Al escribir el libro aún no pasa su cita y estudios con el especialista en el seguro; él estará cuando suceda. Para cuando le entregue el libro, si todo sale bien, ya habrá ido.
+
+## Banco de recuerdos: primera tanda (2026-12-04)
+
+**¿Qué hace en el carro mientras manejas?**
+
+Siempre ponemos música, muchas veces la playlist de fusión Eva+Sebastian 
+Siempre platicamos, algo de chisme
+
+**¿Qué están viendo juntos o qué canción ponen siempre?**
+
+Estamos viviendo un proceso de crecimiento, en donde estamos trabajando en uno mismo para lograr objetivos más grandes, tanto económicos como laborales
+
+**¿Cómo se despiden al final del día?**
+
+Con un buenas noches, que descanses, el te amo, nada súper romántico o elaborado aquí me desahogo un poco (no necesariamente ira en el libro 
+Pero ella pudiera saludar hasta que esté en el trabajo y dejar el celular sin responder llegando a su casa o después de hacer pendientes en la casa
+Pero sabe que es importante para mí y lo hace, pese a no ser algo súper especial siempre lo hace
+
+**¿Una manía o costumbre suya que te encanta?**
+
+Me encanta como cuando se acuesta a ver la tele, Netflix o algo, se pone como momia,  brazos pegados a los costados y piernas extendidas
+
+**¿Cómo te imaginas su casa? ¿Dónde irían el sol y la luna?**
+
+Nuestra vida viviendo juntos, como ya sabemos los dos, comienza en siendo novios, un paso importante que los dos coincidimos, nuestro primer lugar juntos, no tiene que ser lo más extravagante o caro pero si siendo de los dos, los cuadros, irán en una pared visible al entrar, por lo menos así me lo imagino, mudándose con nosotros
+En un lugar en donde los gatos que seguramente tendremos, no los vayan a tirar
+
+**¿Algo que quieras aprender o empezar con ella?**
+
+Quiero aprender a ser padre y ella madre juntos
+Vivir esa parte de la vida a su lado, hablando de las cosas que coincidimos es que pensamos igual al cómo educar a nuestros futuros hijos
+
+**Idea suelta**
+
+Me gusta mucho el que no todo tiene que ser un plan o una cita, me fascinan las idas al mandado, comprar lo que a cada quien le hace falta, pasear por los pasillos cuando hay tiempo o ir solo por lo necesario cuando el tiempo no está de sobra, porque justamente para mí no importa el que solo hagamos cosas en citas, sino también en lo cotidiano
+
+**Idea suelta**
+
+Algo que quiero dejar en el libro, es el que hay pláticas que casi no tenemos porque no son de lo más agradables o no hay momento adecuado, una de esas cosas es que ambos conocemos las heridas del otro, que no tenemos porque sanarlas ya que no nos corresponde, pero si cuidarlas, respetando y honrándonos, que se me viene a la idea, que si llega el punto en el que uno de los dos no se sienta agusto en la relación, sería mejor trabajarlo en pareja, antes de dañar la integridad y el respeto, la fidelidad, se entiende que es mejor trabajarlo, antes de serle infiel al otro, no es una idea que quiera expresar tan textual pero dejándola como una de esas cosas que ya hablamos, pero que es raro volver a poner en la mesa
+
+**¿Qué pasó el día de la feria, o el del partido con la camiseta de la Selección?**
+
+El día de la feria, fue en la feria de Gómez Palacio, nuestra primera ida a la feria
+No es la misma vez que entramos a la casa del  terror y me sentí algo heroico en que en todo el recorrido, nunca me soltó del brazo.
+Pero si la vez que nos subimos a los carritos chocones y a la montaña rusa por primera vez juntos 
+Y el día de la playera de la selección, fuimos a ver un partido de México en el mundial, lo vimos comiendo lo que venden ahí, honestamente no recuerdo exactamente qué fue pero deliciosa la comida, ganó México, el lugar es Ojo de Tigre
+
+**¿Cómo fueron su cumpleaños, el tuyo o una fecha especial?**
+
+El primer cumpleaños que pasamos juntos fue el mío el 10 de diciembre del 2025, no quería hacer nada por mi cumpleaños y ella me invitó a cenar en Brookln, viendo una película bajo las estrellas en la parte exterior del restaurante, en esas fechas habilitan fuera, un proyector con muchas luces colgando( las estrellas) ella me regaló una pluma fuente que me gusta mucho, desde ese día hasta hoy, escribo con ella, así como el primer Te quiero en una servilleta en las pizzas Pizza Chef, y así como la usaré para escribir la dedicatoria 
+El cumpleaños de ella, una fecha que coincide con la fecha de vencimiento de mi licencia, que en su momento me generó un pensamiento de que el universo me decía que ella había llegado no por coincidencia sino por algo más, además de la canción Jueves de la oreja de van gogh, me la dijo para hacer la relación de ser la misma fecha, dato que claro que conocía pero me hice el que no, para seguir con la plática con esa pequeña mentirilla, además hoy veo, que la canción se llama jueves, que raro es el universo 
+Y para su cumpleaños la invité a cenar, también pizzas pero en Spiral, los regalos, ninguno llegó a tiempo, pero por lo menos se que la maleta para el gym, la playera el vinyl de Avenged Sevenfold, su banda favorita que incluso tiene tatuado el logo en la pierna casi llegando al tobillo, le gustaron mucho
+
+**¿En qué se parecen y en qué son completamente distintos?**
+
+Nos parecemos en muchas cosas, en que realmente pensamos muy similar en cuanto a lo que queremos en nuestra vida. Gustos de música similares, pero no todos. 
+En la misma comida. En que nos gustan los animales y las salidas a lugares con naturaleza
+En lo más diferente es que ella es muy solitaria y yo lo contrario
+Es complicado a veces que yo quiero estar más cerca y ella tomarse su tiempo
+A veces yo quiero abrazarla y ella lo que quiere es alejarse de todos 
+Pero es bonito como hemos construido todo pese a las diferencias
+
+**El primer beso: ¿dónde fue, qué pasó antes y qué pasó después?**
+
+El primer beso fue en el carro, después del trabajo, manejamos sin rumbo y en algún punto nos estacionamos frente a Petco, ahí nos besamos
+
+**¿Cuál fue su primera foto juntos y qué estaban haciendo?**
+
+Nuestra primer foto juntos fue en el patio con pasto artificial, mallasombra y a veces un olor raro a drenaje, fuera del salón en el cual tomábamos el curso, la foto está en el álbum de la segunda parte
+
+**¿Cuál fue el primer regalo que te dio, o que le diste?**
+
+El primer regalo que me dio fue un stiker de una flor, que venía seguramente en alguna playera Civilregimen (falta confirmar como se escribe) aún pegada en mi laptop
+
+**¿Cuándo fue la primera vez que conociste su casa o ella la tuya?**
+
+La primera vez que conocí su casa fue cuando la fui a ver porque no podía salir y ella estaba convaleciente después de su operación para ponerse boobies, ella estaba viviendo con su abuela “Cheluda” 
+Así le dice 
+También hablando de casas, en las dos veces que se mudó de casa, con todo el amor del mundo la ayude a empacar y mover todo de un lugar a otro
+
+(Notas de Claude: d7 lo escribió como desahogo, "no necesariamente irá en el libro". La idea de las heridas y la fidelidad: "no es una idea que quiera expresar tan textual".)
