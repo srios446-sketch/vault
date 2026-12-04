@@ -98,3 +98,6 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - Página para capturar historias e ideas hasta el cierre de historias (4-ene-2027): https://claude.ai/artifact/3VF6KFX1aytixtVDhVQL5V (fuente: diseno/banco/banco.html).
 - 31 preguntas en 6 temas (Día a día, Primeras veces, Ella, Nosotros, Momentos, Lo que viene) + "Idea suelta"; cada respuesta lleva capítulo sugerido. Se puede dictar por voz.
 - Se guarda en la base del artefacto (colección `recuerdos`); Claude la lee cada domingo y marca lo procesado ("ya lo leyó Claude").
+
+## Revisión semanal (2026-12-04)
+- Sebastian decidió NO activar revisiones semanales. Solo la integración programada del domingo 6-dic.
