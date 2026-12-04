@@ -101,3 +101,4 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 
 ## Revisión semanal (2026-12-04)
 - Sebastian decidió NO activar revisiones semanales. Solo la integración programada del domingo 6-dic.
+- Correcciones a los textos: Sebastian las deja como notas en el artefacto del lector (colección `notas`). Historias nuevas: en el banco de recuerdos.
