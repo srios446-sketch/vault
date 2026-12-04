@@ -27,3 +27,11 @@ Me gustaría saber:
 5. La plantilla del forro con la medida del lomo.
 
 ¡Gracias!
+
+## Mensaje breve: pedir especificaciones (2026-12-04)
+Hola, ya tengo listo el archivo de mi libro: media carta, pasta dura con forro impreso, interior pegado con hotmelt, unas 88–96 páginas a color. Para cerrar el PDF final, ¿me pueden pasar?
+1. Plantilla del forro con medida del lomo (según papel y número de páginas) y del cartón.
+2. Rebase y márgenes de seguridad.
+3. Tipo de papel interior y su gramaje.
+4. Formato de entrega (PDF/X, CMYK, perfil de color, resolución).
+¡Gracias!
