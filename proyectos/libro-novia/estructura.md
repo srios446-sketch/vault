@@ -86,3 +86,10 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - Portadilla de la 1.ª parte: igual que la 2.ª (doble página, la izquierda solo como fondo), con un color tomado del cuadro y detalles; encargado al agente de diseño.
 - Límite: 100 páginas. Sebastian agregará más detalles del día a día.
 - Calendario: Sebastian sigue alimentando datos y notas; el escritor NO toca textos hasta el domingo 6-dic. Ese día: integrar todas las notas nuevas + revisión de repeticiones en todo el libro (supervisión: que no suene repetitivo).
+
+## Portadillas: decisión (2026-12-04) — aplicar cuando se hagan las de ambas partes
+- Base: **variante B** (fondo crema cálido #F6EFCF; marco negro fino y sombra plana en el cuadro; "Primera parte" en vino). Le gusta porque el color es menos chillante que el amarillo.
+- **Quitar el exceso de solecitos** de B: son demasiados.
+- En su lugar, usar **el sol de rayos de la variante A que cruza el lomo**: un sol grande de línea cuyo centro queda en el pliegue, mitad en cada página.
+- No generar todavía. Hacerlo junto con la portadilla de la 2.ª parte (cuando llegue la foto de la luna), para que ambas sean gemelas. La luna también va en doble página con la izquierda solo de fondo.
+- Archivos de referencia: diseno/portadillas/ (comparativa.png, variante-A/B/C.png, fragmento-*.html, snippet-B.py, gen.py).
