@@ -4,7 +4,7 @@
 |---|---|
 | Producto | Libro de tapa dura, 1 ejemplar (cotizar también 2) |
 | Tamaño final | Media carta vertical, 13,97 × 21,59 cm (5,5 × 8,5 in) |
-| Páginas interiores | ~96 (cotizar 96 y 112) |
+| Páginas interiores | 88 (cotizar también 96) |
 | Papel interior | Couché mate 150 g (alternativa: 170 g) |
 | Impresión interior | Digital a color, 4/4. Aprox. 48 págs. con color y 32 solo negro (si cobran todo a color, cotizar así) |
 | Encuadernación | Tapa dura (cartoné), interior pegado con hotmelt; forro impreso y pegado sobre cartón, lomo recto |

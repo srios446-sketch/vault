@@ -72,3 +72,9 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - **Tamaño final: media carta** (13,97 × 21,59 cm), ya no A5. Hay que rediagramar el interior.
 - **Encuadernación:** tapa dura; el interior se pega con **hotmelt** y el forro impreso se pega sobre el cartón.
 - **Forro:** portada con el título (sol y luna de línea), **lomo con el nombre del libro** y **contraportada con un mensaje por definir**. Borrador en diseno/forro/ (medidas provisionales hasta tener la plantilla de la imprenta).
+
+## Forro y segunda maqueta (2026-12-04)
+- Forro: el lomo lleva el título "Las cosas pasan por algo", leído de arriba hacia abajo. Portada sobria (sol y luna de línea, sin los cuadros).
+- Interior rediagramado a media carta con textos v2 (10 capítulos + carta final): 88 páginas. Con hotmelt ya no hace falta completar cuadernillos de 16; solo un múltiplo de 4.
+- Cada capítulo abre con su ilustración de línea: ojos, cono de nieve, notas, casa de campaña, flor, contenedor y nogal, gato, taza y cobija, corazón, libro abierto; carta final: sobre.
+- Margen interior (lomo) amplio (~21 mm desde el corte) por el pegado con hotmelt.

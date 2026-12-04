@@ -2,7 +2,7 @@
 
 Hola, buen día. Quisiera cotizar la impresión de un libro de tapa dura, tiraje de 1 ejemplar (y el precio de 2, por favor).
 
-**Formato:** media carta vertical (13.97 × 21.59 cm), ~96 páginas interiores.
+**Formato:** media carta vertical (13.97 × 21.59 cm), 88 páginas interiores.
 
 **Interior, opción A (papel mixto):**
 - Páginas de texto: papel ahuesado (cultural/bond ahuesado) de 90 g, impresión digital, texto en negro con algunos detalles a color.
