@@ -91,5 +91,5 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - Base: **variante B** (fondo crema cálido #F6EFCF; marco negro fino y sombra plana en el cuadro; "Primera parte" en vino). Le gusta porque el color es menos chillante que el amarillo.
 - **Quitar el exceso de solecitos** de B: son demasiados.
 - En su lugar, usar **el sol de rayos de la variante A que cruza el lomo**: un sol grande de línea cuyo centro queda en el pliegue, mitad en cada página.
-- No generar todavía. Hacerlo junto con la portadilla de la 2.ª parte (cuando llegue la foto de la luna), para que ambas sean gemelas. La luna también va en doble página con la izquierda solo de fondo.
+- No generar todavía. Hacerlo junto con la portadilla de la 2.ª parte (cuando llegue la foto de la luna), para que ambas sean gemelas. La luna también va en doble página con la izquierda solo de fondo, y conserva sus estrellitas (confirmado 2026-12-04).
 - Archivos de referencia: diseno/portadillas/ (comparativa.png, variante-A/B/C.png, fragmento-*.html, snippet-B.py, gen.py).
