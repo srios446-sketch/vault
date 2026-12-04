@@ -78,3 +78,11 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - Interior rediagramado a media carta con textos v2 (10 capítulos + carta final): 88 páginas. Con hotmelt ya no hace falta completar cuadernillos de 16; solo un múltiplo de 4.
 - Cada capítulo abre con su ilustración de línea: ojos, cono de nieve, notas, casa de campaña, flor, contenedor y nogal, gato, taza y cobija, corazón, libro abierto; carta final: sobre.
 - Margen interior (lomo) amplio (~21 mm desde el corte) por el pegado con hotmelt.
+
+## Indicaciones de Sebastian (2026-12-04)
+- Sexto vale (café de gatos y tortugas): NO. Se quitó; quedan sus cinco vales.
+- Cap. 9 "Lo que nunca te he dicho": se siente monótono, y varias cosas sí se las ha dicho. Sebastian agregará notas; reescribir después.
+- Le gusta que portadillas e inicios de capítulo caigan a la derecha.
+- Portadilla de la 1.ª parte: igual que la 2.ª (doble página, la izquierda solo como fondo), con un color tomado del cuadro y detalles; encargado al agente de diseño.
+- Límite: 100 páginas. Sebastian agregará más detalles del día a día.
+- Calendario: Sebastian sigue alimentando datos y notas; el escritor NO toca textos hasta el domingo 6-dic. Ese día: integrar todas las notas nuevas + revisión de repeticiones en todo el libro (supervisión: que no suene repetitivo).

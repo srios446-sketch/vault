@@ -68,8 +68,6 @@ Para Evasof, con fecha abierta:
 
 **Vale por** lo que tú quieras. Este lo llenas tú.
 
-**Vale por** un café de gatos y tortugas, en Parras. Abierto, esta vez.
-
 **Condiciones:** no caducan. Si algo sale mal, nos reímos y buscamos otro lugar bonito; ya sabemos que a veces así salen los mejores viajes.
 
 Sebash
