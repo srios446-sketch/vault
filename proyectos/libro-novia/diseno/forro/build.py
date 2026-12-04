@@ -25,10 +25,12 @@ def page(guias):
 .s span{{writing-mode:vertical-rl;font:500 11pt "Bricolage Grotesque";color:{CREMA};letter-spacing:.02em}}
 .s .mini{{position:absolute;bottom:12mm;left:50%;transform:translateX(-50%);width:7mm}}.s .mini svg{{width:7mm;height:7mm;display:block}}
 .b{{position:absolute;left:{xs['back']}mm;top:{WR}mm;width:{BW}mm;height:{BH}mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}
-.b .msg{{font:italic 11.5pt/1.6 Literata;color:{CREMA};opacity:.9;margin:0 26mm;border:.3mm dashed rgba(243,236,221,.35);padding:9mm 7mm}}
+.b .msg{{font:italic 11.5pt/1.6 Literata;color:{CREMA};opacity:.9;margin:0 26mm;padding:0}}
+
+.b .fel{{display:block;margin-top:9mm;font:500 10pt 'Bricolage Grotesque';font-style:normal;color:{SOL};letter-spacing:.01em}}
 .b .ico svg{{width:9mm;height:9mm;margin-top:14mm}}
 </style></head><body>
-<div class="b"><div class="msg">Aquí va el mensaje<br>de la contraportada<br><span style="font-size:8.5pt;opacity:.7">(por definir)</span></div><div class="ico">{svg('luna',CREMA,2)}</div></div>
+<div class="b"><div class="msg">Nunca había escrito nada.<br>Me faltaba una razón,<br>y la razón eras tú.<span class="fel">Feliz primer aniversario, mi amor.</span></div><div class="ico">{svg('luna',CREMA,2)}</div></div>
 <div class="s"><span>Las cosas pasan por algo</span><div class="mini">{svg('sol',SOL,3)}</div></div>
 <div class="f"><div class="ico">{svg('sol',SOL)}{svg('luna',CREMA)}</div><h1>Las cosas<br>pasan por algo</h1><p>Nuestra historia, Evasof</p></div>
 {g}</body></html>'''

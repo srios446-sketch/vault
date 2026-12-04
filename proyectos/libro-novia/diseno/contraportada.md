@@ -10,3 +10,6 @@ Criterios: es un regalo, no un libro a la venta: nada de sinopsis. Corto (1 a 4 
 5. **Lo que sigue.** «Este libro se acaba aquí. Lo nuestro, no.»
 
 Recomendación: 5 o 1 (cierran el libro mirando hacia adelante). La 3 compite con la última página de la carta final.
+
+## Elegida (2026-12-04)
+Opción 4 + cierre: «Nunca había escrito nada. / Me faltaba una razón, / y la razón eras tú.» y debajo, en dorado: «Feliz primer aniversario, mi amor.»
