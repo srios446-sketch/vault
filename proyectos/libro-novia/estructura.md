@@ -102,3 +102,9 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 ## Revisión semanal (2026-12-04)
 - Sebastian decidió NO activar revisiones semanales. Solo la integración programada del domingo 6-dic.
 - Correcciones a los textos: Sebastian las deja como notas en el artefacto del lector (colección `notas`). Historias nuevas: en el banco de recuerdos.
+
+## Portadillas hechas (2026-12-06)
+- Llegó la foto del cuadro de la luna (pintado por Sebastian). Copia plana con `diseno/scripts/cuadro-luna-a-copia.py` (fotos locales en `fotos/cuadros/luna-*`).
+- Primera parte (págs. 8–9): doble página crema #F6EFCF, rayos del sol saliendo del lomo (mitad en cada página), cuadro del sol enmarcado.
+- Segunda parte (págs. 72–73): doble página azul noche con estrellitas, cuadro de la luna enmarcado.
+- Maqueta media carta: 92 páginas. Copia de los scripts en `diseno/maqueta-mc/`. Vista previa: `diseno/portadillas/portadillas-final.png`.

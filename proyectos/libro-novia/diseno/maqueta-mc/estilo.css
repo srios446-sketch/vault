@@ -1,0 +1,58 @@
+:root{--noche:#1E2742;--verde:#3E6B55;--sol:#E2A431;--vino:#8A3A4A;--tinta:#1d1d1f}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:10.4pt/1.52 Literata,Georgia,serif;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body.fixed{} 
+body.flow{}
+.pg{width:145.7mm;height:221.9mm;position:relative;overflow:hidden;break-after:page;page:auto}
+.pg:last-child{break-after:auto}
+p{margin:0;text-align:justify;hyphens:auto;orphans:2;widows:2}
+p+p{text-indent:1.3em}
+.ap{break-before:page}
+.ap .etq{margin-top:34mm}
+.etq{font:600 7.2pt "Bricolage Grotesque";letter-spacing:.16em;text-transform:uppercase;color:var(--verde);text-indent:0!important}
+.num{font:300 50pt/.9 "Bricolage Grotesque";color:var(--verde);margin:2mm 0 0;text-indent:0!important}
+h2{font:500 19pt/1.12 "Bricolage Grotesque";margin:3mm 0 11mm;color:var(--tinta)}
+.dest{font:600 18pt/1.2 Caveat;color:var(--vino);text-align:left;margin:4mm 0;text-indent:0!important;break-inside:avoid}
+blockquote{margin:3mm 0;padding-left:4mm;border-left:1.5pt solid var(--sol);font-style:italic}
+blockquote+p{text-indent:0}
+.carta{break-before:page}
+.carta .etq{margin:8mm 0 7mm}
+.carta p{text-indent:0!important;margin-bottom:2.4mm;text-align:left}
+.carta .saludo{font-style:italic}
+.carta .firma{font:500 11pt "Bricolage Grotesque";margin-top:4mm;break-before:avoid}
+.carta p:nth-last-child(2){break-after:avoid}
+.carta .firma::after{content:"";display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--sol);margin-left:2mm;vertical-align:middle}
+.ap .saludo{font-style:italic;text-indent:0!important}
+.ap .firma{font:500 11pt "Bricolage Grotesque";margin-top:6mm;text-indent:0!important}
+.tit{position:absolute;left:23mm;right:19mm;top:62mm}
+.sol-m{width:16mm;margin-bottom:10mm}
+.tit h1{font:500 27pt/1.05 "Bricolage Grotesque";margin:0;color:var(--noche);max-width:10ch}
+.tit p{font-style:italic;color:var(--vino);margin-top:4mm}
+.ded{position:absolute;left:30mm;right:26mm;top:70mm}
+.ded p{font-style:italic;font-size:11.5pt;text-align:left;text-indent:0!important;margin-bottom:4mm}
+.epi{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 24mm}
+.epi p{font:600 21pt/1.15 Caveat;color:var(--vino);text-align:center;text-indent:0}
+.epi span{font:7.5pt "Bricolage Grotesque";letter-spacing:.1em;color:#6b6f7c;margin-top:4mm}
+.port{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.port .cuadro{width:46mm;margin-bottom:12mm}
+.port h2{margin:2mm 0 0;font-size:24pt}
+.noche{background:var(--noche);color:#F1F0EC}
+.noche .etq{color:var(--sol)} .noche h2{color:#F1F0EC}
+.est{position:absolute;inset:0;width:100%;height:100%}
+.facsim{display:flex;align-items:center;justify-content:center;background:#fff}
+.facs{width:120mm;box-shadow:0 1mm 4mm rgba(0,0,0,.18)}
+.foto .full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cafe{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.cafe .marco{width:80mm;height:60mm;border:.8pt dashed #6b6f7c;margin-bottom:8mm}
+.cafe p{font:9pt/1.5 "Bricolage Grotesque";color:#6b6f7c;text-align:center;text-indent:0}
+
+.cuadro.foto{width:84mm;height:auto}
+.cuadro.foto img{width:100%;display:block;box-shadow:0 1.2mm 3mm rgba(0,0,0,.18),0 0 0 .2mm rgba(0,0,0,.08)}
+.ded-mano{position:absolute;left:24mm;right:22mm;top:52mm}
+.ded-ico{width:12mm;margin:0 auto 12mm}.ded-ico svg{width:100%;height:auto;display:block}
+.renglon{height:9.5mm;border-bottom:.25mm solid #cbc3b4}
+
+.ilu{width:13mm;margin:0 0 6mm}.ilu svg{width:100%;height:auto;display:block}
+.ap .ilu+.etq{margin-top:0}
+.ap .ilu{margin-top:30mm}
