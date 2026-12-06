@@ -108,3 +108,9 @@ Página cuadrada 21×21: las fotos verticales pierden ~25 % al recortar a cuadro
 - Primera parte (págs. 8–9): doble página crema #F6EFCF, rayos del sol saliendo del lomo (mitad en cada página), cuadro del sol enmarcado.
 - Segunda parte (págs. 72–73): doble página azul noche con estrellitas, cuadro de la luna enmarcado.
 - Maqueta media carta: 92 páginas. Copia de los scripts en `diseno/maqueta-mc/`. Vista previa: `diseno/portadillas/portadillas-final.png`.
+
+## Integración del 6-dic
+- Escritor integró el banco de recuerdos en caps 1, 2, 6, 7, Al pendiente y carta final; reescribió el cap 9 (abre con la diferencia solitaria/cercanía, carta "Para leer en uno de esos días…").
+- Revisión de repeticiones (supervisor): quitadas muletillas "lo que sí sé", "ninguno de los dos", "una de las cosas", "no lo cambiaría", la mano en la cabeza repetida entre 7 y 9, lista religión/metafísica duplicada, "la he leído más de una vez" (04 y carta final), aperturas "Gracias por…" en dos cartas seguidas.
+- Por confirmar con Sebastian: la pluma fuente fue regalo de su cumpleaños; en cap 9 "eres tú la que se acerca".
+- Maqueta: 92 páginas. La tarea programada del domingo quedó desactivada (se hizo antes).

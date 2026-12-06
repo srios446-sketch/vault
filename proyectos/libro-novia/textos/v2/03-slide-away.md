@@ -32,7 +32,7 @@ Los dos amábamos cosas. Lo que el otro hacía, lo que decía, lo que mandaba. N
 
 Visto desde fuera, cualquiera habría pensado que era una tontería, dos adultos mandándose «amo» por cualquier cosa. Visto desde dentro, era la forma más segura que habíamos encontrado de acercarnos sin arriesgarlo todo de golpe. Mensaje por mensaje.
 
-Me acuerdo de esa etapa con mucho cariño. Cada «amoo» era un poco de verdad dicha en voz baja, y así fuimos avanzando, sin que ninguno de los dos tuviera que dar el salto completo. Hasta que alguien tenía que darlo.
+Me acuerdo de esa etapa con mucho cariño. Cada «amoo» era un poco de verdad dicha en voz baja, y así fuimos avanzando, sin que nadie tuviera que dar el salto completo. Hasta que alguien tenía que darlo.
 
 Hasta que un día lo dije yo.
 

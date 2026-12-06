@@ -1,8 +1,8 @@
 # 1. Los jueves
 
-El curso era los jueves, en el trabajo. Psicología: perfiles de personas y cómo interactuar con los compañeros. Llegué como se llega a esas cosas: sin esperar nada.
+El curso era los jueves, en el trabajo. Psicología: perfiles de personas y cómo interactuar con los compañeros. Llegué sin esperar nada.
 
-Tú estabas sentada frente a mí. Blusa verde de botones, suecos, el pelo lacio, un pantalón de mezclilla holgado. Lo puedo escribir así, prenda por prenda, porque esa imagen nunca se me ha borrado.
+Tú estabas sentada frente a mí. Blusa verde de botones, suecos, el pelo lacio, un pantalón de mezclilla holgado. Esa imagen nunca se me ha borrado.
 
 Me pareciste extremadamente bonita. Y casi al mismo tiempo me entró la curiosidad: quién eras, a qué te dedicabas, en qué departamento estabas. Trabajábamos en el mismo lugar y yo no tenía idea de quién eras. Cuando supe que eras de Medio Ambiente me pareció interesante, y me quedé con más preguntas que antes.
 
@@ -20,7 +20,7 @@ Por esas semanas quise llevarte un café. Nada más a ti. Pero me dio pena verme
 
 Supiste que era por ti. Y yo supe que lo sabías. Todo el disimulo del galón se me cayó en una frase.
 
-Otro día te pedí de tu vape, el de cherry. Tú misma me habías contado que no le dabas vape a nadie, así que iba preparado para un no. Me lo pasaste sin titubear. Lo probé. Era una cosa chiquita y me hizo sentir especial, y todavía me da risa lo mucho que me duró ese gusto.
+Otro día te pedí de tu vape, el de cherry. Tú misma me habías contado que no le dabas vape a nadie, así que iba preparado para un no. Me lo pasaste sin titubear. Lo probé. Era una cosa chiquita y me hizo sentir especial, y me duró el gusto bastante más de lo que debería.
 
 Salimos del salón a platicar. Afuera te dije que tenías unos ojos muy bonitos. Lo dije porque era cierto, nada más.
 
@@ -29,6 +29,12 @@ No me contestaste luego luego. Primero me pediste que me quitara el clip de sol 
 Me lo quité.
 
 Me miraste a los ojos y me dijiste que yo también.
+
+Por esos días nos tomamos nuestra primera foto juntos, en el patio de afuera del salón: pasto artificial, malla sombra y, a veces, un olor raro a drenaje. No era el escenario más bonito del mundo. Esa foto está en la segunda parte de este libro.
+
+También por esas semanas me contaste que tu cumpleaños caía el mismo día en que se vencía mi licencia. Me lo contaste con una canción: «Jueves», de La Oreja de Van Gogh. Yo ya la conocía. Me hice el que no, para que me la siguieras explicando y la plática no se acabara. Esa mentirilla te la confieso hasta hoy. Y hasta hoy me fijo en el nombre de la canción.
+
+Jueves. Qué raro es el universo.
 
 Todo eso, el nudo, el café, el vape, los ojos, fue curiosidad. Interés de verdad, sin intención de nada más. Me caías bien y quería saber quién eras.
 
@@ -49,6 +55,14 @@ Esta vez no tuviste que pedirme que me quitara nada.
 Nos dimos cuenta, sin decirlo mucho, de que tenernos enfrente nos daba tranquilidad. Que podíamos quedarnos así, callados, a unos centímetros, y estar cómodos.
 
 Esa noche tampoco quise que llegaran las diez.
+
+Una tarde, después del trabajo, nos subimos al carro y manejamos sin rumbo. No íbamos a ningún lado; íbamos platicando. En algún punto nos estacionamos frente a un Petco.
+
+Ahí nos besamos por primera vez.
+
+Frente a un Petco. De todos los lugares de la ciudad. No lo habría escogido así, y hoy no lo escogería de otra forma.
+
+Con ese beso se terminaron las noches de carro como las conocíamos. Seguimos subiéndonos al carro, seguimos platicando hasta tarde, pero ya no éramos dos personas que se esperaban sin decirlo.
 
 ---
 

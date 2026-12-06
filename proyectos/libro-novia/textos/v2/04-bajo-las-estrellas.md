@@ -38,7 +38,7 @@ En la mañana desayunamos acompañados de un pastor alemán que andaba por la zo
 
 Ya sé lo que parece: nos hicimos novios el día más obvio del calendario, el de los globos y las flores. No me importa. Gracias a eso, cada aniversario nuestro cae en una fecha que medio país festeja, y yo sé que la celebro por una razón que es solo nuestra. Por eso este libro llega a tus manos precisamente hoy.
 
-Pienso en todo lo que tuvo que pasar para llegar a esa caminata. Un curso al que ninguno de los dos llegó buscando nada. Semanas de miradas. Un nudo humano. Un galón de café que no engañó a nadie. Un vape que no le dabas a cualquiera. Unas noches en el carro hasta las diez. Una nieve horrible. Una canción. Muchos «amoo». Una carta que casi se queda en la oficina. Nada de eso se planeó para terminar ahí, y aun así todo nos fue llevando a esa noche, a ese cañón, a ese sí.
+Pienso en todo lo que tuvo que pasar para llegar a esa caminata. Un curso al que llegamos sin buscar nada. Semanas de miradas. Un nudo humano. Un galón de café con pretexto. Un vape que no le dabas a cualquiera. Unas noches en el carro hasta las diez. Una nieve horrible. Una canción. Muchos «amoo». Una carta que casi se queda en la oficina. Nada de eso se planeó para terminar ahí, y aun así todo nos fue llevando a esa noche, a ese cañón, a ese sí.
 
 Si alguien me hubiera contado, aquel primer jueves, que la compañera de la blusa verde iba a terminar caminando conmigo en un cañón un 14 de febrero, no le habría creído.
 

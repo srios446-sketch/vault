@@ -52,6 +52,14 @@ Y tuvimos un día más. Un día entero que no estaba en ningún calendario y que
 
 No conozco mejor negocio.
 
+Parras es el mejor viaje, pero no es lo único que guardo de salir contigo.
+
+Nuestra primera feria fue la de Gómez Palacio. Ahí nos subimos por primera vez juntos a los carritos chocones y a la montaña rusa. Otra vez entramos a una casa del terror, y en todo el recorrido no me soltaste el brazo. Me sentí un poco héroe.
+
+Y un día de Mundial nos pusimos la playera de la Selección y fuimos a Ojo de Tigre a ver jugar a México, comiendo lo que vendían ahí. No me acuerdo qué fue; me acuerdo de que estaba buenísimo y de que ganó México.
+
+Todavía nos faltan muchas. Por eso te dejo unos vales.
+
 ---
 
 ## Carta

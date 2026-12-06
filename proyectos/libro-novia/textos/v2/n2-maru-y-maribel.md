@@ -38,7 +38,7 @@ Porque mientras ellas hablaban, yo pensaba en lo que estaba viendo. Hasta entonc
 
 Para mí fue un paso muy bonito. Es una cosa saber que tú y yo estamos bien. Es otra ver que lo que estamos construyendo también tiene lugar alrededor de nosotros, en las personas que más queremos.
 
-Yo no pedí que se cayeran bien. Uno no puede pedir eso. Pero pasó, y lo guardo como una de las cosas buenas de este año que no planeamos. Una más.
+Yo no pedí que se cayeran bien. Uno no puede pedir eso. Pero pasó, y lo guardo entre lo bueno de este año que no planeamos. Una más.
 
 Esa semana me dejó dos cosas. La idea de este libro, que ya cumplí. Y una mesa con cuatro sillas que me gustaría que se repitiera muchas veces, aunque el restaurante entero se vuelva a enterar.
 

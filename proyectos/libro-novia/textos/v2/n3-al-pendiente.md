@@ -22,9 +22,13 @@ De ese día me acuerdo sobre todo de que estabas ahí. Tu compañía me ayudó m
 
 Luego me tocó a mí.
 
+En realidad me había tocado desde antes. La primera vez que conocí tu casa fue para visitarte mientras te recuperabas de una operación. No podías salir, así que fui yo. Vivías con tu abuela, la Cheluda, como tú le dices.
+
 A ti te dio una alergia muy extraña. Todavía no sabemos por qué pasa, y eso es lo más difícil: no saber qué la provoca ni cuándo va a volver.
 
 Te acompañé a urgencias las veces que hicieron falta. Algunas te llevé yo. Otras veces tú ya te habías movido para allá, y yo llegaba después a donde estabas. Daba igual cómo: lo importante era llegar. Estuve para lo que se necesitara.
+
+Y las dos veces que te mudaste, te ayudé a empacar y a llevar todo de un lugar a otro, con todo el amor del mundo. No es enfermedad, ya sé. Pero también es estar al pendiente.
 
 No te lo cuento para que me lo agradezcas. Te lo cuento porque ahí entendí desde el otro lado lo que tú habías hecho por mí. Cuidar a alguien no es hacer algo heroico. Es estar al pendiente. Preguntar cómo sigues. Llegar aunque no haya mucho que hacer más que estar.
 
@@ -34,7 +38,7 @@ Es lo mismo que me has enseñado con tus gestos de todos los días, los que hace
 
 Mientras escribo esto, todavía no llega tu cita con el especialista del seguro, ni los estudios. Sigue en el calendario, esperando. No sé todavía qué van a decir, y no voy a adivinarlo aquí.
 
-Lo que sí sé es que ese día voy a estar.
+Ese día voy a estar, como sea.
 
 Para cuando leas esto, si todo sale bien, ya habrás ido. Y ojalá ya sepamos un poco más que hoy. Me gusta pensar que este capítulo está escrito un poco antes que el final de su propia historia, y que tú, al leerlo, ya sabes cómo terminó esa parte.
 
@@ -50,7 +54,7 @@ No como un favor. Como lo que somos.
 
 Evasof:
 
-Gracias por cuidarme cuando yo no podía, y por dejarme cuidarte a ti.
+Tú me cuidaste cuando yo no podía, y me dejaste cuidarte a ti. Las dos cosas valen lo mismo.
 
 Sé que no siempre es fácil dejarse cuidar. A veces uno prefiere decir "estoy bien" y aguantarse. Conmigo no tienes que hacerlo. Si te sientes mal, dímelo. No me vas a quitar tiempo ni a cansar.
 

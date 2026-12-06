@@ -1,67 +1,55 @@
 # 8. Lo que nunca te he dicho
 
-Fue por mensaje. Te escribí que te quería en mi vida.
+Hay días en que llego con ganas de abrazarte. De estar pegado a ti, de platicar, de que el día termine cerca.
 
-Y me contestaste que ya me tenías.
+Y hay días en que tú lo que quieres es alejarte de todos. Estar sola. Tomarte tu tiempo.
 
-Se me hizo muy bonito, y todavía no termino de entender todo lo que cabía en esa respuesta tan corta. Este capítulo es, en parte, mi intento de entenderlo.
+A veces son el mismo día.
 
-Antes de ti, le buscaba sentido a cómo pasaban las cosas.
+Tú eres muy solitaria. Yo soy lo contrario. Yo busco cercanía casi sin pensarlo; tú necesitas tu espacio. No te lo voy a pintar de otro color: a veces es complicado que yo quiera estar más cerca justo cuando tú necesitas estar más lejos.
 
-Quería entender por qué esto sí y aquello no, por qué en ese momento y no en otro, qué había detrás de cada vuelta. Como si la vida fuera un mecanismo y yo tuviera que revisarle cada pieza antes de poder confiar en ella.
+Y aquí va lo que nunca te he dicho. En esos momentos, a veces me siento solo. A veces me entra la duda de si soy suficiente. A veces quisiera sentir que me aman de la misma forma en que yo amo.
 
-Me acuerdo de las noches en el carro, cuando nos daban las diez hablando justo de eso: de que la vida no siempre sucede como uno quiere, de que los momentos tienen un propósito, de que las personas llegan cuando tienen que llegar. Tú lo decías con una seguridad que yo todavía no tenía.
+No es un reclamo. No te estoy pidiendo que seas distinta. Esos miedos son míos, y no te los escribo para que cargues con ellos. Te los escribo porque este libro es para decirte la verdad, y esta también es parte de ella.
 
-Después vino Parras. Se canceló el cañón por unos paneles solares, y en lugar de buscarle explicación, me subí al carro contigo y me fui a otro lado. Me comí unas enchiladas suizas de desayuno. Me encontré un café cerrado y me reí.
+Lo que pasa después también es verdad.
 
-Ya no le busco sentido a todo. No sé decirte el día exacto en que dejé de hacerlo, pero sé que tuvo que ver contigo. Tú dices que las cosas pasan por algo. Yo aprendí a dejar que pasen.
-
-No es resignación. Es otra forma de estar en el mundo, más tranquila, que contigo empecé a practicar sin darme cuenta. Y me gusta más quien soy desde entonces.
-
-Eso me lleva a lo segundo que cambió: me mostraste cosas de mí que yo no veía.
-
-Afuera de aquel salón me pediste que me quitara el clip de sol de los lentes. Desde entonces has seguido haciendo eso conmigo, de otras formas. No las voy a poner en una lista. Lo importante es que hoy me conozco mejor que hace un año, y buena parte de eso te lo debo a ti. Hay cosas de mí que no habría visto nunca si no me las hubieras señalado, o si no te hubiera visto reaccionar a ellas.
-
-Y crecí. Emocionalmente, que es la forma de crecer que menos se nota desde afuera y la que más trabajo cuesta. No fue algo que me propuse. Fue pasando a tu lado, escuchándote, viéndote estar tan centrada en momentos en que yo no lo estaba.
-
-Pero un libro como este no estaría completo si solo te contara lo bueno que ha cambiado. Hay algo que nunca te he dicho, y este es el lugar para decirlo.
-
-A veces me siento solo.
-
-A veces siento que no soy suficiente.
-
-Y a veces me descubro queriendo sentir que me aman de la misma forma en que yo amo.
-
-Quiero que leas esto con calma, porque no es un reclamo. No te estoy pidiendo cuentas ni diciendo que me falte algo de ti. Estos miedos son míos. Los cargo yo, y no los escribo para que tengas que hacer algo con ellos. Los escribo porque este libro es para decirte la verdad, y esta también es parte de ella.
-
-Lo que sí quiero que sepas es lo que pasa cuando aparecen.
-
-Aparecen, y aun así siento que estás ahí. Siento que me amas. Siento que me aceptas como soy, con todo y esto. El miedo dice una cosa y tú, sin necesidad de discutirle, dices otra. Y la tuya pesa más.
-
-Porque tú ya me contestaste, aquella vez, por mensaje:
+Un día te escribí por mensaje que te quería en mi vida. Me contestaste que ya me tenías. Se me hizo muy bonito, y todavía me lo parece:
 
 *Tú ya me tienes.*
 
-Me gusta mucho esa palabra: «ya». No dice «me vas a tener si…». No dice «cuando seas suficiente». No pone condiciones ni fechas. Dice que lo que mi miedo cree que tengo que ganarme, tú ya me lo diste.
+Me gusta mucho esa palabra: «ya». No dice «me vas a tener si…». No pone condiciones ni fechas. Cuando el miedo aparece, me acuerdo de ese mensaje, y el miedo pierde. No desaparece para siempre; sería mentira decirlo, y no quiero meter mentiras en este libro. Pero ya no me gana.
 
-Lo curioso es que la respuesta la tenía guardada desde el primer día. En la carta de aquel 14 de febrero, la que casi se queda en la oficina, me describiste de una forma que en mis días de duda me cuesta creer de mí. Y entre las cosas que me agradeciste estaba justo la que yo siento que tú me das. Nunca lo había pensado así: lo que yo recibo de ti, tú sentías que lo recibías de mí.
+Lo bonito es lo que hemos construido con todo y las diferencias. No tenemos una fórmula. Hay días en que me toca esperar. Y hay días en que, sin aviso, eres tú la que se acerca, y entiendo que tu manera de estar cerca no siempre se parece a la mía, pero está.
 
-Cuando me siento solo, me acuerdo de que me tienes. Cuando siento que no soy suficiente, me acuerdo de que no me pediste ser más para quedarte. Cuando quiero sentir que me aman como yo amo, me acuerdo de tu mano buscando la mía sin que yo se lo pida.
+Y luego están las cosas en las que somos iguales, que son más de las que parecen.
 
-No voy a decirte que con eso el miedo desaparece para siempre. Sería mentira, y no quiero meter mentiras en este libro. Pero ya no me gana. Cada vez que aparece, tú ya estás ahí antes.
+En el carro va nuestra playlist de fusión: tu música y la mía, que se parecen mucho pero no del todo. Por eso es fusión. Nos gusta la misma comida. A los dos nos ganan los animales: tú con mis gatos, los dos con aquel pastor alemán que nos acompañó a desayunar en el cañón. Y los dos somos más felices con naturaleza alrededor: el cañón, la nogalera de Parras, cualquier salida lejos del tráfico.
 
-Tal vez eso es lo que más cambió en mí este año. No que haya dejado de tener miedo, sino que ahora sé a dónde voltear cuando lo tengo.
+Pero en lo que más nos parecemos no se ve en una salida. Pensamos muy parecido sobre lo que queremos de la vida. Eso, que suena tan sencillo, es lo que más me tranquiliza cuando pienso en lo que viene.
+
+Ahorita los dos estamos en un proceso. Cada quien trabajando en sí mismo, en lo suyo, para llegar a metas más grandes: de dinero, de trabajo, de vida. No siempre se nota desde afuera. Me gusta que lo estemos haciendo al mismo tiempo, cada uno en lo suyo, yendo para el mismo lado.
+
+También yo cambié en este año. Antes le buscaba sentido a cómo pasaba todo, como si tuviera que revisarle cada pieza a la vida antes de confiar en ella. Tú dices que las cosas pasan por algo. Contigo aprendí a dejar que pasen, y me gusta más quien soy desde entonces.
+
+Hay pláticas que casi no tenemos, porque no son fáciles o porque nunca parece el momento. Los dos sabemos dónde le duele al otro. No nos toca curarlo; nos toca cuidarlo, con respeto. Y si algún día algo no se siente bien entre nosotros, ya sabemos que se habla y se trabaja entre los dos, antes de dejar que se lastime lo que más cuidamos.
+
+No lo digo más que eso. Tú sabes de qué hablo.
+
+Así que esto es lo que nunca te había dicho: que a veces, en los días en que tú quieres estar lejos de todos, me siento solo. Y que cada vez que pasa, tengo guardado un mensaje tuyo que dice que ya te tengo.
 
 ---
 
 ## Carta
 
-Evasof:
+Para leer en uno de esos días en que quieras estar lejos de todos:
 
-Y tú a mí.
+Está bien.
 
-Por si nunca te lo he dicho con todas sus letras: tú también ya me tienes. Sin condiciones, sin «si…», sin fecha.
+No tienes que contestarme, ni explicarme nada, ni salir de donde estés. Tómate tu tiempo.
 
-Un favor chiquito: si algún día me ves callado de más, pregúntame. No para que me arregles nada. Nada más para que yo me acuerde de decírtelo a ti, en lugar de guardármelo para un libro.
+Nada más quiero que sepas dónde estoy: aquí, con el abrazo guardado para cuando lo quieras. No caduca y no tiene prisa.
+
+Y tú también ya me tienes.
 
 Sebash
